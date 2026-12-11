@@ -37,8 +37,11 @@ namespace ScrewPuzzle.Tests
             Assert.That(puzzle.Trays.Sum(tray => tray.Count) + puzzle.Rack.Count, Is.EqualTo(1));
             Assert.That(puzzle.Trays[2].IsOpen, Is.True);
             bool completed = ThreeDBoardProgress.IsCompleted(ThreeDBoardProgress.ToyCar);
+            string resumedAttempt = puzzle.AttemptId;
             Object.FindFirstObjectByType<Radio3DInteraction>().ResetExperiment();
-            Assert.That(WorkshopRunSave.HasRun(ThreeDBoardProgress.ToyCar), Is.False);
+            var freshRun = WorkshopRunSave.Read(ThreeDBoardProgress.ToyCar);
+            Assert.That(freshRun.actions, Is.Empty);
+            Assert.That(freshRun.attemptId, Is.Not.EqualTo(resumedAttempt));
             Assert.That(puzzle.Trays[2].IsOpen, Is.False);
             Assert.That(puzzle.RemovedCount, Is.Zero);
             Assert.That(ThreeDBoardProgress.IsCompleted(ThreeDBoardProgress.ToyCar), Is.EqualTo(completed));
