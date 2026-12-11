@@ -5,14 +5,17 @@ namespace ScrewPuzzle
 {
     public sealed class ToyPlane3DPrototypeBootstrap : Radio3DPrototypeBootstrap
     {
+        public static readonly string[] Solution = new WorkshopFinalToyRecipe(true).Solution;
         public PlaneScrewLayout Layout { get; private set; }
         protected override bool AllowPitch => true;
-        protected override float ScrewVisualScale => .56f;
-        protected override int LayoutSeed => Layout.Seed;
+        protected override float ScrewVisualScale => .48f;
+        protected override int LayoutSeed => (WorkshopPlane72Layout.UsesLayout(base.LayoutSeed)||WorkshopPlane96Layout.UsesLayout(base.LayoutSeed))?base.LayoutSeed:Layout.Seed;
+        protected override int[] ChallengeHintOrder => Layout.Solution;
         protected override ScrewColorId[] TraySequence => Layout.Trays;
         protected override string BoardTitle => "THE TOY AIRPLANE WORKSHOP";
         protected override string BoardId => ThreeDBoardProgress.ToyPlane;
-        protected override float ModelVerticalOffset => 190f;
+        protected override float ModelVerticalOffset => -180f;
+        protected override float MinimumViewHalfWidth => 2.8f;
         protected override string WinTitle => "AIRPLANE CLEARED!";
         private static readonly string[] Names = { "Near Wing", "Far Wing", "Tail", "Nose", "Spring", "Gearbox", "Cockpit", "Landing Gear", "Chassis" };
 
@@ -20,7 +23,7 @@ namespace ScrewPuzzle
         {
             Camera.main.gameObject.AddComponent<WorkshopAirportBackdrop>().Configure("Art/Workshop/Airport-Background", "Airport Background");
             int savedSeed = WorkshopRunSave.Read(BoardId)?.layoutSeed ?? 0;
-            Layout = new PlaneScrewLayout(savedSeed > 0 ? savedSeed : Random.Range(1, int.MaxValue));
+            Layout = new PlaneScrewLayout(savedSeed > 0 ? savedSeed : Random.Range(1, int.MaxValue),4);
             radio = new GameObject("Rotating Toy Airplane").transform;
             var blue = Finish(new Color(.12f, .43f, .76f), .12f, .48f);
             var cream = Finish(new Color(.98f, .91f, .73f), .08f, .38f);
@@ -65,6 +68,8 @@ namespace ScrewPuzzle
             Ellipsoid("Spinner", nose, new Vector3(1.98f, .42f, 0), new Vector3(.45f, .36f, .36f), gold);
             var blades = RoundedBody("Propeller Blades", nose, new Vector3(1.96f, .42f, 0), new Vector3(.10f, 1.65f, .23f), .049f, cream);
             blades.localRotation = Quaternion.Euler(30, 0, 0);
+            // The nose fasteners sit in front of the propeller, on visible sockets.
+            // Putting the middle fastener behind its own propeller deadlocks the assembly.
             // Layered, exposed carriers give every remaining assembly its own visible fasteners.
             float[] depth = { -.45f, -.23f, -.01f, .21f, .43f };
             for (int p = 4; p < plates.Length; p++)
@@ -93,8 +98,6 @@ namespace ScrewPuzzle
             Ellipsoid("Canopy Center Frame", cockpit, new Vector3(-.25f, .77f, 0), new Vector3(.06f, .50f, .65f), cream);
             // Three separate sockets around the canopy, clear of the key and tail fin.
             Vector3[] cockpitSockets = { new Vector3(-1.12f, .70f, -.30f), new Vector3(.55f, .76f, 0), new Vector3(1.15f, .69f, 0) };
-            foreach (var socket in cockpitSockets)
-                RoundedBody("Cockpit Screw Seat", cockpit, socket - Vector3.up * .095f, new Vector3(.34f, .15f, .34f), .04f, blue);
             var landing = plates[7].transform;
             // A removable belly bracket carries the landing gear, below the final chassis.
             RoundedBody("Landing Gear Belly Bracket", landing, new Vector3(0, -.55f, 0), new Vector3(2.8f, .09f, .45f), .04f, steel);
@@ -122,18 +125,19 @@ namespace ScrewPuzzle
                 {
                     int index = f * 3 + i, socket = Layout.Sockets[index];
                     Vector3 pos = f < 2 ? new Vector3(.03f + (socket - 1) * .55f, 0, f == 0 ? -2.23f : 2.23f) :
-                        f < 4 ? new Vector3(f == 2 ? -1.92f : 1.95f, -.06f, (socket - 1) * .32f) :
+                        f < 4 ? new Vector3(f == 2 ? -1.92f : 2.10f, -.06f, (socket - 1) * .32f) :
                         f == 6 ? cockpitSockets[socket] :
                         f == 7 ? landingSockets[socket] :
                         new Vector3((socket - 1) * 1.0f, -.02f, depth[f - 4] - .11f);
                     var color = Layout.Colors[index];
                     fasteners[i] = Screw(Names[f] + " " + i, radio, pos, normals[f], colors[(int)color], dark);
-                    int cover = PlaneScrewLayout.Covers[f];
+                    int cover = Layout.PhysicalCovers[f];
                     fasteners[i].Initialize(color, cover < 0 ? null : plates[cover]);
                     screws.Add(fasteners[i]);
                 }
                 plates[f].Configure(fasteners, normals[f]);
             }
+            for(int i=0;i<plates.Length;i++) plates[i].Configure(screws.GetRange(i*3,3).ToArray(),normals[i]);
             radio.localRotation = Quaternion.Euler(0, 25, 0);
         }
 

@@ -1,5 +1,6 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.EventSystems;
 
 namespace ScrewPuzzle
 {
@@ -8,7 +9,7 @@ namespace ScrewPuzzle
     /// It does not decide matches, wins, losses, or restoration.
     /// </summary>
     [RequireComponent(typeof(Collider2D))]
-    public sealed class Screw : MonoBehaviour
+    public sealed class Screw : MonoBehaviour, IPointerClickHandler
     {
         [Header("Screw identity")]
         [SerializeField] private ScrewColorId colorId;
@@ -54,9 +55,9 @@ namespace ScrewPuzzle
             screwRenderer.color = displayColor;
         }
 
-        private void OnMouseDown()
+        public void OnPointerClick(PointerEventData eventData)
         {
-            TrySelect();
+            if (eventData.button == PointerEventData.InputButton.Left) TrySelect();
         }
 
         public void TrySelect()

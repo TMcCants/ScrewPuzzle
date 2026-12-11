@@ -1,0 +1,10 @@
+using System.Linq;
+namespace ScrewPuzzle {internal sealed class WorkshopDanceArcadeRecipe {
+internal const string LevelId="vintage-arcade-008";
+internal readonly string[] Names={"Left Dance Platform","Right Dance Platform","Screen Bezel","Display Panel","Left Speaker","Right Speaker","Control Shelf","Rear Service Door","Safety Rails","Platform Sensors","Main Cabinet","Chassis Base"};
+internal readonly int[] Counts={12,12,12,9,9,9,9,12,9,9,9,9};
+internal readonly int[][] Colors;internal readonly int[] Orders,SolutionIndices,AlternateSolutionIndices;
+internal string[] FlatNames=>Names.SelectMany((name,f)=>Enumerable.Range(0,Counts[f]).Select(n=>name+" "+n)).ToArray();
+internal string[] Solution=>SolutionIndices.Select(i=>FlatNames[i]).ToArray();internal string[] AlternateSolution=>AlternateSolutionIndices.Select(i=>FlatNames[i]).ToArray();
+internal WorkshopDanceArcadeRecipe(){Colors=new[]{new[]{1,4,3,4,2,1,0,3,4,3,4,3},new[]{0,4,3,4,3,1,2,4,3,4,3,1},new[]{0,4,2,1,1,0,2,1,1,3,3,4},new[]{0,1,2,4,2,0,3,4,3},new[]{1,0,3,1,2,0,4,3,0},new[]{0,4,1,0,2,4,1,0,4},new[]{4,0,2,0,1,1,1,2,4},new[]{3,0,3,1,2,1,0,2,1,4,2,1},new[]{4,1,2,0,3,2,2,4,0},new[]{3,4,0,2,2,3,0,3,2},new[]{2,0,2,1,0,2,4,3,0},new[]{4,2,1,0,3,3,2,1,3}};Orders=new[]{4,3,4,3,1,2,0,1,2,0,1,4,4,1,2,0,0,3,4,1,0,3,2,1,0,4,1,2,3,2,4,2,2,3,4,3,0,1,3,0};SolutionIndices=new[]{1,2,7,3,9,8,10,11,0,6,4,5,14,13,16,17,15,12,18,20,23,22,19,97,21,95,96,101,26,99,27,29,31,32,67,68,94,93,100,25,35,64,63,30,65,75,76,66,77,73,80,78,98,33,34,81,51,46,50,53,83,48,56,61,54,59,79,82,72,74,110,109,58,60,85,87,92,113,108,62,84,118,114,86,89,90,52,91,88,28,49,45,24,39,43,40,38,70,112,117,36,37,41,71,55,111,42,44,47,69,102,104,103,57,105,107,106,115,116,119};AlternateSolutionIndices=new[]{14,13,16,15,20,19,21,22,17,23,12,18,1,2,3,0,4,7,6,5,8,10,9,97,11,95,101,96,75,77,99,73,76,80,83,78,94,98,100,81,25,27,31,35,79,82,26,29,32,67,64,66,54,93,72,74,110,108,63,59,68,56,61,60,109,30,33,34,65,58,46,50,53,48,85,87,92,114,62,51,84,113,86,89,90,52,88,91,28,49,45,112,117,24,39,43,38,40,37,70,42,36,41,71,55,111,44,69,47,102,104,103,57,105,107,106,115,116,118,119};}
+} }

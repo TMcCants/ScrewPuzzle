@@ -8,12 +8,20 @@ namespace ScrewPuzzle
     {
         public bool IsReleased { get; private set; }
         public bool IsAnimating { get; private set; }
+        public string DisplayNameOverride { get; set; }
+        public string DisplayName => string.IsNullOrEmpty(DisplayNameOverride)
+            ? name.Replace(" Assembly", "") : DisplayNameOverride;
         private Radio3DScrew[] fasteners;
         private Collider[] colliders;
         private Vector3 origin;
         private Quaternion orientation;
         private Vector3 scale;
         private Vector3 outward;
+        internal Radio3DScrew[] Fasteners => fasteners;
+        internal void RefreshObstructions()
+        {
+            colliders = System.Array.FindAll(GetComponentsInChildren<Collider>(), collider => collider.enabled);
+        }
         internal string SaveSignature => string.Join(",", System.Array.ConvertAll(fasteners, screw => screw.name));
 
         internal void RestoreReleasedState()

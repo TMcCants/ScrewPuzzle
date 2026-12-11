@@ -1,0 +1,61 @@
+{
+  "method": "Built-in image_gen",
+  "reference": "Assets/Resources/Art/Workshop/Opening-Toys-Realistic.png",
+  "referenceRole": "Style only; original preserved",
+  "assets": [
+    {
+      "icon": "Radio",
+      "source": "C:\\Users\\Sweet\\.codex\\generated_images\\01a16523-75cb-7623-9d00-b373e410f035\\exec-7e803952-db02-422b-ab5f-676495649385.png",
+      "asset": "Assets/Resources/Art/ProfileIcons/Radio.png",
+      "prompt": "Create one premium mobile-game profile icon: a teal vintage tabletop radio with ivory dial, brass knobs and a dark woven speaker grille, shown in a friendly three-quarter view. Style reference only: the attached Unscrew Wonders opening artwork; do not edit that image. Match its realistic collectible-toy quality, polished enamel, warm brass, tactile materials and soft studio lighting. Square composition, single radio centered and filling about 82% of the image, bold readable silhouette at 48px, no pedestal, no scene, no lettering, no frame or badge, genuinely transparent background. This is a standalone profile illustration, not a screenshot or a playable board."
+    },
+    {
+      "icon": "Car",
+      "source": "C:\\Users\\Sweet\\.codex\\generated_images\\01a16523-75cb-7623-9d00-b373e410f035\\exec-5d4ca870-0be8-4a8a-8501-a98156b790d9.png",
+      "asset": "Assets/Resources/Art/ProfileIcons/Car.png",
+      "prompt": "Create one premium mobile-game profile icon: a cherry-red vintage tin race car with ivory racing stripes, black rubber wheels and polished chrome details, shown in a friendly three-quarter view. Style reference only: the attached Unscrew Wonders opening artwork; do not edit that image. Match its realistic collectible-toy quality, polished enamel, tactile materials, warm metallic highlights and soft studio lighting. Square composition, single toy centered and filling about 82% of the image, bold readable silhouette at 48px. No pedestal, no extra scene, no lettering, no frame or badge, genuinely transparent background. Standalone profile illustration, not a screenshot or playable board."
+    },
+    {
+      "icon": "Robot",
+      "source": "C:\\Users\\Sweet\\.codex\\generated_images\\01a16523-75cb-7623-9d00-b373e410f035\\exec-a5f69a00-db2e-4cf4-97e0-72e19d0b98cf.png",
+      "asset": "Assets/Resources/Art/ProfileIcons/Robot.png",
+      "prompt": "Create one premium mobile-game profile icon: a charming lavender and ivory wind-up tin robot with brass joints, expressive round eyes and a small gold antenna, shown in a friendly three-quarter view. Style reference only: the attached Unscrew Wonders opening artwork; do not edit that image. Match its realistic collectible-toy quality, polished enamel, tactile materials, warm metallic highlights and soft studio lighting. Square composition, single toy centered and filling about 82% of the image, bold readable silhouette at 48px. No pedestal, no extra scene, no lettering, no frame or badge, genuinely transparent background. Standalone profile illustration, not a screenshot or playable board."
+    },
+    {
+      "icon": "Gumball",
+      "source": "C:\\Users\\Sweet\\.codex\\generated_images\\01a16523-75cb-7623-9d00-b373e410f035\\exec-a6c7572d-cd7b-4364-a8c1-d7d5ac6cbdc5.png",
+      "asset": "Assets/Resources/Art/ProfileIcons/Gumball.png",
+      "prompt": "Create one premium mobile-game profile icon: a classic cherry-red and ivory gumball machine with a clear glass globe full of colorful candy and a polished brass coin mechanism, shown in a friendly three-quarter view. Style reference only: the attached Unscrew Wonders opening artwork; do not edit that image. Match its realistic collectible-toy quality, polished enamel, tactile materials, warm metallic highlights and soft studio lighting. Square composition, single toy centered and filling about 82% of the image, bold readable silhouette at 48px. No pedestal, no extra scene, no lettering, no frame or badge, genuinely transparent background. Standalone profile illustration, not a screenshot or playable board."
+    },
+    {
+      "icon": "Carousel",
+      "source": "C:\\Users\\Sweet\\.codex\\generated_images\\01a16523-75cb-7623-9d00-b373e410f035\\exec-93ea5646-d412-4795-9ce4-e8f26c214c2d.png",
+      "asset": "Assets/Resources/Art/ProfileIcons/Carousel.png",
+      "prompt": "Create one premium mobile-game profile icon: an ornate miniature carousel with ivory horses, a teal and cream canopy and warm gold trim, shown in a friendly three-quarter view. Style reference only: the attached Unscrew Wonders opening artwork; do not edit that image. Match its realistic collectible-toy quality, polished enamel, tactile materials, warm metallic highlights and soft studio lighting. Square composition, single toy centered and filling about 82% of the image, bold readable silhouette at 48px. No pedestal, no extra scene, no lettering, no frame or badge, genuinely transparent background. Standalone profile illustration, not a screenshot or playable board."
+    },
+    {
+      "icon": "Toaster",
+      "source": "C:\\Users\\Sweet\\.codex\\generated_images\\01a16523-75cb-7623-9d00-b373e410f035\\exec-f6876324-6ee0-4678-908a-1e25990a9654.png",
+      "asset": "Assets/Resources/Art/ProfileIcons/Toaster.png",
+      "prompt": "Create one premium mobile-game profile icon: a charming cherry-red and ivory retro toaster, shiny chrome trim, two golden toast slices, shown in a friendly three-quarter view. Style reference only: the attached Unscrew Wonders opening artwork; do not edit that image. Match its realistic collectible-toy quality, polished enamel, tactile materials, warm metallic highlights and soft studio lighting. Square composition, single toy centered and filling about 82% of the image, bold readable silhouette at 48px. No pedestal, no extra scene, no lettering, no frame or badge, genuinely transparent background. Standalone profile illustration, not a screenshot or playable board."
+    },
+    {
+      "icon": "CoffeeMachine",
+      "source": "C:\\Users\\Sweet\\.codex\\generated_images\\01a16523-75cb-7623-9d00-b373e410f035\\exec-2b4a2a24-7b2a-4f44-a9f2-ab78a9669e4e.png",
+      "asset": "Assets/Resources/Art/ProfileIcons/CoffeeMachine.png",
+      "prompt": "Create one premium mobile-game profile icon: a mint-green and ivory retro espresso machine with chrome fittings, a brass pressure dial and a tiny porcelain cup, shown in a friendly three-quarter view. Style reference only: the attached Unscrew Wonders opening artwork; do not edit that image. Match its realistic collectible-toy quality, polished enamel, tactile materials, warm metallic highlights and soft studio lighting. Square composition, single toy centered and filling about 82% of the image, bold readable silhouette at 48px. No pedestal, no extra scene, no lettering, no frame or badge, genuinely transparent background. Standalone profile illustration, not a screenshot or playable board."
+    },
+    {
+      "icon": "SodaFountain",
+      "source": "C:\\Users\\Sweet\\.codex\\generated_images\\01a16523-75cb-7623-9d00-b373e410f035\\exec-3b63bdd4-0609-47c1-aa6a-df8a361bad75.png",
+      "asset": "Assets/Resources/Art/ProfileIcons/SodaFountain.png",
+      "prompt": "Create one premium mobile-game profile icon: a cherry-red, ivory and chrome vintage soda fountain dispenser with three taps and one glass of soda, shown in a friendly three-quarter view. Style reference only: the attached Unscrew Wonders opening artwork; do not edit that image. Match its realistic collectible-toy quality, polished enamel, tactile materials, warm metallic highlights and soft studio lighting. Square composition, single toy centered and filling about 82% of the image, bold readable silhouette at 48px. No pedestal, no extra scene, no lettering, no frame or badge, genuinely transparent background. Standalone profile illustration, not a screenshot or playable board."
+    },
+    {
+      "icon": "Pinball",
+      "source": "C:\\Users\\Sweet\\.codex\\generated_images\\01a16523-75cb-7623-9d00-b373e410f035\\exec-5bb2f7dd-cfaf-428d-816a-55d8c8cdc325.png",
+      "asset": "Assets/Resources/Art/ProfileIcons/Pinball.png",
+      "prompt": "Create one premium mobile-game profile icon: a cobalt-blue, ivory and gold miniature pinball machine with a colorful playfield, chrome legs and a glowing score panel without text, shown in a friendly three-quarter view. Style reference only: the attached Unscrew Wonders opening artwork; do not edit that image. Match its realistic collectible-toy quality, polished enamel, tactile materials, warm metallic highlights and soft studio lighting. Square composition, single toy centered and filling about 82% of the image, bold readable silhouette at 48px. No pedestal, no extra scene, no lettering, no frame or badge, genuinely transparent background. Standalone profile illustration, not a screenshot or playable board."
+    }
+  ]
+}

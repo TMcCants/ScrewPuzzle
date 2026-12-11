@@ -5,9 +5,9 @@ namespace ScrewPuzzle
     public static class WorkshopPlayerProfile
     {
         public const string NameKey = "ScrewPuzzle.Player.Nickname.v1";
-        public const string LastBoardKey = "ScrewPuzzle.Player.LastRun.v1";
+        public const string LastBoardKey = WorkshopLevelProgress.LastLevelKey;
         public static readonly string[] Boards = { ThreeDBoardProgress.Radio, ThreeDBoardProgress.ToyCar,
-            ThreeDBoardProgress.ToyRobot, ThreeDBoardProgress.ToyTrain, ThreeDBoardProgress.ToyPlane };
+            ThreeDBoardProgress.ToyRobot, ThreeDBoardProgress.ToyTrain, ThreeDBoardProgress.ToyPlane, ThreeDBoardProgress.Gumball };
         public static string Nickname => PlayerPrefs.GetString(NameKey, "");
         public static void SaveName(string value)
         {
@@ -23,10 +23,7 @@ namespace ScrewPuzzle
         {
             get
             {
-                string last = PlayerPrefs.GetString(LastBoardKey, "");
-                if (System.Array.IndexOf(Boards,last) >= 0 && WorkshopRunSave.HasRun(last)) return last;
-                foreach (string board in Boards) if (WorkshopRunSave.HasRun(board)) return board;
-                return null;
+                return WorkshopLevelProgress.ContinueLevel?.BoardId;
             }
         }
         public static string BoardName(string id)
@@ -35,16 +32,13 @@ namespace ScrewPuzzle
             if (id == ThreeDBoardProgress.ToyCar) return "Race Car";
             if (id == ThreeDBoardProgress.ToyRobot) return "Toy Robot";
             if (id == ThreeDBoardProgress.ToyTrain) return "Toy Train";
+            if (id == ThreeDBoardProgress.Gumball) return "Gumball Machine";
             return "Toy Airplane";
         }
         public static void Continue()
         {
-            string id = ContinueBoard;
-            if (id == ThreeDBoardProgress.Radio) ThreeDBoardNavigation.OpenRadio();
-            else if (id == ThreeDBoardProgress.ToyCar) ThreeDBoardNavigation.OpenToyCar();
-            else if (id == ThreeDBoardProgress.ToyRobot) ThreeDBoardNavigation.OpenToyRobot();
-            else if (id == ThreeDBoardProgress.ToyTrain) ThreeDBoardNavigation.OpenToyTrain();
-            else if (id == ThreeDBoardProgress.ToyPlane) ThreeDBoardNavigation.OpenToyPlane();
+            var level=WorkshopLevelProgress.NextPlayable;
+            if(level!=null)ThreeDBoardNavigation.OpenLevel(level.Id);
         }
     }
 }

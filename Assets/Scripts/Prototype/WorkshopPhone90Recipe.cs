@@ -1,0 +1,9 @@
+namespace ScrewPuzzle
+{
+ internal sealed class WorkshopPhone90Recipe
+ {
+ internal readonly int[][] Colors=new[]{new[]{4,0,3,2,0,0,3,1,1},new[]{3,0,0,4,1,4},new[]{1,4,0,2,4,1},new[]{2,3,4,1,4,2},new[]{4,1,1,2,2,1,0,2,3,0,1,3},new[]{0,4,1,3,4,1,2,4,2,2,0,4,4,2,2,1,2,1,3,3,0},new[]{0,0,3,0,2,1,0,4,3},new[]{4,3,0,3,3,3,4,2,1},new[]{3,4,1,2,2,2,1,3,3,4,0,0}};
+ internal readonly int[] Orders={0,3,0,3,0,3,2,1,2,3,1,4,4,1,2,4,2,0,4,4,1,0,3,2,2,1,1,0,3,4};
+ internal readonly string[] Solution={"Handset Strap 1","Handset Strap 2","Handset Strap 4","Handset Strap 5","Handset Strap 6","Earpiece 2","Mouthpiece 1","Bell Cover 0","Bell Cover 3","Bell Cover 10","Bell Cover 18","Phone Base 0","Phone Base 7","Phone Base 8","Phone Base 10","Phone Base 11","Handset Strap 0","Handset Strap 3","Handset Strap 7","Handset Strap 8","Cradle Latch 0","Cradle Latch 1","Cradle Latch 4","Earpiece 3","Mouthpiece 0","Mouthpiece 5","Rotary Dial 3","Rotary Dial 4","Earpiece 0","Earpiece 5","Mouthpiece 3","Cradle Latch 3","Cradle Latch 5","Earpiece 1","Earpiece 4","Mouthpiece 2","Rotary Dial 1","Rotary Dial 2","Rotary Dial 5","Bell Cover 6","Bell Cover 8","Bell Cover 9","Mouthpiece 4","Rotary Dial 0","Bell Cover 1","Bell Cover 13","Bell Cover 14","Bell Cover 16","Cradle Latch 2","Rotary Dial 6","Rotary Dial 8","Rotary Dial 9","Rotary Dial 11","Bell Cover 4","Bell Cover 7","Bell Cover 11","Bell Cover 12","Phone Base 1","Phone Base 9","Rotary Dial 10","Bell Cover 2","Bell Cover 5","Rotary Dial 7","Bell Cover 19","Bell Cover 20","Bell Cover 15","Bell Cover 17","Bells 0","Bells 1","Bells 2","Bells 4","Bells 8","Phone Base 3","Phone Base 4","Phone Base 5","Gearbox 7","Bells 5","Phone Base 2","Phone Base 6","Gearbox 8","Bells 3","Bells 6","Bells 7","Gearbox 1","Gearbox 2","Gearbox 0","Gearbox 3","Gearbox 4","Gearbox 5","Gearbox 6"};
+ }
+}

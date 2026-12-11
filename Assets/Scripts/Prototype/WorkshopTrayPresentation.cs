@@ -16,15 +16,20 @@ namespace ScrewPuzzle
         private readonly Image[] rims = new Image[4];
         private readonly Text[] labels = new Text[4];
         private readonly Image[,] holes = new Image[4,3];
+        private readonly Image[] rackHoles = new Image[Radio3DPuzzle.MaxRackCapacity];
+        private readonly GameObject[] rackPluses = new GameObject[Radio3DPuzzle.MaxRackCapacity];
+        private int lastRackCapacity=-1;
+        private Text rackLabel;
         private readonly GameObject[,] pluses = new GameObject[4,3];
         private readonly RectTransform[] lids = new RectTransform[4];
         private readonly CanvasGroup[] lidGroups = new CanvasGroup[4];
         private readonly Button[] lidButtons = new Button[4];
         private readonly bool[] wasOpen = new bool[4];
         private readonly float[] lift = new float[4];
-        private GameObject dialog;
-        private int pendingTray;
+
+
         private bool initialized;
+        private bool compact;
         private readonly List<ScrewView> screwViews = new List<ScrewView>();
         private MaterialPropertyBlock block;
         private static readonly Color Ink = new Color(.25f,.20f,.14f);
@@ -43,12 +48,23 @@ namespace ScrewPuzzle
             layout=parent; canvas=parent.GetComponentInParent<Canvas>(); puzzle=board; input=interaction;
             input.ExplainLockedScrews=true;
             rounded=MakeSprite(0); circle=MakeSprite(1); padlock=MakeSprite(2);
-            var progressBacking=Box("Progress Backing",layout,new Vector2(0,-749),new Vector2(1000,64),new Color(.08f,.12f,.15f,.72f));
+            var progressBacking=Box("Progress Backing",layout,new Vector2(0,-774),new Vector2(970,44),new Color(.08f,.12f,.15f,.72f));
             progressBacking.transform.SetAsFirstSibling();
             for(int i=0;i<4;i++) BuildTray(i);
-            Box("Legend Backing",layout,new Vector2(0,-219),new Vector2(1000,42),new Color(.08f,.12f,.15f,.82f));
-            TextAt("Screw State Legend",layout,"BRIGHT: AVAILABLE   •   LOCK: REMOVE A PART FIRST",new Vector2(0,-219),new Vector2(1000,40),23,new Color(.98f,.94f,.83f));
-            BuildDialog();
+            var rack = Box("Holding Rack",layout,new Vector2(0,-275),new Vector2(790,130),Cream);
+            rack.raycastTarget=true;
+            rackLabel=TextAt("Holding Rack Label",rack.transform,"HOLDING RACK  0/5",new Vector2(0,40),new Vector2(740,30),24,Ink);
+            for(int i=0;i<rackHoles.Length;i++)
+            {
+                var socket=Box("Holding Socket " + i,rack.transform,new Vector2((i-2)*140,-17),new Vector2(74,74),new Color(.30f,.28f,.23f),circle);
+                rackHoles[i]=Box("Held Screw " + i,socket.transform,Vector2.zero,new Vector2(61,61),new Color(.49f,.45f,.36f),circle);
+                var plus=Box("Held Plus",socket.transform,Vector2.zero,new Vector2(32,8),Cream);
+                Box("Cross",plus.transform,Vector2.zero,new Vector2(8,32),Cream);
+                rackPluses[i]=plus.gameObject;
+            }
+            RefreshRackLayout();
+            puzzle.RackScreenPosition=i=>{RefreshRackLayout();return RectTransformUtility.WorldToScreenPoint(UiCamera,rackHoles[Mathf.Clamp(i,0,rackHoles.Length-1)].transform.position);};
+
             foreach(var screw in input.Radio.GetComponentsInChildren<Radio3DScrew>())
             {
                 var head=screw.transform.Find("Head Visual").GetComponent<Renderer>();
@@ -58,16 +74,71 @@ namespace ScrewPuzzle
                 screwViews.Add(new ScrewView { Screw=screw,Head=head,Color=head.sharedMaterial.color,Marker=marker });
             }
             // Keep the modal above screw markers and tray content.
-            dialog.transform.SetAsLastSibling();
+
             puzzle.HoleScreenPosition=(tray,hole)=>RectTransformUtility.WorldToScreenPoint(UiCamera,holes[tray,hole].transform.position);
             puzzle.Restarted+=OnRestart;
         }
         private Camera UiCamera => canvas.renderMode==RenderMode.ScreenSpaceOverlay?null:canvas.worldCamera;
+        public void UseCompactLayout()
+        {
+            compact=true;
+            layout.Find("Progress Backing").gameObject.SetActive(false);
+            for(int i=0;i<4;i++)
+            {
+                var rim=(RectTransform)rims[i].transform;
+                rim.anchoredPosition=new Vector2((i-1.5f)*205,700);
+                rim.localScale=Vector3.one*.40f;
+                // Keep a generous corner radius after the compact tray is scaled down.
+                rims[i].pixelsPerUnitMultiplier=.30f;
+                var shadow=(RectTransform)layout.Find("Tray Shadow "+i);
+                shadow.anchoredPosition=rim.anchoredPosition+new Vector2(0,-5);
+                shadow.localScale=Vector3.one*.40f;
+                shadow.GetComponent<Image>().pixelsPerUnitMultiplier=.30f;
+                labels[i].gameObject.SetActive(false);
+                var card=rim.Find("Tray Interior");
+                card.GetComponent<RectTransform>().sizeDelta=new Vector2(400,155);
+                card.GetComponent<Image>().pixelsPerUnitMultiplier=.30f;
+                foreach(RectTransform child in card)
+                    if(child.name!="Tray Label") child.anchoredPosition+=new Vector2(0,22);
+                if(i<2)continue;
+                lids[i].GetComponent<Image>().pixelsPerUnitMultiplier=.30f;
+                lids[i].Find("Lid Face").GetComponent<Image>().pixelsPerUnitMultiplier=.30f;
+                lids[i].Find("Lid Caption").gameObject.SetActive(false);
+                var button=(RectTransform)lidButtons[i].transform;
+                button.anchoredPosition=Vector2.zero;button.sizeDelta=new Vector2(440,194);
+                button.GetComponent<Image>().color=Color.clear;
+                var lockIcon=lids[i].Find("Lid Lock").GetComponent<RectTransform>();
+                lockIcon.anchoredPosition=new Vector2(0,35);lockIcon.sizeDelta=new Vector2(80,94);
+                var caption=lidButtons[i].GetComponentInChildren<Text>();caption.fontSize=90;
+                caption.rectTransform.anchoredPosition=new Vector2(0,-58);caption.rectTransform.sizeDelta=new Vector2(300,100);
+            }
+            var rack=(RectTransform)layout.Find("Holding Rack");
+            rack.anchoredPosition=new Vector2(0,535);rack.sizeDelta=new Vector2(540,84);
+            rack.GetComponent<Image>().color=Color.clear; rack.GetComponent<Image>().raycastTarget=false;
+            rackLabel.gameObject.SetActive(false);
+            lastRackCapacity=-1;RefreshRackLayout();
+        }
+        private void RefreshRackLayout()
+        {
+            int capacity=puzzle.CurrentRackCapacity;if(capacity==lastRackCapacity)return;lastRackCapacity=capacity;
+            var rack=(RectTransform)layout.Find("Holding Rack");
+            float width=compact?(capacity<=5?540:Mathf.Min(880,capacity*90+70)):790;
+            rack.sizeDelta=new Vector2(width,compact?84:130);
+            float spacing=compact?94:Mathf.Min(140,(width-90)/(capacity-1));
+            for(int i=0;i<rackHoles.Length;i++)
+            {
+                var socket=(RectTransform)rackHoles[i].transform.parent;socket.gameObject.SetActive(i<capacity);
+                socket.anchoredPosition=new Vector2((i-(capacity-1)*.5f)*spacing,compact?0:-17);
+                socket.localScale=Vector3.one*(compact?.78f:1);
+            }
+        }
         private void BuildTray(int i)
         {
-            Vector2 position=new Vector2(i%2==0?-248:248,i<2?-365:-605);
-            Box("Tray Shadow " + i,layout,position+new Vector2(0,-9),new Vector2(464,216),new Color(.05f,.08f,.08f,.35f));
+            Vector2 position=new Vector2(i%2==0?-205:205,i<2?-445:-640);
+            var shadow=Box("Tray Shadow " + i,layout,position+new Vector2(0,-7),new Vector2(464,216),new Color(.05f,.08f,.08f,.35f));
+            shadow.transform.localScale=Vector3.one*.82f;
             var rim=Box("Tray " + (i+1),layout,position,new Vector2(460,214),Cream); rims[i]=rim;
+            rim.transform.localScale=Vector3.one*.82f;
             rim.raycastTarget=true;
             var card=Box("Tray Interior",rim.transform,new Vector2(0,3),new Vector2(442,194),Cream);
             labels[i]=TextAt("Tray Label",card.transform,"",new Vector2(0,63),new Vector2(400,45),28,Ink);
@@ -83,6 +154,9 @@ namespace ScrewPuzzle
             }
             if(i<2)return;
             var lid=Box("Tray Lid " + i,rim.transform,Vector2.zero,new Vector2(460,214),new Color(.91f,.85f,.71f));
+            lid.raycastTarget=true;
+            int coveredTray=i;
+            lid.gameObject.AddComponent<Button>().onClick.AddListener(()=>ShowUnlock(coveredTray));
             lids[i]=lid.rectTransform; lidGroups[i]=lid.gameObject.AddComponent<CanvasGroup>();
             Box("Lid Face",lid.transform,new Vector2(0,4),new Vector2(442,194),Cream);
             Box("Lid Lock",lid.transform,new Vector2(0,30),new Vector2(44,52),new Color(.52f,.39f,.23f),padlock);
@@ -93,39 +167,23 @@ namespace ScrewPuzzle
             lidButtons[i].onClick.AddListener(()=>ShowUnlock(index));
             TextAt("Unlock Label",button.transform,"UNLOCK",Vector2.zero,new Vector2(225,43),24,Cream);
         }
-        private void BuildDialog()
-        {
-            var shade=Box("Bonus Tray Preview",layout,Vector2.zero,new Vector2(12000,12000),new Color(.04f,.07f,.08f,.8f),null);
-            shade.raycastTarget=true; dialog=shade.gameObject;
-            var card=Box("Unlock Card",shade.transform,Vector2.zero,new Vector2(880,500),Cream);
-            TextAt("Title",card.transform,"BONUS TRAY",new Vector2(0,170),new Vector2(800,65),42,Ink);
-            TextAt("Explanation",card.transform,"Ad and credit unlocks aren't connected yet.\nPreview opening this tray for free.",new Vector2(0,55),new Vector2(780,130),30,Ink);
-            AddButton("Preview Open",card.transform,"PREVIEW OPEN",new Vector2(0,-75),()=>
-            {
-                if(puzzle.CanInteract && puzzle.UnlockTestTray(pendingTray)) dialog.SetActive(false);
-            });
-            AddButton("Cancel Unlock",card.transform,"NOT NOW",new Vector2(0,-170),()=>dialog.SetActive(false));
-            dialog.SetActive(false);
-        }
-        private void AddButton(string name,Transform parent,string caption,Vector2 position,UnityEngine.Events.UnityAction action)
-        {
-            var image=Box(name,parent,position,new Vector2(630,72),new Color(.21f,.39f,.32f)); image.raycastTarget=true;
-            image.gameObject.AddComponent<Button>().onClick.AddListener(action);
-            TextAt(name+" Label",image.transform,caption,Vector2.zero,new Vector2(600,65),30,Cream);
-        }
         private void ShowUnlock(int index)
-        {
-            if(!puzzle.CanInteract || puzzle.Trays[index].IsOpen || !puzzle.HasQueuedTrays)return;
-            input.CancelPointer(); GetComponent<WorkshopHint>()?.Dismiss();
-            pendingTray=index; dialog.SetActive(true); dialog.transform.SetAsLastSibling();
-        }
+        { GetComponent<WorkshopBoosterHud>()?.OpenTray(index); }
         private void OnRestart()
         {
-            initialized=false; dialog.SetActive(false);
+            initialized=false;RefreshRackLayout();
         }
         private void LateUpdate()
         {
             if(puzzle==null)return;
+            RefreshRackLayout();
+            rackLabel.text="HOLDING RACK  " + puzzle.Rack.Count + "/" + puzzle.CurrentRackCapacity;
+            for(int i=0;i<rackHoles.Length;i++)
+            {
+                bool filled=i<puzzle.Rack.Count;
+                rackHoles[i].color=filled?TrayColor(puzzle.Rack[i]):new Color(.49f,.45f,.36f);
+                rackPluses[i].SetActive(filled);
+            }
             for(int i=0;i<4;i++)
             {
                 var tray=puzzle.Trays[i];
@@ -147,22 +205,23 @@ namespace ScrewPuzzle
                 lids[i].localScale=new Vector3(1,1-.7f*t,1);
                 lidGroups[i].alpha=1-t;
                 lidButtons[i].interactable=puzzle.CanInteract && !tray.IsOpen && puzzle.HasQueuedTrays;
-                lidButtons[i].GetComponentInChildren<Text>().text=puzzle.HasQueuedTrays?"UNLOCK":"NOT NEEDED";
+                lidButtons[i].GetComponentInChildren<Text>().text=compact?(puzzle.HasQueuedTrays?"+":"✓"):(puzzle.HasQueuedTrays?"UNLOCK":"NOT NEEDED");
                 wasOpen[i]=tray.IsOpen;
             }
             initialized=true;
             Physics.SyncTransforms();
+            bool dullFeedback=input.DullBlockedFeedback;
             foreach(var item in screwViews)
             {
                 bool locked=!item.Screw.IsAccessible;
                 block.Clear();
-                Color color=locked?Color.Lerp(item.Color,new Color(.38f,.37f,.33f),.6f)*.8f:item.Color;
+                Color color=locked?(dullFeedback?Color.Lerp(item.Color,new Color(.32f,.34f,.36f),.25f)*.70f:Color.Lerp(item.Color,new Color(.38f,.37f,.33f),.6f)*.8f):item.Color;
                 color.a=1;
                 block.SetColor("_Color",color); block.SetColor("_BaseColor",color);
                 block.SetFloat("_Glossiness",locked?.08f:.45f); block.SetFloat("_Smoothness",locked?.08f:.45f);
                 item.Head.SetPropertyBlock(block);
                 Vector3 point=input.View.WorldToScreenPoint(item.Screw.transform.position);
-                bool visible=locked && !item.Screw.IsRemoved && point.z>0 && !dialog.activeSelf &&
+                bool visible=!dullFeedback && locked && !item.Screw.IsRemoved && point.z>0 && !(GetComponent<WorkshopBoosterHud>()?.IsDialogOpen??false) &&
                     Vector3.Dot(item.Screw.transform.up,(input.View.transform.position-item.Screw.transform.position).normalized)>.35f &&
                     input.PickVisibleScrew(point)==item.Screw;
                 item.Marker.gameObject.SetActive(visible);
@@ -173,7 +232,7 @@ namespace ScrewPuzzle
                 }
             }
         }
-        private static Color TrayColor(ScrewColorId color) => color==ScrewColorId.Red?new Color(.83f,.27f,.20f):color==ScrewColorId.Blue?new Color(.20f,.48f,.78f):new Color(.93f,.68f,.16f);
+        private static Color TrayColor(ScrewColorId color) => color==ScrewColorId.Purple?new Color(.55f,.19f,.75f):color==ScrewColorId.Green?new Color(.11f,.62f,.29f):color==ScrewColorId.Red?new Color(.83f,.27f,.20f):color==ScrewColorId.Blue?new Color(.20f,.48f,.78f):new Color(.93f,.68f,.16f);
         private Image Box(string name,Transform parent,Vector2 position,Vector2 size,Color color,Sprite sprite=null)
         {
             var obj=new GameObject(name,typeof(RectTransform),typeof(Image)); obj.transform.SetParent(parent,false);

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/gcm_defaultSenderId,@string/google_storage_bucket,@string/project_id,@string/google_api_key,@string/google_crash_reporting_api_key,@string/google_app_id,@string/default_android_client_id,@string/default_web_client_id">
+  <string name="gcm_defaultSenderId" translatable="false">306546894382</string>
+  <string name="google_storage_bucket" translatable="false">unscrew-wonders.firebasestorage.app</string>
+  <string name="project_id" translatable="false">unscrew-wonders</string>
+  <string name="google_api_key" translatable="false">AIzaSyD21Z4NpLS9sRNf0TXuqyWwrtAJ-ghxwis</string>
+  <string name="google_crash_reporting_api_key" translatable="false">AIzaSyD21Z4NpLS9sRNf0TXuqyWwrtAJ-ghxwis</string>
+  <string name="google_app_id" translatable="false">1:306546894382:android:fcd62bde077a3a4d0821bf</string>
+  <string name="default_android_client_id" translatable="false">306546894382-1qq2j2n0k428l1monrbts11ljkg23j9b.apps.googleusercontent.com</string>
+  <string name="default_web_client_id" translatable="false">306546894382-708v86qg035v8kf9sa60bodm9o5p8n1q.apps.googleusercontent.com</string>
+</resources>

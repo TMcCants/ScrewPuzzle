@@ -19,23 +19,25 @@ namespace ScrewPuzzle.Tests
             var circuit = GameObject.Find("Circuit 0").GetComponent<Radio3DScrew>();
             Assert.That(driver.IsChildOf(speaker.transform), Is.True);
             Assert.That(circuit.IsAccessible, Is.False);
-            foreach (string name in new[] { "Front 0", "Back 0", "Left 0", "Front 2", "Back 2", "Left 2", "Front 1", "Back 1", "Left 1", "Right 0", "Right 1", "Right 2", "Inner 0", "Inner 1" })
-                yield return Take(puzzle, name);
+            puzzle.UnlockTestTray(2);puzzle.UnlockTestTray(3);
+            foreach(string face in new[]{"Front","Back","Left","Right","Top","Underside"})
+                for(int i=0;i<(face=="Front"||face=="Back"?6:3);i++)yield return Take(puzzle,face+" "+i);
+            yield return Take(puzzle,"Inner 0");yield return Take(puzzle,"Inner 1");
             Assert.That(driver.gameObject.activeInHierarchy, Is.True);
             Assert.That(circuit.IsAccessible, Is.False);
             Assert.That(puzzle.TryAdd(GameObject.Find("Inner 2").GetComponent<Radio3DScrew>()), Is.True);
             float deadline = Time.realtimeSinceStartup + 8;
             while (!speaker.IsAnimating && Time.realtimeSinceStartup < deadline) yield return null;
             Assert.That(speaker.IsAnimating, Is.True);
-            Assert.That(circuit.IsAccessible, Is.False);
+            Assert.That(circuit.IsAccessible, Is.True, "The released speaker no longer has blocking colliders.");
             ThreeDBoardNavigation.OpenRadio(); yield return null; yield return null;
             puzzle = Object.FindFirstObjectByType<Radio3DPuzzle>();
-            Assert.That(puzzle.RemovedCount, Is.EqualTo(15));
+            Assert.That(puzzle.RemovedCount, Is.EqualTo(27));
             Assert.That(puzzle.State, Is.EqualTo(Radio3DPuzzle.PuzzleState.Playing));
             Assert.That(GameObject.Find("Circuit 0").GetComponent<Radio3DScrew>().IsAccessible, Is.True);
             for (int i = 0; i < 3; i++) yield return Take(puzzle, "Circuit " + i);
             Assert.That(puzzle.State, Is.EqualTo(Radio3DPuzzle.PuzzleState.Won));
-            Assert.That(puzzle.ReleasedPlateCount, Is.EqualTo(6));
+            Assert.That(puzzle.ReleasedPlateCount, Is.EqualTo(8));
             Object.FindFirstObjectByType<Radio3DInteraction>().ResetExperiment();
             Assert.That(GameObject.Find("Speaker Driver").gameObject.activeInHierarchy, Is.True);
             Assert.That(GameObject.Find("Circuit Board").gameObject.activeInHierarchy, Is.True);

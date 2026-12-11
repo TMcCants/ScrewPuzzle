@@ -12,42 +12,35 @@ namespace ScrewPuzzle.Tests
         [UnityTest]
         public IEnumerator Plane_CompletelyDismantles_WithPhoneSizedTargets_AndRestarts()
         {
-            EditorSceneManager.OpenScene(ThreeDBoardNavigation.ToyPlane);
-            yield return new EnterPlayMode(); yield return null;
+            WorkshopRunSave.Write("toy-shop-005","legacy-rebuild",new int[0],1144,"legacy");EditorSceneManager.OpenScene(ThreeDBoardNavigation.ToyPlane);
+            yield return new EnterPlayMode(); yield return null;Time.timeScale=12;
             var bootstrap = Object.FindFirstObjectByType<ToyPlane3DPrototypeBootstrap>();
             var input = Object.FindFirstObjectByType<Radio3DInteraction>();
             var puzzle = input.GetComponent<Radio3DPuzzle>();
             var screws = input.Radio.GetComponentsInChildren<Radio3DScrew>();
             var renderers = input.Radio.GetComponentsInChildren<Renderer>();
-            Assert.That(screws.Length, Is.EqualTo(27));
+            Assert.That(screws.Length, Is.EqualTo(126));
             Assert.That(puzzle.TotalPlateCount, Is.EqualTo(9));
+            foreach (var screw in screws.Where(s => s.name.StartsWith("Nose ")))
+                Assert.That(screw.IsAccessible, Is.True, screw.name + " is free when the actual propeller does not obstruct it.");
             foreach (var renderer in renderers)
                 Assert.That(renderer.GetComponentInParent<Radio3DPlate>() != null || renderer.GetComponentInParent<Radio3DScrew>() != null,
                     Is.True, renderer.name + " must belong to a removable assembly");
             int move = 0;
-            foreach (int index in bootstrap.Layout.Solution)
+            foreach (string name in ToyPlane3DPrototypeBootstrap.Solution)
             {
-                var screw = screws[index];
+                var screw = GameObject.Find(name).GetComponent<Radio3DScrew>();int index=System.Array.IndexOf(screws,screw);
                 Vector3 normal = screw.transform.localRotation * Vector3.up;
-                if (index >= 18 && index < 24)
-                {
-                    Assert.That(Vector3.Dot(normal, index < 21 ? Vector3.up : Vector3.down), Is.GreaterThan(.99f));
-                    // Start from an awkward view: hints must tilt toward these new faces.
-                    input.Radio.rotation = Quaternion.Euler(25, 140, 30);
-                    var hinted = input.FindHint();
-                    Assert.That(hinted, Is.Not.Null, "Hint must find the top/underside fasteners");
-                    Assert.That(hinted.name, Does.StartWith(index < 21 ? "Cockpit " : "Landing Gear "));
-                    Assert.That(input.PickScrew(input.View.WorldToScreenPoint(hinted.transform.position)), Is.EqualTo(hinted));
-                }
                 input.Radio.rotation = Quaternion.FromToRotation(normal, Vector3.back);
                 Physics.SyncTransforms();
+                Assert.That(input.FrameScrewForHint(screw),Is.True,screw.name);
                 Vector2 point = input.View.WorldToScreenPoint(screw.transform.position);
                 if (move++ == 0)
                 {
-                    Assert.That(screw.transform.Find("Head Visual").localScale.x, Is.EqualTo(.2352f).Within(.001f));
+                    Assert.That(screw.transform.Find("Head Visual").localScale.x, Is.EqualTo(.2016f).Within(.001f));
                     point = input.View.WorldToScreenPoint(screw.transform.TransformPoint(new Vector3(.18f, 0, 0)));
                 }
-                Assert.That(input.PickScrew(point), Is.EqualTo(screw), screw.name);
+                Assert.That(input.PickScrew(point), Is.EqualTo(screw), screw.name + ": " + screw.LockReason);
                 input.BeginPointer(point); input.EndPointer(point);
                 Assert.That(screw.IsRemoved, Is.True, screw.name);
                 yield return Wait(puzzle);
@@ -67,21 +60,21 @@ namespace ScrewPuzzle.Tests
         [UnityTest]
         public IEnumerator Restart_DuringRelease_RestoresAllAssemblies()
         {
-            EditorSceneManager.OpenScene(ThreeDBoardNavigation.ToyPlane);
-            yield return new EnterPlayMode(); yield return null;
+            WorkshopRunSave.Write("toy-shop-005","legacy-rebuild",new int[0],1144,"legacy");EditorSceneManager.OpenScene(ThreeDBoardNavigation.ToyPlane);
+            yield return new EnterPlayMode(); yield return null;Time.timeScale=12;
             var bootstrap = Object.FindFirstObjectByType<ToyPlane3DPrototypeBootstrap>();
             var input = Object.FindFirstObjectByType<Radio3DInteraction>();
             var puzzle = input.GetComponent<Radio3DPuzzle>();
             var screws = input.Radio.GetComponentsInChildren<Radio3DScrew>();
-            for (int i = 0; i < 2; i++) { Assert.That(puzzle.TryAdd(screws[bootstrap.Layout.Solution[i]]), Is.True); yield return Wait(puzzle); }
-            Assert.That(puzzle.TryAdd(screws[bootstrap.Layout.Solution[2]]), Is.True);
+            for (int i = 0; i < System.Array.FindLastIndex(ToyPlane3DPrototypeBootstrap.Solution,name=>name.StartsWith("Near Wing ")); i++) { Assert.That(puzzle.TryAdd(GameObject.Find(ToyPlane3DPrototypeBootstrap.Solution[i]).GetComponent<Radio3DScrew>()), Is.True); yield return Wait(puzzle); }
+            Assert.That(puzzle.TryAdd(GameObject.Find(ToyPlane3DPrototypeBootstrap.Solution[System.Array.FindLastIndex(ToyPlane3DPrototypeBootstrap.Solution,name=>name.StartsWith("Near Wing "))]).GetComponent<Radio3DScrew>()), Is.True);
             var wing = GameObject.Find("Near Wing Assembly").GetComponent<Radio3DPlate>();
             float deadline = Time.realtimeSinceStartup + 8;
             while (!wing.IsAnimating && Time.realtimeSinceStartup < deadline) yield return null;
             Assert.That(wing.IsAnimating, Is.True);
             input.ResetExperiment(); yield return null;
             Assert.That(wing.IsReleased, Is.False);
-            Assert.That(screws[12].IsAccessible, Is.False);
+            Assert.That(GameObject.Find("Spring 0").GetComponent<Radio3DScrew>().IsAccessible, Is.False);
             Assert.That(puzzle.RemovedCount, Is.Zero);
             Assert.That(puzzle.Trays[0].Color, Is.EqualTo(bootstrap.Layout.Trays[0]));
             Assert.That(puzzle.Trays[1].Color, Is.EqualTo(bootstrap.Layout.Trays[1]));
@@ -93,6 +86,6 @@ namespace ScrewPuzzle.Tests
             while (puzzle.IsBusy && Time.realtimeSinceStartup < deadline) yield return null;
             Assert.That(puzzle.IsBusy, Is.False);
         }
-        [UnityTearDown] public IEnumerator LeavePlayMode() { if (Application.isPlaying) yield return new ExitPlayMode(); }
+        [UnityTearDown] public IEnumerator LeavePlayMode() { Time.timeScale=1;if (Application.isPlaying) yield return new ExitPlayMode(); }
     }
 }

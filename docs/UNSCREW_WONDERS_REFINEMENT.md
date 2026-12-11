@@ -1,4 +1,4 @@
-# The Reveal refinement and expanded name screen
+# Screw-and-star icon concept refinement and expanded name screen
 
 2026-10-20. Candidate: Unscrew Wonders. US-first preliminary scope while launch markets are being clarified.
 
@@ -9,7 +9,7 @@ Built-in imagegen edit of concept 01. Clearer star, fewer sparkles, smoother scr
 
 Exact edit prompt:
 
-Edit the supplied The Reveal icon, preserving its coral red threaded screw lifting from a teal panel to uncover a golden star, cheerful premium 3D toy style. Refine specifically for a mobile app icon. Square full bleed. Zoom out and recenter the screw and star so BOTH fit entirely inside the central 65% of the square and survive a circular crop; background and teal panel can extend to edges. Make the gold star clearly visible, distinct from screw shaft, slightly larger with clean edges and less bloom. Simplify to only two small sparkles. Smooth polished plastic, remove grainy texture and overbright glare. Deep teal/turquoise background with subtle gradient, coral screw stands out. Deep sculpted PLUS Phillips recess with crisp bevels, not painted X. Retain diagonal upward-right screw orientation, hole under it, warm discovery glow. No text, border, rounded outer frame, badges or extra objects. A polished single icon.
+Edit the supplied Screw-and-star icon concept icon, preserving its coral red threaded screw lifting from a teal panel to uncover a golden star, cheerful premium 3D toy style. Refine specifically for a mobile app icon. Square full bleed. Zoom out and recenter the screw and star so BOTH fit entirely inside the central 65% of the square and survive a circular crop; background and teal panel can extend to edges. Make the gold star clearly visible, distinct from screw shaft, slightly larger with clean edges and less bloom. Simplify to only two small sparkles. Smooth polished plastic, remove grainy texture and overbright glare. Deep teal/turquoise background with subtle gradient, coral screw stands out. Deep sculpted PLUS Phillips recess with crisp bevels, not painted X. Retain diagonal upward-right screw orientation, hole under it, warm discovery glow. No text, border, rounded outer frame, badges or extra objects. A polished single icon.
 
 ## Additional research actually performed
 

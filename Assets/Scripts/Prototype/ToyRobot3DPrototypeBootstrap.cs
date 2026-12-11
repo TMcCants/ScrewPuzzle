@@ -8,8 +8,12 @@ namespace ScrewPuzzle
         protected override string BoardTitle => "THE TOY ROBOT WORKSHOP";
         protected override string BoardId => ThreeDBoardProgress.ToyRobot;
         protected override ScrewColorId[] TraySequence => new[] { ScrewColorId.Red, ScrewColorId.Blue, ScrewColorId.Yellow, ScrewColorId.Red, ScrewColorId.Blue, ScrewColorId.Yellow };
-        protected override float ModelVerticalOffset => 170f;
+        protected override float ModelVerticalOffset => -180f;
+        protected override float MinimumViewHalfWidth => 2.8f;
         protected override string WinTitle => "TOY ROBOT CLEARED!";
+        protected override int[] ChallengeHintOrder => new[]{0,1,2,3,4,5,12,13,14,6,7,8,9,10,11,15,16,17};
+        public static readonly string[] Solution = new WorkshopAdventureRecipe(false).Solution;
+        public static readonly string[] InnerReleaseSetup = System.Array.FindAll(Solution,name=>!name.StartsWith("Core ") && name!="Inner 11");
 
         protected override void BuildModel(out Transform radio, out List<Radio3DScrew> screws, out Radio3DPlate[] plates)
         {
@@ -98,7 +102,7 @@ namespace ScrewPuzzle
                     Shape("Core Circuit Trace", PrimitiveType.Cube, plates[5].transform,
                         new Vector3(side * 0.43f, -0.24f + pin * 0.12f, -0.53f), new Vector3(0.35f, 0.025f, 0.018f), cream);
             Material[] colors = { Material(new Color(0.9f, 0.12f, 0.08f)), Material(new Color(0.05f, 0.4f, 0.95f)), Material(new Color(1f, 0.7f, 0.04f)) };
-            int[,] pattern = { { 0, 1, 1 }, { 2, 0, 2 }, { 2, 0, 2 }, { 0, 1, 2 }, { 0, 1, 1 }, { 0, 1, 2 } };
+            int[,] pattern = { { 2, 2, 2 }, { 0, 0, 1 }, { 2, 1, 1 }, { 2, 2, 1 }, { 0, 0, 1 }, { 0, 0, 1 } };
             screws = new List<Radio3DScrew>();
             for (int face = 0; face < plates.Length; face++)
             {
@@ -117,6 +121,9 @@ namespace ScrewPuzzle
                 }
                 plates[face].Configure(fasteners, normals[face]);
             }
+            RetainingGuard("Back Safety Frame",plates[0],screws,0,1,cream);
+            RetainingGuard("Shoulder Retaining Frame",plates[0],screws,0,2,brass);
+            for(int i=0;i<plates.Length;i++) plates[i].Configure(screws.GetRange(i*3,3).ToArray(),normals[i]);
             // Leave room for Reset View below the boots, preserving the world-size tap proxies.
             radio.localScale = Vector3.one * .9f;
             foreach (var screw in screws)

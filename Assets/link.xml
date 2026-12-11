@@ -1,0 +1,10 @@
+<linker>
+  <!-- CreatePrimitive adds these native components without a serialized scene
+       reference. Keep them in stripped players as well as in the Editor. -->
+  <assembly fullname="UnityEngine.PhysicsModule">
+    <type fullname="UnityEngine.SphereCollider" preserve="all" />
+    <type fullname="UnityEngine.CapsuleCollider" preserve="all" />
+    <type fullname="UnityEngine.BoxCollider" preserve="all" />
+    <type fullname="UnityEngine.MeshCollider" preserve="all" />
+  </assembly>
+</linker>

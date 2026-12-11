@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Linq;
 using NUnit.Framework;
 using UnityEditor;
 using UnityEditor.SceneManagement;
@@ -15,13 +16,20 @@ namespace ScrewPuzzle.Tests
         [Test]
         public void TestBuilds_IncludeSelectorAndAllBoards_WithRequestedStartScene()
         {
-            foreach (string first in new[] { ThreeDBoardNavigation.Home, ThreeDBoardNavigation.Selector, ThreeDBoardNavigation.Radio, ThreeDBoardNavigation.ToyCar, ThreeDBoardNavigation.ToyRobot, ThreeDBoardNavigation.ToyTrain, ThreeDBoardNavigation.ToyPlane })
+            var expected=new[]{ThreeDBoardNavigation.Home,ThreeDBoardNavigation.Selector,ThreeDBoardNavigation.DinerSelector,ThreeDBoardNavigation.ArcadeSelector,ThreeDBoardNavigation.MusicSelector,ThreeDBoardNavigation.SeasideSelector,WorkshopExperiments.Scene}
+                .Concat(WorkshopLevels.All.Select(level=>level.Scene)).ToArray();
+            foreach(string first in expected)
             {
-                var scenes = ThreeDBoardNavigation.BuildScenes(first);
-                Assert.That(scenes[0], Is.EqualTo(first));
-                CollectionAssert.AreEquivalent(new[] { ThreeDBoardNavigation.Home, ThreeDBoardNavigation.Selector, ThreeDBoardNavigation.Radio, ThreeDBoardNavigation.ToyCar, ThreeDBoardNavigation.ToyRobot, ThreeDBoardNavigation.ToyTrain, ThreeDBoardNavigation.ToyPlane }, scenes);
-                foreach (string path in scenes) Assert.That(AssetDatabase.LoadAssetAtPath<SceneAsset>(path), Is.Not.Null);
+                var scenes=ThreeDBoardNavigation.BuildScenes(first);
+                Assert.That(scenes[0],Is.EqualTo(first));CollectionAssert.AreEquivalent(expected,scenes);
+                foreach(string path in scenes)Assert.That(AssetDatabase.LoadAssetAtPath<SceneAsset>(path),Is.Not.Null,path);
             }
+        }
+        [Test]public void NormalUnityBuildList_IncludesEveryPublishedLevel()
+        {
+            var enabled=EditorBuildSettings.scenes.Where(scene=>scene.enabled).Select(scene=>scene.path).ToArray();
+            foreach(string scene in ThreeDBoardNavigation.BuildScenes(ThreeDBoardNavigation.Home))
+                Assert.That(enabled,Does.Contain(scene),"Normal Build And Run must include every playable card: "+scene);
         }
 
         [UnityTest]
@@ -37,7 +45,8 @@ namespace ScrewPuzzle.Tests
             var puzzle = Object.FindFirstObjectByType<Radio3DPuzzle>();
             Assert.That(puzzle.TryAdd(GameObject.Find("Front 0").GetComponent<Radio3DScrew>()), Is.True);
             Assert.That(puzzle.IsBusy, Is.True);
-            GameObject.Find("Boards").GetComponent<Button>().onClick.Invoke();
+            GameObject.Find("Back Home").GetComponent<Button>().onClick.Invoke();
+            yield return WaitForScene(ThreeDBoardNavigation.Home);ThreeDBoardNavigation.OpenSelector();
             yield return WaitForScene(ThreeDBoardNavigation.Selector);
             Assert.That(Object.FindObjectsByType<Radio3DScrew>(FindObjectsSortMode.None), Is.Empty);
             GameObject.Find("Play Toy Car").GetComponent<Button>().onClick.Invoke();
@@ -47,16 +56,18 @@ namespace ScrewPuzzle.Tests
             Assert.That(puzzle.RemovedCount, Is.Zero);
             Assert.That(puzzle.UnlockTestTray(2), Is.True);
             Assert.That(puzzle.TryAdd(GameObject.Find("Near 0").GetComponent<Radio3DScrew>()), Is.True);
-            GameObject.Find("Boards").GetComponent<Button>().onClick.Invoke();
+            GameObject.Find("Back Home").GetComponent<Button>().onClick.Invoke();
+            yield return WaitForScene(ThreeDBoardNavigation.Home);ThreeDBoardNavigation.OpenSelector();
             yield return WaitForScene(ThreeDBoardNavigation.Selector);
             GameObject.Find("Play Toy Car").GetComponent<Button>().onClick.Invoke();
             yield return WaitForScene(ThreeDBoardNavigation.ToyCar);
             puzzle = Object.FindFirstObjectByType<Radio3DPuzzle>();
             Assert.That(puzzle.RemovedCount, Is.EqualTo(1));
             Assert.That(puzzle.Trays[2].IsOpen, Is.True);
-            Assert.That(Object.FindObjectsByType<Radio3DScrew>(FindObjectsInactive.Include, FindObjectsSortMode.None).Length, Is.EqualTo(15));
+            Assert.That(Object.FindObjectsByType<Radio3DScrew>(FindObjectsInactive.Include, FindObjectsSortMode.None).Length, Is.EqualTo(54));
             Assert.That(FeedbackAudio.IsSoundEnabled, Is.EqualTo(sound));
-            GameObject.Find("Boards").GetComponent<Button>().onClick.Invoke();
+            GameObject.Find("Back Home").GetComponent<Button>().onClick.Invoke();
+            yield return WaitForScene(ThreeDBoardNavigation.Home);ThreeDBoardNavigation.OpenSelector();
             yield return WaitForScene(ThreeDBoardNavigation.Selector);
         }
 

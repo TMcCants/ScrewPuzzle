@@ -40,12 +40,13 @@ namespace ScrewPuzzle.Tests
         [UnityTest]
         public IEnumerator RotationAndSelection_RespectVisibilityAndGestureIntent()
         {
+            PlayerPrefs.DeleteKey(ThreeDBoardProgress.Key(ThreeDBoardProgress.Radio));
             EditorSceneManager.OpenScene("Assets/Scenes/Experiment_Radio3D.unity");
             yield return new EnterPlayMode();
             yield return null;
             yield return null;
             Radio3DInteraction input = Object.FindFirstObjectByType<Radio3DInteraction>();
-            Assert.That(input.TotalCount, Is.EqualTo(18));
+            Assert.That(input.TotalCount, Is.EqualTo(30));
             Radio3DScrew front = GameObject.Find("Front 0").GetComponent<Radio3DScrew>();
             Radio3DScrew rear = GameObject.Find("Back 0").GetComponent<Radio3DScrew>();
             Physics.SyncTransforms();
@@ -101,51 +102,25 @@ namespace ScrewPuzzle.Tests
             Assert.That(puzzle.Trays[0].Color, Is.EqualTo(ScrewColorId.Red));
             Assert.That(puzzle.Trays[1].Color, Is.EqualTo(ScrewColorId.Blue));
             Assert.That(puzzle.Trays[2].IsOpen, Is.False);
-            var yellow = GameObject.Find("Front 2").GetComponent<Radio3DScrew>();
-            Assert.That(puzzle.TryAdd(yellow), Is.False);
-            Assert.That(yellow.IsRemoved, Is.False);
-            Assert.That(puzzle.RemovedCount, Is.Zero);
-            // Both free trays alone must be sufficient to win.
-            foreach (string name in new[] { "Front 0", "Back 0", "Left 0", "Front 2", "Back 2", "Left 2",
-                "Front 1", "Back 1", "Left 1", "Right 0", "Right 1", "Right 2", "Inner 0", "Inner 1", "Inner 2", "Circuit 0", "Circuit 1", "Circuit 2" })
-            {
-                Select(input, name);
-                yield return Settle(puzzle);
-                if (name == "Left 0")
-                {
-                    Assert.That(puzzle.Trays[0].Color, Is.EqualTo(ScrewColorId.Yellow));
-                    Assert.That(puzzle.Trays[0].Count, Is.Zero);
-                    Assert.That(puzzle.ClearedCount, Is.EqualTo(3));
-                }
-                Assert.That(puzzle.Trays[2].IsOpen, Is.False);
-                if (name == "Right 2") Assert.That(puzzle.State, Is.EqualTo(Radio3DPuzzle.PuzzleState.Playing), "The inner layer is still unfinished.");
-            }
-            Assert.That(puzzle.State, Is.EqualTo(Radio3DPuzzle.PuzzleState.Won));
-            Assert.That(puzzle.HeldCount, Is.Zero);
-            Assert.That(puzzle.ClearedCount, Is.EqualTo(18));
-            Assert.That(puzzle.ReleasedPlateCount, Is.EqualTo(6));
+            var yellow = GameObject.Find("Top 0").GetComponent<Radio3DScrew>();
+            Assert.That(puzzle.TryAdd(yellow), Is.True, "Unmatched screws now use the holding rack.");
+            yield return Settle(puzzle);
+            Assert.That(puzzle.Rack.Count, Is.EqualTo(1));
             input.ResetExperiment();
-            Assert.That(puzzle.UnlockTestTray(2), Is.True);
-            Assert.That(puzzle.Trays[2].Color, Is.EqualTo(ScrewColorId.Yellow));
-            Assert.That(puzzle.UnlockTestTray(3), Is.True);
-            Assert.That(puzzle.Trays[3].Color, Is.EqualTo(ScrewColorId.Red));
-            Assert.That(puzzle.UnlockTestTray(2), Is.False);
-            foreach (string name in new[] { "Front 2", "Back 2", "Left 2", "Front 0", "Back 0", "Left 0",
-                "Right 0", "Right 1", "Right 2", "Front 1", "Inner 0", "Inner 1", "Inner 2", "Back 1", "Left 1", "Circuit 0", "Circuit 1", "Circuit 2" })
-            {
-                Select(input, name);
-                yield return Settle(puzzle);
-            }
-            Assert.That(puzzle.State, Is.EqualTo(Radio3DPuzzle.PuzzleState.Won));
-            input.ResetExperiment();
-            Assert.That(puzzle.State, Is.EqualTo(Radio3DPuzzle.PuzzleState.Playing));
-            Assert.That(puzzle.HeldCount, Is.Zero);
-            Assert.That(puzzle.ClearedCount, Is.Zero);
-            Assert.That(puzzle.Trays[2].IsOpen, Is.False);
-            Assert.That(puzzle.Trays[3].IsOpen, Is.False);
-            Assert.That(puzzle.ReleasedPlateCount, Is.Zero);
+            // Both free trays alone must be sufficient for the expanded board.
+            yield return Finish(input,puzzle);
+            Assert.That(puzzle.HeldCount,Is.Zero);Assert.That(puzzle.ClearedCount,Is.EqualTo(30));Assert.That(puzzle.ReleasedPlateCount,Is.EqualTo(8));
+            input.ResetExperiment();Assert.That(puzzle.UnlockTestTray(2),Is.True);Assert.That(puzzle.UnlockTestTray(3),Is.True);
+            Assert.That(puzzle.UnlockTestTray(2),Is.False);yield return Finish(input,puzzle);
+            input.ResetExperiment();Assert.That(puzzle.State,Is.EqualTo(Radio3DPuzzle.PuzzleState.Playing));
+            Assert.That(puzzle.HeldCount,Is.Zero);Assert.That(puzzle.ClearedCount,Is.Zero);Assert.That(puzzle.Trays[2].IsOpen,Is.False);Assert.That(puzzle.ReleasedPlateCount,Is.Zero);
         }
-
+        private static IEnumerator Finish(Radio3DInteraction input,Radio3DPuzzle puzzle)
+        {
+            while(puzzle.RemovedCount<input.TotalCount)
+            {var screw=input.FindHint();Assert.That(screw,Is.Not.Null);Select(input,screw.name);yield return Settle(puzzle);}
+            Assert.That(puzzle.State,Is.EqualTo(Radio3DPuzzle.PuzzleState.Won));
+        }
         [UnityTest]
         public IEnumerator Plates_ReleaseOnlyAfterTheirLastScrew_AndRestoreDuringMotion()
         {
@@ -177,11 +152,14 @@ namespace ScrewPuzzle.Tests
             Select(input, "Front 1");
             yield return Settle(puzzle);
             Assert.That(front.IsReleased, Is.False, "Two screws must not release a three-screw plate.");
-            Select(input, "Front 2");
+            Select(input, "Front 2");yield return Settle(puzzle);
+            Select(input, "Front 3");yield return Settle(puzzle);
+            Select(input, "Front 4");yield return Settle(puzzle);
+            Select(input, "Front 5");
             float deadline = Time.realtimeSinceStartup + 5f;
             while (!front.IsAnimating && Time.realtimeSinceStartup < deadline) yield return null;
             Assert.That(front.IsAnimating, Is.True);
-            Assert.That(inner.IsAccessible, Is.False, "The inner screws stay locked throughout the outer plate animation.");
+            Assert.That(inner.IsAccessible, Is.True, "A released plate with disabled colliders no longer blocks removal.");
             Assert.That(puzzle.CanInteract, Is.False);
             Assert.That(rear.IsReleased, Is.False, "Removing front screws must not release another face.");
             foreach (Collider collider in front.GetComponentsInChildren<Collider>()) Assert.That(collider.enabled, Is.False);
@@ -198,7 +176,7 @@ namespace ScrewPuzzle.Tests
             Assert.That(puzzle.RemovedCount, Is.Zero);
             Assert.That(inner.IsAccessible, Is.False);
             puzzle.UnlockTestTray(2);
-            foreach (string name in new[] { "Front 0", "Front 1", "Front 2" })
+            foreach (string name in new[] { "Front 0", "Front 1", "Front 2", "Front 3", "Front 4", "Front 5" })
             {
                 Select(input, name);
                 yield return Settle(puzzle);

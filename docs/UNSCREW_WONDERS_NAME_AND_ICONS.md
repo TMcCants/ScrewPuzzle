@@ -20,7 +20,7 @@ Sources:
 
 Generated with built-in imagegen, one call per concept. Original outputs preserved; copies stored beside this research in art/unscrew-wonders-concepts. These are exploration images, not final Android adaptive-icon assets. Inspect mask safety and small-size legibility when refining the chosen concept.
 
-1. The Reveal: coral screw and hidden gold star. Recommended for immediate screw-game recognition and flexibility across future categories.
+1. Screw-and-star icon concept: coral screw and hidden gold star. Recommended for immediate screw-game recognition and flexibility across future categories.
 2. Little Wonder: friendly lavender robot with an unscrewing shoulder. Strong character appeal, ties the brand more closely to toys.
 3. Wonder Layers: colorful disassembly with a hidden star. Communicates the puzzle mechanic, but has more visual detail.
 

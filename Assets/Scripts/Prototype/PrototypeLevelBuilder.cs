@@ -38,6 +38,9 @@ namespace ScrewPuzzle
                 camera = cameraObject.AddComponent<Camera>();
             }
 
+            if (camera.GetComponent<Physics2DRaycaster>() == null)
+                camera.gameObject.AddComponent<Physics2DRaycaster>();
+
             camera.orthographic = true;
             camera.orthographicSize = 6.8f;
             camera.transform.position = new Vector3(0f, 0f, -10f);

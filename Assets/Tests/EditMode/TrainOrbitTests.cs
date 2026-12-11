@@ -49,7 +49,7 @@ namespace ScrewPuzzle.Tests
             Assert.That(input.PickScrew(point), Is.EqualTo(screw));
             input.BeginPointer(point); input.EndPointer(point);
             Assert.That(screw.IsRemoved, Is.True);
-            GameObject.Find("Reset View").GetComponent<UnityEngine.UI.Button>().onClick.Invoke();
+            GameObject.Find("Fit Toy").GetComponent<UnityEngine.UI.Button>().onClick.Invoke();
             Assert.That(puzzle.RemovedCount, Is.EqualTo(1), "Reset View must preserve puzzle progress");
             Assert.That(Quaternion.Angle(original, input.Radio.rotation), Is.LessThan(.1f));
             input.ResetExperiment();

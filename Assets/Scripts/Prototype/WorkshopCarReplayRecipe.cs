@@ -1,0 +1,24 @@
+namespace ScrewPuzzle {
+    // Authored, solver-checked recipes. Positions and physical blockers stay in the approved Car model.
+    public sealed class WorkshopCarReplayRecipe {
+        public readonly int[][] Colors; public readonly int[] Orders; public readonly string[] Solution;
+        public WorkshopCarReplayRecipe(int seed) {
+            switch(seed) {
+                case 101:
+                    Colors=new[]{new[]{0,1,3,3,4,2,1,0,3},new[]{0,0,2,0,4,4,2,0,3},new[]{3,1,4,1,4,1},new[]{1,1,3,2,1,4},new[]{4,0,2,3,2,2,3,4,1,0,0,4},new[]{0,0,1,2,2,2},new[]{2,3,0,2,0,2,1,2,0,1,2,0},new[]{3,4,4},new[]{3,3,1},new[]{0,3,4},new[]{2,3,4},new[]{4,2,3,1,4,1},new[]{1,2,1,0,1,0}};
+                    Orders=new[]{3,4,0,2,4,2,3,1,3,4,1,0,1,2,1,0,0,1,3,4,0,3,2,2,2,4,1,0};
+                    Solution=new[]{"Hood Service 0","Hood Service 2","Hood Service 4","Underbody 1","Far Front Wheel 1","Underbody 2","Underbody 4","Underbody 8","Hood Service 1","Underbody 0","Underbody 3","Far Front Wheel 2","Far 4","Far 5","Underbody 5","Underbody 7","Underbody 10","Far 8","Near Front Wheel 0","Near Front Wheel 1","Hood Service 3","Hood Service 5","Underbody 6","Nose 2","Nose 5","Near 2","Near 3","Underbody 9","Rear Deck 0","Rear Deck 2","Underbody 11","Far 0","Far 1","Rear Deck 4","Near Front Wheel 2","Nose 0","Far Front Wheel 0","Far 2","Far 6","Nose 1","Nose 4","Near 1","Far 3","Far 7","Roof 0","Roof 1","Rear Deck 3","Rear Deck 5","Roof 2","Near 4","Near 6","Rear 3","Near 8","Rear 0","Rear 4","Near Rear Wheel 0","Near Rear Wheel 1","Near Rear Wheel 2","Far Rear Wheel 2","Near 0","Near 7","Far Rear Wheel 0","Far Rear Wheel 1","Roof 3","Roof 4","Roof 5","Rear Deck 1","Rear 2","Nose 3","Near 5","Inner 2","Inner 3","Inner 4","Inner 5","Inner 0","Inner 6","Inner 7","Inner 8","Inner 11","Inner 1","Inner 9","Inner 10","Rear 1","Rear 5"}; break;
+                case 102:
+                    Colors=new[]{new[]{0,1,2,4,0,3,2,2,2},new[]{4,1,3,1,3,1,3,2,2},new[]{0,3,0,3,0,4},new[]{4,4,4,2,2,3},new[]{2,3,0,3,1,4,2,3,0,1,3,3},new[]{1,0,4,0,2,4},new[]{1,1,0,4,3,0,1,0,4,0,1,1},new[]{2,0,1},new[]{2,1,1},new[]{0,3,4},new[]{4,1,2},new[]{2,3,4,2,4,1},new[]{0,2,1,0,0,2}};
+                    Orders=new[]{2,0,2,0,1,4,4,1,3,3,2,4,1,0,0,2,1,2,1,3,2,4,0,0,1,4,3,3};
+                    Solution=new[]{"Rear Deck 0","Rear Deck 1","Rear Deck 3","Rear Deck 4","Rear Deck 5","Near Rear Wheel 0","Near Rear Wheel 1","Far Front Wheel 2","Nose 3","Nose 4","Rear Deck 2","Near Rear Wheel 2","Far Front Wheel 1","Far Front Wheel 0","Nose 0","Hood Service 2","Hood Service 4","Far Rear Wheel 0","Far Rear Wheel 2","Far 0","Hood Service 5","Near Front Wheel 1","Near Front Wheel 2","Nose 5","Hood Service 1","Far Rear Wheel 1","Far 2","Far 4","Far 6","Hood Service 0","Hood Service 3","Near Front Wheel 0","Nose 1","Nose 2","Rear 0","Far 1","Far 3","Far 5","Rear 2","Rear 4","Rear 5","Underbody 2","Far 7","Far 8","Roof 1","Roof 3","Roof 4","Roof 0","Underbody 0","Underbody 1","Underbody 5","Underbody 6","Underbody 10","Underbody 11","Rear 1","Rear 3","Underbody 4","Near 2","Near 6","Near 7","Roof 2","Roof 5","Underbody 3","Underbody 7","Underbody 9","Near 0","Near 4","Near 8","Underbody 8","Near 1","Near 3","Near 5","Inner 0","Inner 2","Inner 6","Inner 4","Inner 8","Inner 5","Inner 1","Inner 3","Inner 7","Inner 9","Inner 10","Inner 11"}; break;
+                case 103:
+                    Colors=new[]{new[]{3,2,1,3,4,1,4,0,3},new[]{4,2,2,0,0,1,2,1,3},new[]{1,0,4,1,1,0},new[]{1,3,2,1,1,1},new[]{2,0,4,0,3,2,4,0,3,3,0,2},new[]{1,3,0,0,1,2},new[]{1,2,4,3,4,2,4,4,4,3,1,1},new[]{2,4,0},new[]{1,2,2},new[]{0,0,3},new[]{2,3,0},new[]{0,3,2,2,1,0},new[]{4,0,3,4,2,4}};
+                    Orders=new[]{1,3,0,4,4,4,2,4,1,1,4,3,0,1,0,2,2,0,0,2,1,2,0,3,2,3,3,1};
+                    Solution=new[]{"Near 0","Near 2","Near 3","Near 5","Near 8","Near 7","Near Front Wheel 0","Near 4","Near 6","Far 0","Far 3","Far 4","Underbody 2","Underbody 4","Underbody 6","Near 1","Near Front Wheel 1","Near Front Wheel 2","Underbody 7","Underbody 8","Rear Deck 0","Far 5","Far 7","Underbody 0","Underbody 10","Underbody 11","Rear Deck 3","Rear Deck 5","Inner 2","Inner 6","Rear 0","Far 8","Underbody 3","Underbody 9","Far Front Wheel 2","Far Rear Wheel 0","Far Rear Wheel 1","Rear 3","Rear 4","Hood Service 4","Rear Deck 1","Inner 1","Inner 3","Far 1","Far 2","Far 6","Underbody 1","Underbody 5","Far Front Wheel 0","Roof 2","Roof 3","Inner 7","Inner 10","Rear 5","Hood Service 0","Roof 5","Rear Deck 4","Inner 0","Roof 0","Roof 4","Near Rear Wheel 1","Nose 0","Inner 5","Inner 11","Hood Service 2","Hood Service 5","Near Rear Wheel 2","Far Front Wheel 1","Far Rear Wheel 2","Roof 1","Rear Deck 2","Rear 1","Rear 2","Inner 4","Inner 8","Inner 9","Hood Service 1","Hood Service 3","Near Rear Wheel 0","Nose 1","Nose 2","Nose 3","Nose 4","Nose 5"}; break;
+                default: throw new System.ArgumentOutOfRangeException(nameof(seed));
+            }
+        }
+    }
+}
+

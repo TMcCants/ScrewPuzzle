@@ -2,7 +2,8 @@
   "name": "ScrewPuzzle.Tests.EditMode",
   "rootNamespace": "ScrewPuzzle.Tests",
   "references": [
-    "ScrewPuzzle.Runtime"
+    "ScrewPuzzle.Runtime",
+    "Unity.Purchasing"
   ],
   "optionalUnityReferences": [
     "TestAssemblies"

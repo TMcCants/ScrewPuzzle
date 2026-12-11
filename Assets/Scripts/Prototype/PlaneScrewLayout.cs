@@ -11,6 +11,8 @@ namespace ScrewPuzzle
     {
         public const int AssemblyCount = 9;
         public readonly int Seed;
+        public readonly int RequiredRackSpaces;
+        public readonly int[] PhysicalCovers;
         public readonly ScrewColorId[] Colors = new ScrewColorId[27];
         public readonly int[] Sockets = new int[27];
         public readonly ScrewColorId[] Trays = new ScrewColorId[9];
@@ -18,13 +20,27 @@ namespace ScrewPuzzle
             18, 19, 20, 21, 22, 23, 24, 25, 26 };
         public static readonly int[] Covers = { -1, -1, -1, -1, 0, 4, 5, 6, 7 };
 
-        public PlaneScrewLayout(int seed)
+        public PlaneScrewLayout(int seed, int requiredRackSpaces = 0)
         {
             Seed = seed;
+            RequiredRackSpaces = requiredRackSpaces;
+            PhysicalCovers = requiredRackSpaces==3 ? new[]{-1,0,0,-1,0,4,5,6,7} :
+                requiredRackSpaces==4 ? new[]{-1,0,-1,1,1,4,5,6,7} : (int[])Covers.Clone();
             var random = new Random(seed);
             int[] palette = { 0, 1, 2 };
             Shuffle(palette, random);
             int[] template = { 0,1,1, 2,0,2, 2,0,2, 0,1,2, 0,1,1, 0,1,2, 0,0,0, 1,1,1, 2,2,2 };
+            if(requiredRackSpaces==3)
+            {
+                template=new[]{2,2,2, 0,0,1, 0,1,1, 2,2,2, 0,1,1, 0,1,1, 0,0,2, 0,1,2, 0,1,2};
+                Solution=new[]{0,1,2,3,4,5,6,7,8,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,9,10,11};
+            }
+            else if(requiredRackSpaces==4)
+            {
+                template=new[]{2,2,0, 2,2,1, 2,2,2, 0,0,1, 0,0,1, 0,0,1, 0,1,1, 0,1,2, 1,1,2};
+                Solution=new[]{0,1,2,3,4,5,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,6,7,8};
+            }
+            else if(requiredRackSpaces!=0) throw new ArgumentOutOfRangeException(nameof(requiredRackSpaces));
             for (int p = 0; p < AssemblyCount; p++)
             {
                 int[] sockets = { 0, 1, 2 };

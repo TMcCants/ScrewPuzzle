@@ -1,0 +1,1265 @@
+{
+  "reliefs": [
+    {
+      "level": "music-room-001",
+      "screw": "Dust Lid 11",
+      "total": 120,
+      "surfaceOwner": "Speed Deck Assembly",
+      "mesh": "Speed Selector Slider",
+      "depth": 3.440029,
+      "at": {
+        "x": 2.18,
+        "y": 0.28,
+        "z": 1.975015
+      }
+    },
+    {
+      "level": "music-room-001",
+      "screw": "Tonearm Circuit 5",
+      "total": 120,
+      "surfaceOwner": "Tonearm Mount Assembly",
+      "mesh": "Tonearm Counterweight",
+      "depth": 1.086382,
+      "at": {
+        "x": 2.42,
+        "y": -0.06,
+        "z": 1.435
+      }
+    },
+    {
+      "level": "music-room-002",
+      "screw": "Jack Circuit 0",
+      "total": 126,
+      "surfaceOwner": "Cream Pickguard Assembly",
+      "mesh": "Cream Contoured Pickguard",
+      "depth": 0.1825,
+      "at": {
+        "x": 0.77,
+        "y": -2.84,
+        "z": -0.4075
+      }
+    },
+    {
+      "level": "music-room-002",
+      "screw": "Tremolo Drive 7",
+      "total": 126,
+      "surfaceOwner": "Rear Controls Cover Assembly",
+      "mesh": "Rear Controls Cover",
+      "depth": 0.142623,
+      "at": {
+        "x": 0.24,
+        "y": -2.679999,
+        "z": 0.39
+      }
+    },
+    {
+      "level": "music-room-004",
+      "screw": "Treble Reeds 2",
+      "total": 132,
+      "surfaceOwner": "Treble Shell Assembly",
+      "mesh": "End Sidewall",
+      "depth": 0.236821,
+      "at": {
+        "x": -1.61,
+        "y": -1.05,
+        "z": -0.53
+      }
+    },
+    {
+      "level": "music-room-004",
+      "screw": "Treble Reeds 5",
+      "total": 132,
+      "surfaceOwner": "Treble Shell Assembly",
+      "mesh": "End Sidewall",
+      "depth": 0.236822,
+      "at": {
+        "x": -1.61,
+        "y": 0,
+        "z": -0.53
+      }
+    },
+    {
+      "level": "music-room-004",
+      "screw": "Treble Reeds 8",
+      "total": 132,
+      "surfaceOwner": "Treble Shell Assembly",
+      "mesh": "End Sidewall",
+      "depth": 0.236823,
+      "at": {
+        "x": -1.61,
+        "y": 1.05,
+        "z": -0.53
+      }
+    },
+    {
+      "level": "music-room-005",
+      "screw": "Lower Linkage 8",
+      "total": 126,
+      "surfaceOwner": "Body Assembly",
+      "mesh": "Body Ferrule",
+      "depth": 0.308911,
+      "at": {
+        "x": -0.754719,
+        "y": -2.010729,
+        "z": -0.2625
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Bass Bar 1",
+      "total": 108,
+      "surfaceOwner": "String Frame Assembly",
+      "mesh": "Silver Violin String",
+      "depth": 0.884,
+      "at": {
+        "x": -0.24,
+        "y": -1.75,
+        "z": -0.285
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Bass Bar 7",
+      "total": 108,
+      "surfaceOwner": "String Frame Assembly",
+      "mesh": "Silver Violin String",
+      "depth": 0.884,
+      "at": {
+        "x": -0.24,
+        "y": -0.07,
+        "z": -0.285
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Soundpost Bed 8",
+      "total": 108,
+      "surfaceOwner": "Rib Garland Assembly",
+      "mesh": "Bent Maple Rib Garland",
+      "depth": 0.435,
+      "at": {
+        "x": 0.81,
+        "y": -0.28,
+        "z": -0.105
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Spruce Belly 1",
+      "total": 108,
+      "surfaceOwner": "String Frame Assembly",
+      "mesh": "Silver Violin String",
+      "depth": 0.563434,
+      "at": {
+        "x": 0,
+        "y": -2.1,
+        "z": -0.605
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Spruce Belly 4",
+      "total": 108,
+      "surfaceOwner": "String Frame Assembly",
+      "mesh": "Silver Violin String",
+      "depth": 0.564,
+      "at": {
+        "x": 0,
+        "y": -1.55,
+        "z": -0.605
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Spruce Belly 7",
+      "total": 108,
+      "surfaceOwner": "String Frame Assembly",
+      "mesh": "Silver Violin String",
+      "depth": 0.564,
+      "at": {
+        "x": 0,
+        "y": 0.5,
+        "z": -0.605
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Bell Return Bow 4",
+      "total": 126,
+      "surfaceOwner": "Leadpipe Assembly",
+      "mesh": "Long Leadpipe",
+      "depth": 1.11636,
+      "at": {
+        "x": -3.35,
+        "y": -0.25,
+        "z": 0.055
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Piston Bank 14",
+      "total": 126,
+      "surfaceOwner": "Upper Valve Casings Assembly",
+      "mesh": "Upper Valve Casing",
+      "depth": 0.191,
+      "at": {
+        "x": 1.2,
+        "y": 0.14,
+        "z": -0.669
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Piston Bank 14",
+      "total": 126,
+      "surfaceOwner": "Upper Valve Casings Assembly",
+      "mesh": "Valve Cap Ferrule",
+      "depth": 0.221,
+      "at": {
+        "x": 1.2,
+        "y": 0.14,
+        "z": -0.669
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Piston Bank 4",
+      "total": 126,
+      "surfaceOwner": "Upper Valve Casings Assembly",
+      "mesh": "Upper Valve Casing",
+      "depth": 0.191,
+      "at": {
+        "x": -1.2,
+        "y": 0.14,
+        "z": -0.669
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Piston Bank 4",
+      "total": 126,
+      "surfaceOwner": "Upper Valve Casings Assembly",
+      "mesh": "Valve Cap Ferrule",
+      "depth": 0.221,
+      "at": {
+        "x": -1.2,
+        "y": 0.14,
+        "z": -0.669
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Piston Bank 9",
+      "total": 126,
+      "surfaceOwner": "Upper Valve Casings Assembly",
+      "mesh": "Upper Valve Casing",
+      "depth": 0.191,
+      "at": {
+        "x": 0,
+        "y": 0.14,
+        "z": -0.669
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Piston Bank 9",
+      "total": 126,
+      "surfaceOwner": "Upper Valve Casings Assembly",
+      "mesh": "Valve Cap Ferrule",
+      "depth": 0.221,
+      "at": {
+        "x": 0,
+        "y": 0.14,
+        "z": -0.669
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Water Key 1",
+      "total": 126,
+      "surfaceOwner": "Lower Valve Block Assembly",
+      "mesh": "Valve Bottom Cap",
+      "depth": 0.290961,
+      "at": {
+        "x": 1.065359,
+        "y": -1.39,
+        "z": -0.575
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Water Key 2",
+      "total": 126,
+      "surfaceOwner": "Lower Valve Block Assembly",
+      "mesh": "Valve Bottom Cap",
+      "depth": 0.227846,
+      "at": {
+        "x": 1.445359,
+        "y": -1.39,
+        "z": -0.575
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Soundboard 0",
+      "total": 135,
+      "surfaceOwner": "Pillar Face Assembly",
+      "mesh": "Carved Pillar Face",
+      "depth": 0.376031,
+      "at": {
+        "x": -2.1,
+        "y": -2.73,
+        "z": -0.595
+      }
+    },
+    {
+      "level": "music-room-010",
+      "screw": "Register Action 1",
+      "total": 153,
+      "surfaceOwner": "Lower Key Bridges Assembly",
+      "mesh": "Key Bridge Plate",
+      "depth": 0.495,
+      "at": {
+        "x": 0,
+        "y": -1.525,
+        "z": -0.275
+      }
+    },
+    {
+      "level": "music-room-010",
+      "screw": "Register Action 1",
+      "total": 153,
+      "surfaceOwner": "Lower Linkage Assembly",
+      "mesh": "Linkage Mount",
+      "depth": 0.255,
+      "at": {
+        "x": 0,
+        "y": -1.525,
+        "z": -0.275
+      }
+    },
+    {
+      "level": "music-room-010",
+      "screw": "Register Action 6",
+      "total": 153,
+      "surfaceOwner": "Upper Key Bridges Assembly",
+      "mesh": "Key Bridge Plate",
+      "depth": 0.495,
+      "at": {
+        "x": 0,
+        "y": 1.1,
+        "z": -0.275
+      }
+    },
+    {
+      "level": "music-room-010",
+      "screw": "Register Action 6",
+      "total": 153,
+      "surfaceOwner": "Upper Linkage Assembly",
+      "mesh": "Linkage Mount",
+      "depth": 0.255,
+      "at": {
+        "x": 0,
+        "y": 1.1,
+        "z": -0.275
+      }
+    },
+    {
+      "level": "music-room-010",
+      "screw": "Register Action 8",
+      "total": 153,
+      "surfaceOwner": "Upper Key Bridges Assembly",
+      "mesh": "Key Bridge Plate",
+      "depth": 0.495,
+      "at": {
+        "x": 0,
+        "y": 2.15,
+        "z": -0.275
+      }
+    },
+    {
+      "level": "music-room-010",
+      "screw": "Register Action 8",
+      "total": 153,
+      "surfaceOwner": "Upper Linkage Assembly",
+      "mesh": "Linkage Mount",
+      "depth": 0.255,
+      "at": {
+        "x": 0,
+        "y": 2.15,
+        "z": -0.275
+      }
+    },
+    {
+      "level": "music-room-010",
+      "screw": "Register Action 8",
+      "total": 153,
+      "surfaceOwner": "Upper Key Cups Assembly",
+      "mesh": "Silver Key Cup",
+      "depth": 0.755,
+      "at": {
+        "x": 0,
+        "y": 2.15,
+        "z": -0.275
+      }
+    },
+    {
+      "level": "music-room-010",
+      "screw": "Register Action 8",
+      "total": 153,
+      "surfaceOwner": "Upper Linkage Assembly",
+      "mesh": "Silver Key Lever",
+      "depth": 0.2025,
+      "at": {
+        "x": 0,
+        "y": 2.15,
+        "z": -0.275
+      }
+    },
+    {
+      "level": "retro-diner-002",
+      "screw": "Drive Shaft 5",
+      "total": 90,
+      "surfaceOwner": "Speed Switch Assembly",
+      "mesh": "Speed Switch Fastener Rail",
+      "depth": 0.875159,
+      "at": {
+        "x": -0.125,
+        "y": 0.87,
+        "z": -0.516507
+      }
+    },
+    {
+      "level": "retro-diner-002",
+      "screw": "Mixing Cup 1",
+      "total": 90,
+      "surfaceOwner": "Cup Cradle Assembly",
+      "mesh": "Cradle Stand Arm",
+      "depth": 1.092685,
+      "at": {
+        "x": -0.00866,
+        "y": -0.818399,
+        "z": -0.176105
+      }
+    },
+    {
+      "level": "retro-diner-003",
+      "screw": "Control Circuit 5",
+      "total": 96,
+      "surfaceOwner": "Water Pump Assembly",
+      "mesh": "Pump Mount",
+      "depth": 0.218494,
+      "at": {
+        "x": 0.48,
+        "y": 0.95,
+        "z": 0
+      }
+    },
+    {
+      "level": "retro-diner-003",
+      "screw": "Pump Cover 6",
+      "total": 96,
+      "surfaceOwner": "Brew Housing Assembly",
+      "mesh": "Brew Casing Rear Seam",
+      "depth": 0.280879,
+      "at": {
+        "x": -0.54,
+        "y": 1.01,
+        "z": 0.48
+      }
+    },
+    {
+      "level": "retro-diner-003",
+      "screw": "Pump Cover 6",
+      "total": 96,
+      "surfaceOwner": "Brew Housing Assembly",
+      "mesh": "Brew Casing Top Return",
+      "depth": 0.312435,
+      "at": {
+        "x": -0.54,
+        "y": 1.01,
+        "z": 0.48
+      }
+    },
+    {
+      "level": "retro-diner-003",
+      "screw": "Pump Cover 7",
+      "total": 96,
+      "surfaceOwner": "Brew Housing Assembly",
+      "mesh": "Brew Casing Rear Seam",
+      "depth": 0.308903,
+      "at": {
+        "x": 0.01,
+        "y": 0.985,
+        "z": 0.48
+      }
+    },
+    {
+      "level": "retro-diner-003",
+      "screw": "Pump Cover 7",
+      "total": 96,
+      "surfaceOwner": "Brew Housing Assembly",
+      "mesh": "Brew Casing Top Return",
+      "depth": 0.246591,
+      "at": {
+        "x": 0.01,
+        "y": 0.985,
+        "z": 0.48
+      }
+    },
+    {
+      "level": "retro-diner-003",
+      "screw": "Pump Cover 8",
+      "total": 96,
+      "surfaceOwner": "Brew Housing Assembly",
+      "mesh": "Brew Casing Top Return",
+      "depth": 0.316925,
+      "at": {
+        "x": 0.55,
+        "y": 1.02,
+        "z": 0.48
+      }
+    },
+    {
+      "level": "retro-diner-004",
+      "screw": "Register Gears 6",
+      "total": 102,
+      "surfaceOwner": "Receipt Hood Assembly",
+      "mesh": "Coral Receipt Hood",
+      "depth": 0.138895,
+      "at": {
+        "x": -0.84,
+        "y": 0.795655,
+        "z": 0.189258
+      }
+    },
+    {
+      "level": "retro-diner-006",
+      "screw": "Cooling Coil 4",
+      "total": 114,
+      "surfaceOwner": "Cooling Coil Assembly",
+      "mesh": "Horizontal Cooling Tube",
+      "depth": 0.14476,
+      "at": {
+        "x": 0.035,
+        "y": 0.48,
+        "z": -0.01
+      }
+    },
+    {
+      "level": "retro-diner-008",
+      "screw": "Spring Bed 0",
+      "total": 105,
+      "surfaceOwner": "Front Enamel Shell Assembly",
+      "mesh": "Seafoam Dial Housing",
+      "depth": 0.461108,
+      "at": {
+        "x": -0.76,
+        "y": 0.575,
+        "z": -0.5
+      }
+    },
+    {
+      "level": "retro-diner-008",
+      "screw": "Spring Bed 1",
+      "total": 105,
+      "surfaceOwner": "Front Enamel Shell Assembly",
+      "mesh": "Seafoam Dial Housing",
+      "depth": 0.715,
+      "at": {
+        "x": 0,
+        "y": 0.575,
+        "z": -0.5
+      }
+    },
+    {
+      "level": "retro-diner-008",
+      "screw": "Spring Bed 2",
+      "total": 105,
+      "surfaceOwner": "Front Enamel Shell Assembly",
+      "mesh": "Seafoam Dial Housing",
+      "depth": 0.461109,
+      "at": {
+        "x": 0.76,
+        "y": 0.575,
+        "z": -0.5
+      }
+    },
+    {
+      "level": "retro-diner-009",
+      "screw": "Control Pedestal 0",
+      "total": 120,
+      "surfaceOwner": "Rear Guard Assembly",
+      "mesh": "Real Wire Guard",
+      "depth": 2.645269,
+      "at": {
+        "x": -0.78,
+        "y": -1.53,
+        "z": 0.35
+      }
+    },
+    {
+      "level": "retro-diner-009",
+      "screw": "Control Pedestal 1",
+      "total": 120,
+      "surfaceOwner": "Rear Guard Assembly",
+      "mesh": "Guard Center Badge",
+      "depth": 2.48,
+      "at": {
+        "x": 0,
+        "y": -1.53,
+        "z": 0.35
+      }
+    },
+    {
+      "level": "retro-diner-009",
+      "screw": "Control Pedestal 1",
+      "total": 120,
+      "surfaceOwner": "Rear Guard Assembly",
+      "mesh": "Real Wire Guard",
+      "depth": 2.88273,
+      "at": {
+        "x": 0,
+        "y": -1.53,
+        "z": 0.35
+      }
+    },
+    {
+      "level": "retro-diner-009",
+      "screw": "Control Pedestal 2",
+      "total": 120,
+      "surfaceOwner": "Rear Guard Assembly",
+      "mesh": "Real Wire Guard",
+      "depth": 2.64527,
+      "at": {
+        "x": 0.78,
+        "y": -1.53,
+        "z": 0.35
+      }
+    },
+    {
+      "level": "retro-diner-011",
+      "screw": "Cold Liner 1",
+      "total": 120,
+      "surfaceOwner": "Right Freezer Lid Assembly",
+      "mesh": "Ivory Insulated Freezer Lid",
+      "depth": 1.638252,
+      "at": {
+        "x": 0,
+        "y": -0.385,
+        "z": -0.745
+      }
+    },
+    {
+      "level": "retro-diner-011",
+      "screw": "Cold Liner 1",
+      "total": 120,
+      "surfaceOwner": "Left Freezer Lid Assembly",
+      "mesh": "Ivory Insulated Freezer Lid",
+      "depth": 1.638252,
+      "at": {
+        "x": 0,
+        "y": -0.385,
+        "z": -0.745
+      }
+    },
+    {
+      "level": "retro-diner-011",
+      "screw": "Cold Liner 4",
+      "total": 120,
+      "surfaceOwner": "Right Freezer Lid Assembly",
+      "mesh": "Ivory Insulated Freezer Lid",
+      "depth": 1.638252,
+      "at": {
+        "x": 0,
+        "y": -0.385,
+        "z": -0.195
+      }
+    },
+    {
+      "level": "retro-diner-011",
+      "screw": "Cold Liner 4",
+      "total": 120,
+      "surfaceOwner": "Left Freezer Lid Assembly",
+      "mesh": "Ivory Insulated Freezer Lid",
+      "depth": 1.638252,
+      "at": {
+        "x": 0,
+        "y": -0.385,
+        "z": -0.195
+      }
+    },
+    {
+      "level": "retro-diner-011",
+      "screw": "Cold Liner 7",
+      "total": 120,
+      "surfaceOwner": "Right Freezer Lid Assembly",
+      "mesh": "Ivory Insulated Freezer Lid",
+      "depth": 1.638252,
+      "at": {
+        "x": 0,
+        "y": -0.385,
+        "z": 0.255
+      }
+    },
+    {
+      "level": "retro-diner-011",
+      "screw": "Cold Liner 7",
+      "total": 120,
+      "surfaceOwner": "Left Freezer Lid Assembly",
+      "mesh": "Ivory Insulated Freezer Lid",
+      "depth": 1.638251,
+      "at": {
+        "x": 0,
+        "y": -0.385,
+        "z": 0.255
+      }
+    },
+    {
+      "level": "seaside-workshop-001",
+      "screw": "Cabin Wiring 0",
+      "total": 135,
+      "surfaceOwner": "Rigging Assembly",
+      "mesh": "Side Shroud",
+      "depth": 2.379538,
+      "at": {
+        "x": -0.4,
+        "y": 0.215,
+        "z": 0.4
+      }
+    },
+    {
+      "level": "seaside-workshop-001",
+      "screw": "Cabin Wiring 2",
+      "total": 135,
+      "surfaceOwner": "Rigging Assembly",
+      "mesh": "Side Shroud",
+      "depth": 2.379548,
+      "at": {
+        "x": 0.4,
+        "y": 0.215,
+        "z": 0.4
+      }
+    },
+    {
+      "level": "seaside-workshop-001",
+      "screw": "Cockpit 4",
+      "total": 135,
+      "surfaceOwner": "Mast and Boom Assembly",
+      "mesh": "Teak Boom",
+      "depth": 0.839511,
+      "at": {
+        "x": 0,
+        "y": 0.48,
+        "z": 1.92
+      }
+    },
+    {
+      "level": "seaside-workshop-001",
+      "screw": "Deck Fittings 5",
+      "total": 135,
+      "surfaceOwner": "Deck Fittings Assembly",
+      "mesh": "Brass Cleat",
+      "depth": 2.715,
+      "at": {
+        "x": 0.81,
+        "y": 0.59,
+        "z": 1.925
+      }
+    },
+    {
+      "level": "seaside-workshop-001",
+      "screw": "Deck Fittings 5",
+      "total": 135,
+      "surfaceOwner": "Cabin Interior Assembly",
+      "mesh": "Cabin or Hatch Coaming",
+      "depth": 2.024974,
+      "at": {
+        "x": 0.81,
+        "y": 0.59,
+        "z": 1.925
+      }
+    },
+    {
+      "level": "seaside-workshop-001",
+      "screw": "Deck Fittings 5",
+      "total": 135,
+      "surfaceOwner": "Cockpit Assembly",
+      "mesh": "Cockpit Teak Bench",
+      "depth": 0.64614,
+      "at": {
+        "x": 0.81,
+        "y": 0.59,
+        "z": 1.925
+      }
+    },
+    {
+      "level": "seaside-workshop-001",
+      "screw": "Deck Fittings 5",
+      "total": 135,
+      "surfaceOwner": "Cabin Interior Assembly",
+      "mesh": "Navy Cabin Window",
+      "depth": 1.857998,
+      "at": {
+        "x": 0.81,
+        "y": 0.59,
+        "z": 1.925
+      }
+    },
+    {
+      "level": "seaside-workshop-004",
+      "screw": "Shoulder Plate 1",
+      "total": 135,
+      "surfaceOwner": "Front Window Assembly",
+      "mesh": "Front Brass Window Ring",
+      "depth": 2.483113,
+      "at": {
+        "x": 0,
+        "y": -0.843113,
+        "z": -1
+      }
+    },
+    {
+      "level": "seaside-workshop-004",
+      "screw": "Shoulder Plate 4",
+      "total": 135,
+      "surfaceOwner": "Rear Service Cover Assembly",
+      "mesh": "Rear Copper Service Cover",
+      "depth": 2.463113,
+      "at": {
+        "x": 0,
+        "y": -0.843113,
+        "z": 1
+      }
+    },
+    {
+      "level": "seaside-workshop-006",
+      "screw": "Lock Mechanism 4",
+      "total": 135,
+      "surfaceOwner": "Hidden Compartment Assembly",
+      "mesh": "Hidden Treasure Tray",
+      "depth": 0.404771,
+      "at": {
+        "x": 0,
+        "y": 0.4,
+        "z": -0.445
+      }
+    },
+    {
+      "level": "toy-shop-004",
+      "screw": "Boiler 9",
+      "total": 96,
+      "surfaceOwner": "Boiler Assembly",
+      "mesh": "Boiler Pipe",
+      "depth": 0.101679,
+      "at": {
+        "x": 0.39,
+        "y": -0.279508,
+        "z": -0.647826
+      }
+    },
+    {
+      "level": "toy-shop-004",
+      "screw": "Boiler 9",
+      "total": 96,
+      "surfaceOwner": "Chassis Assembly",
+      "mesh": "Engine Frame",
+      "depth": 0.299428,
+      "at": {
+        "x": 0.39,
+        "y": -0.279508,
+        "z": -0.647826
+      }
+    },
+    {
+      "level": "toy-shop-004",
+      "screw": "Boiler 9",
+      "total": 96,
+      "surfaceOwner": "Engine Assembly",
+      "mesh": "Engine Panel",
+      "depth": 0.256016,
+      "at": {
+        "x": 0.39,
+        "y": -0.279508,
+        "z": -0.647826
+      }
+    },
+    {
+      "level": "toy-shop-005",
+      "screw": "Gearbox 0",
+      "total": 96,
+      "surfaceOwner": "Tail Assembly",
+      "mesh": "Tailplane",
+      "depth": 0.667014,
+      "at": {
+        "x": -1.15,
+        "y": 0.17,
+        "z": -0.305
+      }
+    },
+    {
+      "level": "toy-shop-005",
+      "screw": "Gearbox 4",
+      "total": 96,
+      "surfaceOwner": "Cockpit Assembly",
+      "mesh": "Upper Fuselage",
+      "depth": 0.169016,
+      "at": {
+        "x": 0.7,
+        "y": 0.17,
+        "z": -0.305
+      }
+    },
+    {
+      "level": "toy-shop-005",
+      "screw": "Spring 0",
+      "total": 96,
+      "surfaceOwner": "Tail Assembly",
+      "mesh": "Tailplane",
+      "depth": 0.447013,
+      "at": {
+        "x": -1.15,
+        "y": 0.17,
+        "z": -0.525
+      }
+    },
+    {
+      "level": "toy-shop-016",
+      "screw": "Rose Car 5",
+      "total": 120,
+      "surfaceOwner": "Mint Car Assembly",
+      "mesh": "Passenger Back",
+      "depth": 0.41982,
+      "at": {
+        "x": -0.979134,
+        "y": -0.119188,
+        "z": 0.075073
+      }
+    },
+    {
+      "level": "toy-shop-016",
+      "screw": "Rose Car 5",
+      "total": 120,
+      "surfaceOwner": "Mint Car Assembly",
+      "mesh": "Passenger Seat",
+      "depth": 0.381859,
+      "at": {
+        "x": -0.979134,
+        "y": -0.119188,
+        "z": 0.075073
+      }
+    },
+    {
+      "level": "toy-shop-017",
+      "screw": "Engine Cover 3",
+      "total": 90,
+      "surfaceOwner": "Cockpit Assembly",
+      "mesh": "Cockpit Instrument Panel",
+      "depth": 1.772152,
+      "at": {
+        "x": -0.33,
+        "y": -0.78,
+        "z": -0.1
+      }
+    },
+    {
+      "level": "toy-shop-017",
+      "screw": "Engine Cover 4",
+      "total": 90,
+      "surfaceOwner": "Cockpit Assembly",
+      "mesh": "Cockpit Instrument Panel",
+      "depth": 1.772152,
+      "at": {
+        "x": 0.03,
+        "y": -0.78,
+        "z": -0.1
+      }
+    },
+    {
+      "level": "toy-shop-017",
+      "screw": "Engine Cover 5",
+      "total": 90,
+      "surfaceOwner": "Cockpit Assembly",
+      "mesh": "Cockpit Instrument Panel",
+      "depth": 1.772152,
+      "at": {
+        "x": 0.35,
+        "y": -0.78,
+        "z": -0.1
+      }
+    },
+    {
+      "level": "vintage-arcade-001",
+      "screw": "Ball Return 0",
+      "total": 120,
+      "surfaceOwner": "Playfield Assembly",
+      "mesh": "Ivory Playfield",
+      "depth": 0.081889,
+      "at": {
+        "x": -0.960001,
+        "y": -0.227081,
+        "z": -2.04965
+      }
+    },
+    {
+      "level": "vintage-arcade-001",
+      "screw": "Ball Return 1",
+      "total": 120,
+      "surfaceOwner": "Playfield Assembly",
+      "mesh": "Ivory Playfield",
+      "depth": 0.08189,
+      "at": {
+        "x": -0.32,
+        "y": -0.227082,
+        "z": -2.04965
+      }
+    },
+    {
+      "level": "vintage-arcade-001",
+      "screw": "Ball Return 2",
+      "total": 120,
+      "surfaceOwner": "Playfield Assembly",
+      "mesh": "Ivory Playfield",
+      "depth": 0.08189,
+      "at": {
+        "x": 0.34,
+        "y": -0.227082,
+        "z": -2.04965
+      }
+    },
+    {
+      "level": "vintage-arcade-001",
+      "screw": "Ball Return 3",
+      "total": 120,
+      "surfaceOwner": "Playfield Assembly",
+      "mesh": "Ivory Playfield",
+      "depth": 0.08189,
+      "at": {
+        "x": 0.97,
+        "y": -0.227082,
+        "z": -2.04965
+      }
+    },
+    {
+      "level": "vintage-arcade-002",
+      "screw": "Monitor 0",
+      "total": 126,
+      "surfaceOwner": "Speaker Panel Assembly",
+      "mesh": "Speaker Housing",
+      "depth": 0.203791,
+      "at": {
+        "x": -0.9,
+        "y": 1.535395,
+        "z": -0.151068
+      }
+    },
+    {
+      "level": "vintage-arcade-002",
+      "screw": "Monitor 1",
+      "total": 126,
+      "surfaceOwner": "Speaker Panel Assembly",
+      "mesh": "Speaker Housing",
+      "depth": 0.203791,
+      "at": {
+        "x": -0.3,
+        "y": 1.535395,
+        "z": -0.151068
+      }
+    },
+    {
+      "level": "vintage-arcade-002",
+      "screw": "Monitor 10",
+      "total": 126,
+      "surfaceOwner": "Cabinet Shell Assembly",
+      "mesh": "Plum Cabinet Side",
+      "depth": 0.17851,
+      "at": {
+        "x": 1.042724,
+        "y": 0.488683,
+        "z": -0.531043
+      }
+    },
+    {
+      "level": "vintage-arcade-002",
+      "screw": "Monitor 11",
+      "total": 126,
+      "surfaceOwner": "Cabinet Shell Assembly",
+      "mesh": "Plum Cabinet Side",
+      "depth": 0.166199,
+      "at": {
+        "x": 1.042724,
+        "y": 1.08069,
+        "z": -0.31557
+      }
+    },
+    {
+      "level": "vintage-arcade-002",
+      "screw": "Monitor 2",
+      "total": 126,
+      "surfaceOwner": "Speaker Panel Assembly",
+      "mesh": "Speaker Housing",
+      "depth": 0.203791,
+      "at": {
+        "x": 0.32,
+        "y": 1.535395,
+        "z": -0.151068
+      }
+    },
+    {
+      "level": "vintage-arcade-002",
+      "screw": "Monitor 3",
+      "total": 126,
+      "surfaceOwner": "Speaker Panel Assembly",
+      "mesh": "Speaker Housing",
+      "depth": 0.199623,
+      "at": {
+        "x": 0.91,
+        "y": 1.535395,
+        "z": -0.151068
+      }
+    },
+    {
+      "level": "vintage-arcade-002",
+      "screw": "Monitor 8",
+      "total": 126,
+      "surfaceOwner": "Cabinet Shell Assembly",
+      "mesh": "Plum Cabinet Side",
+      "depth": 0.177656,
+      "at": {
+        "x": -1.042724,
+        "y": 0.488683,
+        "z": -0.531043
+      }
+    },
+    {
+      "level": "vintage-arcade-002",
+      "screw": "Monitor 9",
+      "total": 126,
+      "surfaceOwner": "Cabinet Shell Assembly",
+      "mesh": "Plum Cabinet Side",
+      "depth": 0.165345,
+      "at": {
+        "x": -1.042724,
+        "y": 1.080689,
+        "z": -0.31557
+      }
+    },
+    {
+      "level": "vintage-arcade-006",
+      "screw": "Court Deck 16",
+      "total": 150,
+      "surfaceOwner": "Score Header Assembly",
+      "mesh": "Blue Score Header",
+      "depth": 3.14371,
+      "at": {
+        "x": -1.37,
+        "y": 0.091173,
+        "z": 2.64
+      }
+    },
+    {
+      "level": "vintage-arcade-007",
+      "screw": "Coin Mechanism 0",
+      "total": 150,
+      "surfaceOwner": "Ticket Panel Assembly",
+      "mesh": "Ivory Ticket Panel",
+      "depth": 0.407502,
+      "at": {
+        "x": -0.84,
+        "y": -0.575,
+        "z": -1.355
+      }
+    },
+    {
+      "level": "vintage-arcade-007",
+      "screw": "Coin Mechanism 1",
+      "total": 150,
+      "surfaceOwner": "Ticket Panel Assembly",
+      "mesh": "Ivory Ticket Panel",
+      "depth": 0.467526,
+      "at": {
+        "x": 0,
+        "y": -0.625,
+        "z": -1.355
+      }
+    },
+    {
+      "level": "vintage-arcade-007",
+      "screw": "Coin Mechanism 2",
+      "total": 150,
+      "surfaceOwner": "Ticket Panel Assembly",
+      "mesh": "Ivory Ticket Panel",
+      "depth": 0.407502,
+      "at": {
+        "x": 0.84,
+        "y": -0.575,
+        "z": -1.355
+      }
+    },
+    {
+      "level": "vintage-arcade-008",
+      "screw": "Platform Sensors 4",
+      "total": 120,
+      "surfaceOwner": "Right Dance Platform Assembly",
+      "mesh": "Chrome Dance Platform",
+      "depth": 0.240919,
+      "at": {
+        "x": 0,
+        "y": -1.025,
+        "z": -0.83
+      }
+    },
+    {
+      "level": "vintage-arcade-008",
+      "screw": "Platform Sensors 4",
+      "total": 120,
+      "surfaceOwner": "Left Dance Platform Assembly",
+      "mesh": "Chrome Dance Platform",
+      "depth": 0.240919,
+      "at": {
+        "x": 0,
+        "y": -1.025,
+        "z": -0.83
+      }
+    },
+    {
+      "level": "vintage-arcade-009",
+      "screw": "Engine Core 0",
+      "total": 120,
+      "surfaceOwner": "Engine Core Assembly",
+      "mesh": "Engine Side Cover",
+      "depth": 0.12502,
+      "at": {
+        "x": -0.53498,
+        "y": -0.76,
+        "z": -0.22
+      }
+    },
+    {
+      "level": "vintage-arcade-009",
+      "screw": "Race Display 1",
+      "total": 120,
+      "surfaceOwner": "Saddle Seat Assembly",
+      "mesh": "Red Tail Cowl",
+      "depth": 0.473078,
+      "at": {
+        "x": 0,
+        "y": 0.325,
+        "z": 2.05
+      }
+    },
+    {
+      "level": "vintage-arcade-010",
+      "screw": "Home Defense Rod 4",
+      "total": 120,
+      "surfaceOwner": "Near Goal Panel Assembly",
+      "mesh": "Walnut Goal Header",
+      "depth": 0.922712,
+      "at": {
+        "x": 0.018,
+        "y": 0.74,
+        "z": -1.735
+      }
+    }
+  ]
+}

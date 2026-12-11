@@ -24,6 +24,7 @@ namespace ScrewPuzzle
 
         private void Awake()
         {
+            string collection=WorkshopCollections.ForScene(UnityEngine.SceneManagement.SceneManager.GetActiveScene().path);
             WorkshopMusic.EnsurePlaying();
             var camera = new GameObject("Board Select Camera").AddComponent<Camera>();
             camera.clearFlags = CameraClearFlags.SolidColor;
@@ -36,7 +37,7 @@ namespace ScrewPuzzle
             backdrop.rectTransform.anchorMin = Vector2.zero;
             backdrop.rectTransform.anchorMax = Vector2.one;
             backdrop.rectTransform.offsetMin = backdrop.rectTransform.offsetMax = Vector2.zero;
-            backdrop.texture = Resources.Load<Texture2D>("Art/Workshop/Toy-Shop-Background");
+            backdrop.texture = Resources.Load<Texture2D>(WorkshopCollections.Background(collection));
             backdrop.raycastTarget = false;
             var wash = new GameObject("Background Softening", typeof(RectTransform), typeof(Image)).GetComponent<Image>();
             wash.transform.SetParent(canvas.transform, false);
@@ -50,9 +51,11 @@ namespace ScrewPuzzle
             if (FindFirstObjectByType<EventSystem>() == null)
                 new GameObject("EventSystem", typeof(EventSystem), typeof(StandaloneInputModule));
             CreateRoundedSprite();
+            gameObject.AddComponent<WorkshopLivesPresentation>().Configure(layout);
             headerBacking = Panel("Title Backing", layout, Vector2.zero, Vector2.one, new Color(0.98f, 0.95f, 0.88f, 0.92f)).rectTransform;
-            heading = Label(layout, "THE TOY SHOP", Vector2.zero, new Vector2(680, 90), 54).rectTransform;
-            subtitle = Label(layout, "Toy Shop: " + ThreeDBoardProgress.CollectionStatus, Vector2.zero, new Vector2(620, 70), 28).rectTransform;
+            heading = Label(layout, "THE "+WorkshopCollections.Name(collection).ToUpperInvariant(), Vector2.zero, new Vector2(680, 90), 54).rectTransform;
+            subtitle = Label(layout, WorkshopCollections.Name(collection)+": " + WorkshopCollections.Status(collection), Vector2.zero, new Vector2(620, 70), 28).rectTransform;
+            if(collection==WorkshopCollections.SeasideWorkshop){var titleText=heading.GetComponent<Text>();titleText.fontSize=38;titleText.horizontalOverflow=HorizontalWrapMode.Overflow;var subtitleText=subtitle.GetComponent<Text>();subtitleText.resizeTextForBestFit=true;subtitleText.resizeTextMinSize=18;subtitleText.resizeTextMaxSize=23;}
             var soundButton = Panel("Sound", layout, Vector2.zero, new Vector2(180, 64), new Color(0.78f, 0.72f, 0.61f));
             soundControl = soundButton.rectTransform;
             soundButton.raycastTarget = true;
@@ -76,11 +79,8 @@ namespace ScrewPuzzle
             scroll.horizontal = false;
             scroll.movementType = ScrollRect.MovementType.Clamped;
             scroll.scrollSensitivity = 35;
-            MakeCard(ThreeDBoardProgress.Radio, "Radio", "Art/Workshop/Shelf-Radio", new Color(0.57f, 0.32f, 0.15f), ThreeDBoardNavigation.OpenRadio);
-            MakeCard(ThreeDBoardProgress.ToyCar, "Toy Car", "Art/Workshop/Shelf-Car", new Color(0.70f, 0.19f, 0.12f), ThreeDBoardNavigation.OpenToyCar);
-            MakeCard(ThreeDBoardProgress.ToyRobot, "Toy Robot", "Art/Workshop/Shelf-Robot", new Color(.49f, .34f, .66f), ThreeDBoardNavigation.OpenToyRobot);
-            MakeCard(ThreeDBoardProgress.ToyTrain, "Toy Train", "Art/Workshop/Shelf-Train", new Color(0.18f, 0.40f, 0.24f), ThreeDBoardNavigation.OpenToyTrain);
-            MakeCard(ThreeDBoardProgress.ToyPlane, "Toy Airplane", "Art/Workshop/Shelf-Plane", new Color(.24f, .47f, .82f), ThreeDBoardNavigation.OpenToyPlane);
+            foreach(var level in WorkshopCollections.Levels(collection))MakeCard(level);
+            if(collection==WorkshopCollections.VintageArcade)MakeCard(WorkshopExperiments.Challenge);
             footerBacking = Panel("Footer Backing", layout, Vector2.zero, new Vector2(800, 65), new Color(0.98f, 0.95f, 0.88f, 0.92f)).rectTransform;
             footerBacking.GetComponent<Image>().raycastTarget = true;
             footerBacking.gameObject.AddComponent<Button>().onClick.AddListener(ThreeDBoardNavigation.OpenCategories);
@@ -103,17 +103,51 @@ namespace ScrewPuzzle
             rounded = Sprite.Create(roundedTexture, new Rect(0, 0, 64, 64), Vector2.one * 0.5f, 100, 0, SpriteMeshType.FullRect, new Vector4(20, 20, 20, 20));
         }
 
-        private void MakeCard(string boardId, string name, string resource, Color accent, UnityEngine.Events.UnityAction action)
+        private void MakeCard(WorkshopLevel level)
         {
+            string boardId=level.Id,name=level.CardName,resource=level.Artwork;
+            bool unlocked=WorkshopLevelProgress.IsUnlocked(level.Id);
+            Color accent=unlocked?level.Accent:new Color(.44f,.44f,.41f);
+            UnityEngine.Events.UnityAction action=()=>ThreeDBoardNavigation.OpenLevel(level.Id);
             shadows.Add(Panel(name + " Shadow", content, Vector2.zero, Vector2.one, new Color(0.25f, 0.16f, 0.09f, 0.18f)).rectTransform);
             var card = Panel("Play " + name, content, Vector2.zero, Vector2.one, new Color(0.98f, 0.95f, 0.88f));
             cards.Add(card.rectTransform);
             card.raycastTarget = true;
-            card.gameObject.AddComponent<Button>().onClick.AddListener(action);
-            string lesson = boardId == ThreeDBoardProgress.Radio ? "1. RADIO" : boardId == ThreeDBoardProgress.ToyCar ? "2. RACE CAR" : boardId == ThreeDBoardProgress.ToyRobot ? "3. TOY ROBOT" : boardId == ThreeDBoardProgress.ToyTrain ? "4. TOY TRAIN" : "5. TOY AIRPLANE";
-            Label(card.transform, lesson, new Vector2(0, 130), new Vector2(320, 44), 32);
+            var cardButton=card.gameObject.AddComponent<Button>();cardButton.onClick.AddListener(action);cardButton.interactable=unlocked;
+            var levelTitle=Label(card.transform,level.Number==0?"CHALLENGE LAB • PROTOTYPE":WorkshopProgressionPaths.Label(level)+" • "+level.Name.ToUpperInvariant(),new Vector2(0,130),new Vector2(320,44),30);
+            levelTitle.resizeTextForBestFit=true;levelTitle.resizeTextMinSize=18;levelTitle.resizeTextMaxSize=30;
             bool completed = ThreeDBoardProgress.IsCompleted(boardId);
-            var badge = Label(card.transform, ThreeDBoardProgress.Status(boardId), new Vector2(0, 98), new Vector2(320, 24), 18);
+            var badge = Label(card.transform, unlocked?ThreeDBoardProgress.Status(boardId):"LOCKED • FINISH LEVEL "+(level.Number-1), new Vector2(0, 98), new Vector2(320, 24), 18);
+            if(level.Id=="retro-diner-007" && !unlocked)badge.text="LOCKED • FINISH SODA FOUNTAIN";
+            if(level.Id=="retro-diner-008" && !unlocked)badge.text="LOCKED • FINISH WAFFLE IRON";
+            if(level.Id=="vintage-arcade-012" && !unlocked)badge.text="LOCKED • FINISH PRIZE WHEEL";
+            if(level.Id=="vintage-arcade-011" && !unlocked)badge.text="LOCKED • FINISH FOOSBALL TABLE";
+            if(level.Id=="seaside-workshop-012" && !unlocked)badge.text="LOCKED • FINISH OUTBOARD MOTOR";
+            if(level.Id=="seaside-workshop-011" && !unlocked)badge.text="LOCKED • FINISH MARINE COMPASS";
+            if(level.Id=="seaside-workshop-010" && !unlocked)badge.text="LOCKED • FINISH ANCHOR WINCH";
+            if(level.Id=="seaside-workshop-009" && !unlocked)badge.text="LOCKED • FINISH SHIP’S WHEEL";
+            if(level.Id=="seaside-workshop-008" && !unlocked)badge.text="LOCKED • FINISH FISHING REEL";
+            if(level.Id=="seaside-workshop-007" && !unlocked)badge.text="LOCKED • FINISH TREASURE CHEST";
+            if(level.Id=="music-room-012" && !unlocked)badge.text="LOCKED • FINISH MUSIC BOX";
+            if(level.Id=="music-room-011" && !unlocked)badge.text="LOCKED • FINISH CLARINET";
+            if(level.Id=="music-room-010" && !unlocked)badge.text="LOCKED • FINISH CONCERT HARP";
+            if(level.Id=="music-room-009" && !unlocked)badge.text="LOCKED • FINISH TRUMPET";
+            if(level.Id=="music-room-008" && !unlocked)badge.text="LOCKED • FINISH VIOLIN";
+            if(level.Id=="music-room-007" && !unlocked)badge.text="LOCKED • FINISH GRAND PIANO";
+            if(level.Id=="vintage-arcade-010" && !unlocked)badge.text="LOCKED • FINISH MOTORCYCLE RACING CABINET";
+            if(level.Id=="vintage-arcade-009" && !unlocked)badge.text="LOCKED • FINISH DANCE ARCADE MACHINE";
+            if(level.Id=="vintage-arcade-008" && !unlocked)badge.text="LOCKED • FINISH WHAC-A-MOLE";
+            if(level.Id=="vintage-arcade-007" && !unlocked)badge.text="LOCKED • FINISH TABLETOP BASKETBALL";
+            if(level.Id=="retro-diner-012" && !unlocked)badge.text="LOCKED • FINISH ICE CREAM CART";
+            if(level.Id=="retro-diner-011" && !unlocked)badge.text="LOCKED • FINISH PIE DISPLAY CASE";
+            if(level.Id=="retro-diner-010" && !unlocked)badge.text="LOCKED • FINISH TABLETOP FAN";
+            if(level.Id=="retro-diner-009" && !unlocked)badge.text="LOCKED • FINISH COUNTERTOP SCALE";
+            if(level.Number==0)badge.text=unlocked?"TEST BOARD • 45 SCREWS • 5 COLORS":"COMPLETE LEVEL 18 TO TRY";
+            else if(unlocked)badge.text += " • " + (level.Number>6?"RACK + LAYERS":WorkshopLearningGuide.Focus(level.BoardId));
+            if(completed && boardId==WorkshopCarReplay.LevelId)badge.text=WorkshopCarReplay.Status;
+            badge.resizeTextForBestFit=true;
+            badge.resizeTextMinSize=13;
+            badge.resizeTextMaxSize=18;
             badge.gameObject.name = name + (completed ? " Completed" : " Status");
             badge.color = new Color(0.12f, 0.38f, 0.28f);
             // The soft grounding shadow and shelf sit behind the actual rendered game model.
@@ -128,9 +162,10 @@ namespace ScrewPuzzle
             PrototypeLevelBuilder.SetRect(image.rectTransform, Vector2.one * 0.5f, Vector2.one * 0.5f, new Vector2(0, 12), new Vector2(320, 160));
             var play = Panel("Start " + name, card.transform, new Vector2(0, -116), new Vector2(240, 72), accent);
             play.raycastTarget = true;
-            play.gameObject.AddComponent<Button>().onClick.AddListener(action);
-            var label = Label(play.transform, WorkshopRunSave.HasRun(boardId) ? "RESUME  →" : completed ? "REPLAY  →" : "PLAY  →", Vector2.zero, new Vector2(230, 68), 27);
+            var playButton=play.gameObject.AddComponent<Button>();playButton.onClick.AddListener(action);playButton.interactable=unlocked;
+            var label = Label(play.transform, !unlocked?"LOCKED":WorkshopRunSave.HasRun(boardId) ? "RESUME  →" : completed ? "REPLAY  →" : level.Number==0?"TRY PROTOTYPE":"PLAY  →", Vector2.zero, new Vector2(230, 68), 27);
             label.color = new Color(1f, 0.97f, 0.88f);
+            if(completed && boardId==WorkshopCarReplay.LevelId && !WorkshopRunSave.HasRun(boardId))label.text="REPLAY +"+WorkshopCarReplay.Reward(WorkshopCarReplay.Preview());
         }
 
         private Image Panel(string name, Transform parent, Vector2 position, Vector2 size, Color color)
@@ -213,3 +248,6 @@ namespace ScrewPuzzle
         }
     }
 }
+
+
+

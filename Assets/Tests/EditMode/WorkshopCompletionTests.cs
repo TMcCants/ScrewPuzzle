@@ -13,9 +13,12 @@ namespace ScrewPuzzle.Tests
         [Test]
         public void NextToy_CyclesThroughAllBoards()
         {
-            Assert.That(ThreeDBoardNavigation.NextScene(ThreeDBoardProgress.Radio), Is.EqualTo(ThreeDBoardNavigation.ToyCar));
-            Assert.That(ThreeDBoardNavigation.NextScene(ThreeDBoardProgress.ToyCar), Is.EqualTo(ThreeDBoardNavigation.ToyRobot));
-            Assert.That(ThreeDBoardNavigation.NextScene(ThreeDBoardProgress.ToyRobot), Is.EqualTo(ThreeDBoardNavigation.ToyTrain));
+            foreach(var level in WorkshopLevels.All)
+            {
+                string expected=WorkshopLevels.Next(level.Id)?.Scene ??
+                    WorkshopCollections.Selector(level.CollectionId);
+                Assert.That(ThreeDBoardNavigation.NextScene(level.Id),Is.EqualTo(expected),level.Name);
+            }
         }
 
         [UnityTest]
@@ -23,6 +26,7 @@ namespace ScrewPuzzle.Tests
         {
             EditorSceneManager.OpenScene(ThreeDBoardNavigation.Radio);
             yield return new EnterPlayMode();
+            Time.timeScale=8; // Exercise all full-size boards within the test runner's time limit.
             yield return null;
             foreach (string scene in new[] { ThreeDBoardNavigation.Radio, ThreeDBoardNavigation.ToyCar, ThreeDBoardNavigation.ToyRobot })
             {
@@ -44,22 +48,34 @@ namespace ScrewPuzzle.Tests
                     yield return Win(scene, puzzle);
                     Assert.That(celebration.IsVisible, Is.True);
                 }
-                GameObject.Find(scene == ThreeDBoardNavigation.ToyRobot ? "Back to Shop" : "Next Toy").GetComponent<Button>().onClick.Invoke();
+                GameObject.Find("Next Toy").GetComponent<Button>().onClick.Invoke();
                 yield return null;
                 yield return null;
+                if(scene==ThreeDBoardNavigation.ToyRobot)
+                {
+                    Assert.That(SceneManager.GetActiveScene().path,Is.EqualTo(ThreeDBoardNavigation.ToyTrain));
+                    GameObject.Find("Back Home").GetComponent<Button>().onClick.Invoke();yield return null;yield return null;
+                }
                 Assert.That(Object.FindObjectsByType<AudioListener>(FindObjectsSortMode.None).Length, Is.EqualTo(1));
             }
-            Assert.That(SceneManager.GetActiveScene().path, Is.EqualTo(ThreeDBoardNavigation.Selector));
+            Assert.That(SceneManager.GetActiveScene().path, Is.EqualTo(ThreeDBoardNavigation.Home));
             Assert.That(Object.FindFirstObjectByType<WorkshopCompletion>(), Is.Null);
         }
 
         private static IEnumerator Win(string scene, Radio3DPuzzle puzzle)
         {
+            if(scene==ThreeDBoardNavigation.Radio || scene==ThreeDBoardNavigation.ToyCar)
+            {
+                var input=Object.FindFirstObjectByType<Radio3DInteraction>();
+                while(puzzle.RemovedCount<input.TotalCount)
+                {var screw=input.FindHint();Assert.That(screw,Is.Not.Null);yield return Take(screw.name,puzzle);}
+                Assert.That(puzzle.State,Is.EqualTo(Radio3DPuzzle.PuzzleState.Won));yield break;
+            }
             if (scene != ThreeDBoardNavigation.Radio)
             {
                 string[] route = scene == ThreeDBoardNavigation.ToyRobot
-                    ? new[] { "Chest 0", "Chest 1", "Chest 2", "Right 1", "Back 1", "Left 1", "Back 0", "Back 2", "Left 0", "Inner 0", "Inner 1", "Inner 2", "Core 0", "Core 1", "Right 0", "Left 2", "Right 2", "Core 2" }
-                    : new[] { "Near 0", "Near 1", "Near 2", "Far 0", "Far 2", "Rear 1", "Nose 0", "Nose 1", "Inner 0", "Inner 1", "Rear 2", "Nose 2", "Far 1", "Rear 0", "Inner 2" };
+                    ? (WorkshopRobot60Layout.UsesLayout(puzzle.LayoutSeed)?new WorkshopRobot60Recipe().Solution:ToyRobot3DPrototypeBootstrap.Solution)
+                    : ToyCar3DPrototypeBootstrap.Solution;
                 foreach (string screw in route) yield return Take(screw, puzzle);
                 Assert.That(puzzle.State, Is.EqualTo(Radio3DPuzzle.PuzzleState.Won));
                 yield break;
@@ -86,6 +102,7 @@ namespace ScrewPuzzle.Tests
             Assert.That(puzzle.IsBusy, Is.False);
         }
         [UnityTearDown]
-        public IEnumerator LeavePlayMode() { if (Application.isPlaying) yield return new ExitPlayMode(); }
+        public IEnumerator LeavePlayMode() { Time.timeScale=1;if (Application.isPlaying) yield return new ExitPlayMode(); }
     }
 }
+

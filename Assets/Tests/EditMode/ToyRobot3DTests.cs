@@ -9,9 +9,9 @@ namespace ScrewPuzzle.Tests
     public sealed class ToyRobot3DTests : WorkshopRunTestIsolation
     {
         [UnityTest]
-        public IEnumerator Robot_AllFacesAndInnerLayer_ClearWithFreeTrays_AndRestart()
+        public IEnumerator LegacyRobot_AllFacesAndInnerLayer_ClearWithFreeTrays_AndRestart()
         {
-            EditorSceneManager.OpenScene(ThreeDBoardNavigation.Selector);
+            WorkshopRunSave.Write("toy-shop-003","legacy-rebuild",new int[0],0,"legacy");EditorSceneManager.OpenScene(ThreeDBoardNavigation.Selector);
             yield return new EnterPlayMode();
             yield return null;
             GameObject.Find("Play Toy Robot").GetComponent<UnityEngine.UI.Button>().onClick.Invoke();
@@ -24,7 +24,7 @@ namespace ScrewPuzzle.Tests
             var processor = GameObject.Find("Core Processor");
             var head = GameObject.Find("Head Details");
             var limbs = GameObject.Find("Left Limb Details");
-            Assert.That(head.transform.parent.name, Is.EqualTo("Back Assembly"));
+            Assert.That(head.transform.parent.name, Is.EqualTo("Head Service Assembly"));
             Assert.That(limbs.transform.parent.name, Is.EqualTo("Left Assembly"));
             var backdrop = GameObject.Find("Robot Workshop Background");
             Assert.That(backdrop, Is.Not.Null);
@@ -34,7 +34,7 @@ namespace ScrewPuzzle.Tests
             Assert.That(motor.transform.parent.name, Is.EqualTo("Inner Assembly"));
             Assert.That(processor.transform.parent.name, Is.EqualTo("Core Assembly"));
             Assert.That(Object.FindFirstObjectByType<ToyRobot3DPrototypeBootstrap>(), Is.Not.Null);
-            Assert.That(input.TotalCount, Is.EqualTo(18));
+            Assert.That(input.TotalCount, Is.EqualTo(90));
             Quaternion initial = input.Radio.localRotation;
             var inner = GameObject.Find("Inner 0").GetComponent<Radio3DScrew>();
             var core = GameObject.Find("Core 0").GetComponent<Radio3DScrew>();
@@ -50,7 +50,7 @@ namespace ScrewPuzzle.Tests
                 Physics.SyncTransforms();
                 Assert.That(input.PickScrew(input.View.WorldToScreenPoint(inner.transform.position)), Is.Not.EqualTo(inner));
             }
-            foreach (string name in new[] { "Chest 0", "Chest 1", "Chest 2", "Right 1", "Back 1", "Left 1", "Back 0", "Back 2", "Left 0", "Inner 0", "Inner 1", "Inner 2", "Core 0", "Core 1", "Right 0", "Left 2", "Right 2", "Core 2" })
+            foreach (string name in ToyRobot3DPrototypeBootstrap.Solution)
             {
                 var screw = GameObject.Find(name).GetComponent<Radio3DScrew>();
                 Vector3 normal = input.Radio.InverseTransformDirection(screw.transform.up);
@@ -64,15 +64,15 @@ namespace ScrewPuzzle.Tests
                 float deadline = Time.realtimeSinceStartup + 5f;
                 while (puzzle.IsBusy && Time.realtimeSinceStartup < deadline) yield return null;
                 Assert.That(puzzle.IsBusy, Is.False);
-                Assert.That(ThreeDBoardProgress.IsCompleted(ThreeDBoardProgress.ToyRobot), Is.EqualTo(name == "Core 2"));
+                Assert.That(ThreeDBoardProgress.IsCompleted(ThreeDBoardProgress.ToyRobot), Is.EqualTo(puzzle.RemovedCount==input.TotalCount));
                 Assert.That(puzzle.Trays[2].IsOpen, Is.False);
-                if (name == "Chest 2") { Assert.That(inner.IsAccessible, Is.True); Assert.That(core.IsAccessible, Is.False); }
-                if (name == "Inner 2") { Assert.That(core.IsAccessible, Is.True); Assert.That(puzzle.State, Is.EqualTo(Radio3DPuzzle.PuzzleState.Playing)); }
+                if (name == "Chest 11") { Assert.That(inner.IsAccessible, Is.True); Assert.That(core.IsAccessible, Is.False); }
+                if (name == "Inner 11") { Assert.That(core.IsAccessible, Is.True); Assert.That(puzzle.State, Is.EqualTo(Radio3DPuzzle.PuzzleState.Playing)); }
                 if (name == "Right 2") Assert.That(puzzle.State, Is.EqualTo(Radio3DPuzzle.PuzzleState.Playing));
             }
             Assert.That(puzzle.State, Is.EqualTo(Radio3DPuzzle.PuzzleState.Won));
-            Assert.That(puzzle.ClearedCount, Is.EqualTo(18));
-            Assert.That(puzzle.ReleasedPlateCount, Is.EqualTo(6));
+            Assert.That(puzzle.ClearedCount, Is.EqualTo(90));
+            Assert.That(puzzle.ReleasedPlateCount, Is.EqualTo(8));
             Assert.That(motor.activeInHierarchy, Is.False);
             Assert.That(processor.activeInHierarchy, Is.False);
             Assert.That(head.activeInHierarchy, Is.False);
@@ -105,33 +105,35 @@ namespace ScrewPuzzle.Tests
         [UnityTest]
         public IEnumerator Restart_DuringInnerRelease_RelocksCoreAndRestoresQueue()
         {
-            EditorSceneManager.OpenScene(ThreeDBoardNavigation.ToyRobot);
+            WorkshopRunSave.Write("toy-shop-003","legacy-rebuild",new int[0],0,"legacy");EditorSceneManager.OpenScene(ThreeDBoardNavigation.ToyRobot);
             yield return new EnterPlayMode(); yield return null;
             var input = Object.FindFirstObjectByType<Radio3DInteraction>();
             var puzzle = input.GetComponent<Radio3DPuzzle>();
             var innerPlate = GameObject.Find("Inner Assembly").GetComponent<Radio3DPlate>();
             var core = GameObject.Find("Core 0").GetComponent<Radio3DScrew>();
-            foreach (string name in new[] { "Chest 0", "Chest 1", "Chest 2", "Right 1", "Back 1", "Left 1", "Back 0", "Back 2", "Left 0", "Inner 0", "Inner 1" })
+            ScrewColorId firstTrayColor = puzzle.Trays[0].Color;
+            ScrewColorId secondTrayColor = puzzle.Trays[1].Color;
+            foreach (string name in ToyRobot3DPrototypeBootstrap.InnerReleaseSetup)
             {
                 Assert.That(puzzle.TryAdd(GameObject.Find(name).GetComponent<Radio3DScrew>()), Is.True);
                 float deadline = Time.realtimeSinceStartup + 8;
                 while (puzzle.IsBusy && Time.realtimeSinceStartup < deadline) yield return null;
                 Assert.That(puzzle.IsBusy, Is.False);
             }
-            Assert.That(puzzle.TryAdd(GameObject.Find("Inner 2").GetComponent<Radio3DScrew>()), Is.True);
+            Assert.That(puzzle.TryAdd(GameObject.Find("Inner 11").GetComponent<Radio3DScrew>()), Is.True);
             float releaseDeadline = Time.realtimeSinceStartup + 8;
             while (!innerPlate.IsAnimating && Time.realtimeSinceStartup < releaseDeadline) yield return null;
             Assert.That(innerPlate.IsAnimating, Is.True);
-            Assert.That(core.IsAccessible, Is.False);
+            Assert.That(core.IsAccessible, Is.True, "The released inner plate no longer physically blocks the core.");
             input.ResetExperiment();
             yield return null;
             Assert.That(core.IsAccessible, Is.False);
             Assert.That(innerPlate.IsReleased, Is.False);
             Assert.That(innerPlate.gameObject.activeSelf, Is.True);
             Assert.That(puzzle.RemovedCount, Is.Zero);
-            Assert.That(puzzle.TotalPlateCount, Is.EqualTo(6));
-            Assert.That(puzzle.Trays[0].Color, Is.EqualTo(ScrewColorId.Red));
-            Assert.That(puzzle.Trays[1].Color, Is.EqualTo(ScrewColorId.Blue));
+            Assert.That(puzzle.TotalPlateCount, Is.EqualTo(8));
+            Assert.That(puzzle.Trays[0].Color, Is.EqualTo(firstTrayColor));
+            Assert.That(puzzle.Trays[1].Color, Is.EqualTo(secondTrayColor));
             foreach (var screw in Object.FindObjectsByType<Radio3DScrew>(FindObjectsSortMode.None))
                 Assert.That(screw.IsRemoved, Is.False);
         }
@@ -143,3 +145,4 @@ namespace ScrewPuzzle.Tests
         }
     }
 }
+

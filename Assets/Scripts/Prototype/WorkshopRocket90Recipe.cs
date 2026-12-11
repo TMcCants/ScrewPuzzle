@@ -1,0 +1,9 @@
+namespace ScrewPuzzle
+{
+ internal sealed class WorkshopRocket90Recipe
+ {
+ internal readonly int[][] Colors=new[]{new[]{4,3,2,2,0,1,3,0,2},new[]{2,0,3,3,2,1},new[]{1,2,4,2,1,1,4,1,4,4,0,0},new[]{4,0,2,3,3,4},new[]{4,3,0,3,0,3,4,2,2,3,0,4},new[]{2,1,4,3,0,3},new[]{2,3,1,1,0,4,4,1,1,1,4,0,3,4,4,3,0,1},new[]{3,1,2,0,2,3},new[]{1,4,2,2,2,3},new[]{0,1,1,0,1,0,4,2,0}};
+ internal readonly int[] Orders={2,3,2,3,2,3,1,0,0,4,4,1,4,0,0,1,3,1,4,0,4,2,4,3,0,1,3,2,1,2};
+ internal readonly string[] Solution={"Nose Cone 1","Nose Cone 2","Nose Cone 3","Nose Cone 6","Nose Cone 8","Right Fin 1","Right Fin 3","Right Fin 5","Right Fin 7","Right Fin 8","Right Fin 9","Left Fin 1","Left Fin 3","Front Shell 12","Front Shell 15","Service Base 7","Nose Cone 0","Nose Cone 4","Nose Cone 5","Nose Cone 7","Front Shell 0","Left Fin 0","Left Fin 4","Right Fin 2","Right Fin 4","Right Fin 10","Left Fin 10","Right Fin 0","Right Fin 6","Right Fin 11","Left Fin 2","Left Fin 6","Left Fin 5","Left Fin 7","Front Shell 1","Left Fin 8","Left Fin 9","Front Shell 2","Left Fin 11","Front Shell 4","Front Shell 5","Front Shell 11","Front Shell 16","Service Base 0","Front Shell 3","Front Shell 7","Front Shell 8","Service Base 3","Front Shell 9","Front Shell 17","Service Base 1","Front Shell 6","Front Shell 10","Front Shell 13","Service Base 5","Service Base 8","Front Shell 14","Cockpit 1","Cockpit 2","Cockpit 3","Left Fuel Cell 0","Left Fuel Cell 3","Cockpit 0","Cockpit 4","Left Fuel Cell 2","Left Fuel Cell 5","Right Fuel Cell 2","Service Base 6","Left Fuel Cell 4","Right Fuel Cell 3","Right Fuel Cell 5","Left Fuel Cell 1","Right Fuel Cell 4","Engine Cover 3","Cockpit 5","Right Fuel Cell 1","Engine Cover 1","Engine Cover 0","Right Fuel Cell 0","Engine Cover 5","Engine Cover 2","Engine Cover 4","Engine Core 1","Service Base 2","Service Base 4","Engine Core 0","Engine Core 2","Engine Core 3","Engine Core 4","Engine Core 5"};
+ }
+}

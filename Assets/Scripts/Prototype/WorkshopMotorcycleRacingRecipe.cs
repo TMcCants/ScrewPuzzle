@@ -1,0 +1,10 @@
+using System.Linq;
+namespace ScrewPuzzle {internal sealed class WorkshopMotorcycleRacingRecipe {
+internal const string LevelId="vintage-arcade-009";
+internal readonly string[] Names={"Fuel Tank Cover","Rear Service Panel","Front Fairing","Saddle Seat","Handlebar Assembly","Screen Bezel","Race Display","Bike Chassis","Footrests","Engine Core","Monitor Cabinet","Base and Wheels"};
+internal readonly int[] Counts={12,12,12,9,9,9,9,12,9,9,9,9};
+internal readonly int[][] Colors;internal readonly int[] Orders,SolutionIndices,AlternateSolutionIndices;
+internal string[] FlatNames=>Names.SelectMany((name,f)=>Enumerable.Range(0,Counts[f]).Select(n=>name+" "+n)).ToArray();
+internal string[] Solution=>SolutionIndices.Select(i=>FlatNames[i]).ToArray();internal string[] AlternateSolution=>AlternateSolutionIndices.Select(i=>FlatNames[i]).ToArray();
+internal WorkshopMotorcycleRacingRecipe(){Colors=new[]{new[]{4,1,4,2,3,2,4,0,4,2,1,2},new[]{4,2,0,4,2,4,1,2,3,2,1,4},new[]{1,2,1,4,0,0,3,3,4,1,2,1},new[]{4,2,0,0,1,3,3,4,2},new[]{0,4,0,3,1,0,1,0,4},new[]{2,1,3,2,1,3,1,4,1},new[]{1,2,3,2,4,0,4,0,2},new[]{2,1,1,0,3,4,0,1,1,3,3,0},new[]{3,0,1,3,0,4,0,3,4},new[]{3,0,2,1,2,3,2,4,0},new[]{2,3,2,3,0,4,4,3,0},new[]{3,2,3,4,3,1,0,1,0}};Orders=new[]{2,4,2,4,1,0,3,1,3,0,2,0,4,2,0,0,3,3,1,3,2,0,1,1,0,4,3,1,3,4,2,2,4,3,0,4,1,1,4,2};SolutionIndices=new[]{3,0,5,2,9,6,11,8,1,7,10,4,37,36,44,40,38,39,41,42,43,30,24,26,31,33,28,29,27,32,35,25,82,34,75,72,83,78,77,73,74,79,99,101,13,16,14,106,110,76,81,20,103,105,109,80,94,98,95,97,56,59,19,12,18,52,45,47,22,15,17,23,60,62,50,85,88,21,102,107,48,84,87,49,51,90,86,91,111,117,108,104,54,57,61,53,46,55,113,58,65,66,68,70,69,67,115,119,71,63,89,64,92,96,93,116,114,118,112,100};AlternateSolutionIndices=new[]{13,12,15,17,16,19,23,21,18,22,20,14,102,104,107,108,106,110,103,105,109,60,62,61,54,56,1,59,57,10,3,7,0,2,6,38,39,5,9,11,8,4,41,28,29,75,78,45,47,42,37,36,30,31,76,40,24,26,81,48,50,85,88,44,43,25,83,82,33,35,73,74,79,80,90,117,119,34,27,32,101,52,49,51,84,87,86,91,72,77,99,95,97,98,94,53,46,111,113,55,58,66,68,70,67,69,65,63,71,89,64,92,96,93,116,118,114,115,112,100};}
+} }

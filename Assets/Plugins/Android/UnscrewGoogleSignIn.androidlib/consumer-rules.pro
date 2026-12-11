@@ -1,0 +1,2 @@
+-keep class com.lunyx.unscrewwonders.GoogleSignInBridge { *; }
+-keep interface com.lunyx.unscrewwonders.GoogleSignInBridge$Listener { *; }

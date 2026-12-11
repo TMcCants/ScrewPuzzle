@@ -1,0 +1,9 @@
+namespace ScrewPuzzle
+{
+ internal sealed class WorkshopCarousel90Recipe
+ {
+ internal readonly int[][] Colors=new[]{new[]{2,4,1,1,0,3},new[]{4,0,0,3,0,2,2,1,2,2,1,2,4,2,3,4,4,2},new[]{4,0,0,1,3,4},new[]{2,4,1,1,0,0},new[]{4,2,0,2,1,1},new[]{3,4,4,3,2,0,2,3,0,1,3,2,0,4,4,0,0,4},new[]{2,3,0,1,0,3,2,1,1},new[]{2,0,4,3,3,4,1,4,1},new[]{0,3,1},new[]{2,4,1,3,1,3,3,3,3}};
+ internal readonly int[] Orders={0,4,0,4,0,4,2,2,1,3,3,1,1,2,4,2,1,0,3,0,3,4,2,0,2,3,3,1,4,1};
+ internal readonly string[] Solution={"Canopy Crown 1","Canopy Crown 4","Canopy Roof 4","Canopy Roof 12","Canopy Roof 15","Coral Horse 2","Canopy Roof 16","Coral Horse 5","Mint Horse 4","Mint Horse 5","Golden Horse 2","Turntable 12","Turntable 13","Turntable 14","Winding Key 0","Service Base 1","Canopy Crown 0","Canopy Crown 2","Canopy Crown 3","Canopy Crown 5","Canopy Roof 0","Canopy Roof 1","Canopy Roof 5","Canopy Roof 6","Canopy Roof 7","Canopy Roof 3","Canopy Roof 8","Canopy Roof 9","Canopy Roof 11","Canopy Roof 14","Canopy Roof 10","Coral Horse 3","Coral Horse 4","Mint Horse 2","Mint Horse 3","Golden Horse 4","Golden Horse 5","Canopy Roof 13","Canopy Roof 17","Golden Horse 3","Turntable 10","Winding Key 1","Turntable 11","Service Base 0","Canopy Roof 2","Coral Horse 0","Mint Horse 0","Mint Horse 1","Golden Horse 0","Coral Horse 1","Turntable 5","Turntable 0","Turntable 3","Turntable 7","Turntable 8","Turntable 9","Turntable 15","Turntable 16","Winding Key 2","Service Base 2","Turntable 1","Turntable 2","Turntable 17","Golden Horse 1","Turntable 4","Turntable 6","Music Cover 1","Music Cover 2","Music Cover 4","Music Cover 5","Service Base 3","Music Cover 0","Music Cover 6","Music Cover 3","Music Cover 7","Music Cover 8","Clockwork Drum 0","Clockwork Drum 1","Clockwork Drum 3","Clockwork Drum 4","Service Base 5","Clockwork Drum 2","Clockwork Drum 5","Clockwork Drum 7","Clockwork Drum 6","Clockwork Drum 8","Service Base 4","Service Base 6","Service Base 7","Service Base 8"};
+ }
+}

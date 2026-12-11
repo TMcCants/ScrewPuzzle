@@ -12,7 +12,7 @@ namespace ScrewPuzzle.Tests
         public IEnumerator Hints_SolveEveryBoard_WithoutSpendingMovesOrRevealingLockedScrews()
         {
             EditorSceneManager.OpenScene(ThreeDBoardNavigation.Radio);
-            yield return new EnterPlayMode(); yield return null;
+            yield return new EnterPlayMode(); yield return null;Time.timeScale=4;
             foreach (string id in new[] { ThreeDBoardProgress.Radio, ThreeDBoardProgress.ToyCar, ThreeDBoardProgress.ToyRobot, ThreeDBoardProgress.ToyTrain, ThreeDBoardProgress.ToyPlane })
             {
                 if (id == ThreeDBoardProgress.ToyCar) ThreeDBoardNavigation.OpenToyCar();
@@ -33,8 +33,9 @@ namespace ScrewPuzzle.Tests
                     Assert.That(screw, Is.Not.Null, id + " move " + i);
                     var head = screw.transform.Find("Head Visual");
                     Assert.That(head, Is.Not.Null, id + " uses the shared recessed head");
-                    Assert.That(head.localScale.x, Is.EqualTo(.2352f).Within(.001f));
-                    Assert.That(head.GetComponent<Collider>(), Is.Null);
+                    Assert.That(head.localScale.x, Is.EqualTo(id==ThreeDBoardProgress.Radio || id==ThreeDBoardProgress.ToyCar?.21f:id==ThreeDBoardProgress.ToyRobot || id==ThreeDBoardProgress.ToyTrain || id==ThreeDBoardProgress.ToyPlane?.2016f:.2352f).Within(.001f));
+                    Assert.That(head.GetComponent<MeshCollider>().sharedMesh,
+                        Is.SameAs(head.GetComponent<MeshFilter>().sharedMesh), "Physical blocking follows the visible head.");
                     Assert.That(screw.transform.Find("Head").lossyScale.x, Is.EqualTo(.42f).Within(.001f));
                     Assert.That(screw.transform.Find("Head").GetComponent<Collider>().enabled, Is.True);
                     Assert.That(screw.IsAccessible, Is.True);
@@ -60,6 +61,6 @@ namespace ScrewPuzzle.Tests
             }
         }
         [UnityTearDown]
-        public IEnumerator LeavePlayMode() { if (Application.isPlaying) yield return new ExitPlayMode(); }
+        public IEnumerator LeavePlayMode() { Time.timeScale=1;if (Application.isPlaying) yield return new ExitPlayMode(); }
     }
 }

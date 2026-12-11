@@ -13,7 +13,8 @@ namespace ScrewPuzzle.Tests
         public IEnumerator EveryToy_OrbitsAndUsesCoveredTrays_NewVerticalScrewsAreReachable()
         {
             EditorSceneManager.OpenScene(ThreeDBoardNavigation.Radio);
-            yield return new EnterPlayMode(); yield return null;
+            yield return new EnterPlayMode();
+            WorkshopEconomy.Ensure();PlayerPrefs.SetString(WorkshopEconomy.Key,System.Text.RegularExpressions.Regex.Replace(PlayerPrefs.GetString(WorkshopEconomy.Key),"\"coins\":\\s*\\d+","\"coins\":2000")); yield return null;
             for (int board = 0; board < 5; board++)
             {
                 if (board == 1) ThreeDBoardNavigation.OpenToyCar();
@@ -55,20 +56,21 @@ namespace ScrewPuzzle.Tests
                     if (board >= 3) continue; // Their layered vertical screws have separate solve tests.
                     input.Radio.rotation = Quaternion.FromToRotation(normal, Vector3.back);
                     Physics.SyncTransforms();
-                    Assert.That(input.PickScrew(input.View.WorldToScreenPoint(screw.transform.position)),
-                        Is.EqualTo(screw), screw.name + " must be reachable from above/below");
+                    var picked=input.PickScrew(input.View.WorldToScreenPoint(screw.transform.position));
+                    if(screw.IsAccessible) Assert.That(picked,Is.EqualTo(screw),screw.name+" must be reachable when uncovered");
+                    else Assert.That(picked,Is.Not.EqualTo(screw),screw.name+" stays behind its visible retaining frame");
                 }
                 Assert.That(top, Is.GreaterThan(0));
                 Assert.That(bottom, Is.GreaterThan(0));
-                GameObject.Find("Reset View").GetComponent<Button>().onClick.Invoke();
+                GameObject.Find(board<5?"Fit Toy":"Reset View").GetComponent<Button>().onClick.Invoke();
                 Assert.That(Quaternion.Angle(original, input.Radio.rotation), Is.LessThan(.1f));
                 var lid = GameObject.Find("Tray Lid 2");
                 Assert.That(lid, Is.Not.Null);
                 GameObject.Find("Unlock Tray 2").GetComponent<Button>().onClick.Invoke();
-                GameObject.Find("Cancel Unlock").GetComponent<Button>().onClick.Invoke();
+                GameObject.Find("Cancel Booster").GetComponent<Button>().onClick.Invoke();
                 Assert.That(puzzle.Trays[2].IsOpen, Is.False);
                 GameObject.Find("Unlock Tray 2").GetComponent<Button>().onClick.Invoke();
-                GameObject.Find("Preview Open").GetComponent<Button>().onClick.Invoke();
+                GameObject.Find("Use Booster").GetComponent<Button>().onClick.Invoke();
                 float deadline = Time.realtimeSinceStartup + 3;
                 while (lid.activeSelf && Time.realtimeSinceStartup < deadline) yield return null;
                 Assert.That(lid.activeSelf, Is.False);

@@ -9,9 +9,9 @@ namespace ScrewPuzzle.Tests
     public sealed class ToyCar3DTests : WorkshopRunTestIsolation
     {
         [UnityTest]
-        public IEnumerator Car_AllFacesAndInnerLayer_ClearWithFreeTrays_AndRestart()
+        public IEnumerator LegacyCar_AllFacesAndInnerLayer_ClearWithFreeTrays_AndRestart()
         {
-            EditorSceneManager.OpenScene("Assets/Scenes/Experiment_ToyCar3D.unity");
+            WorkshopRunSave.Write("toy-shop-002","legacy-rebuild",new int[0],0,"legacy");EditorSceneManager.OpenScene("Assets/Scenes/Experiment_ToyCar3D.unity");
             yield return new EnterPlayMode();
             yield return null;
             yield return null;
@@ -30,9 +30,9 @@ namespace ScrewPuzzle.Tests
             Assert.That(input.AllowPitch, Is.True);
             Assert.That(input.GetComponent<WorkshopTrayPresentation>(), Is.Not.Null);
             Assert.That(motor.transform.parent.name, Is.EqualTo("Inner Side Assembly"));
-            Assert.That(hood.transform.parent.name, Is.EqualTo("Nose Assembly"));
+            Assert.That(hood.transform.parent.name, Is.EqualTo("Hood Service Assembly"));
             Assert.That(Object.FindFirstObjectByType<ToyCar3DPrototypeBootstrap>(), Is.Not.Null);
-            Assert.That(input.TotalCount, Is.EqualTo(15));
+            Assert.That(input.TotalCount, Is.EqualTo(84));
             Quaternion initial = input.Radio.localRotation;
             var inner = GameObject.Find("Inner 0").GetComponent<Radio3DScrew>();
             var nose = GameObject.Find("Nose 0").GetComponent<Radio3DScrew>();
@@ -45,8 +45,8 @@ namespace ScrewPuzzle.Tests
                 if (vertical > .9f) topCount++;
                 if (vertical < -.9f) bottomCount++;
             }
-            Assert.That(topCount, Is.EqualTo(2), "Two clearly seated hood screws");
-            Assert.That(bottomCount, Is.EqualTo(2), "Two underside screws");
+            Assert.That(topCount, Is.EqualTo(19), "Roof, hood, exposed trunk heads and four internal service heads");
+            Assert.That(bottomCount, Is.EqualTo(12), "Twelve underbody fasteners");
             Assert.That(puzzle.TryAdd(inner), Is.False);
             Assert.That(ThreeDBoardProgress.IsCompleted(ThreeDBoardProgress.ToyCar), Is.False);
             for (int angle = 0; angle < 360; angle += 45)
@@ -55,8 +55,7 @@ namespace ScrewPuzzle.Tests
                 Physics.SyncTransforms();
                 Assert.That(input.PickScrew(input.View.WorldToScreenPoint(inner.transform.position)), Is.Not.EqualTo(inner));
             }
-            foreach (string name in new[] { "Near 0", "Near 1", "Near 2", "Far 0", "Far 2", "Rear 1",
-                "Nose 0", "Nose 1", "Inner 0", "Inner 1", "Rear 2", "Nose 2", "Far 1", "Rear 0", "Inner 2" })
+            foreach (string name in ToyCar3DPrototypeBootstrap.Solution)
             {
                 var screw = GameObject.Find(name).GetComponent<Radio3DScrew>();
                 Vector3 normal = input.Radio.InverseTransformDirection(screw.transform.up);
@@ -78,14 +77,14 @@ namespace ScrewPuzzle.Tests
                 float deadline = Time.realtimeSinceStartup + 5f;
                 while (puzzle.IsBusy && Time.realtimeSinceStartup < deadline) yield return null;
                 Assert.That(puzzle.IsBusy, Is.False);
-                Assert.That(ThreeDBoardProgress.IsCompleted(ThreeDBoardProgress.ToyCar), Is.EqualTo(name == "Inner 2"));
+                Assert.That(ThreeDBoardProgress.IsCompleted(ThreeDBoardProgress.ToyCar), Is.EqualTo(puzzle.RemovedCount == input.TotalCount));
                 Assert.That(puzzle.Trays[2].IsOpen, Is.False);
-                if (name == "Near 2") Assert.That(inner.IsAccessible, Is.True);
-                if (name == "Nose 2") Assert.That(puzzle.State, Is.EqualTo(Radio3DPuzzle.PuzzleState.Playing));
+                if (name == "Near 2") Assert.That(inner.IsAccessible, Is.False,"The motor guard still belongs to the far-side assembly.");
+                if (name == "Near 3") Assert.That(inner.IsAccessible, Is.True, "The actual side panel has come away.");
             }
             Assert.That(puzzle.State, Is.EqualTo(Radio3DPuzzle.PuzzleState.Won));
-            Assert.That(puzzle.ClearedCount, Is.EqualTo(15));
-            Assert.That(puzzle.ReleasedPlateCount, Is.EqualTo(5));
+            Assert.That(puzzle.ClearedCount, Is.EqualTo(84));
+            Assert.That(puzzle.ReleasedPlateCount, Is.EqualTo(13));
             Assert.That(motor.activeInHierarchy, Is.False);
             Assert.That(hood.activeInHierarchy, Is.False);
             Assert.That(spoiler.activeInHierarchy, Is.False);
@@ -115,7 +114,8 @@ namespace ScrewPuzzle.Tests
         [UnityTearDown]
         public IEnumerator LeavePlayMode()
         {
-            if (Application.isPlaying) yield return new ExitPlayMode();
+            Time.timeScale=1;if (Application.isPlaying) yield return new ExitPlayMode();
         }
     }
 }
+

@@ -12,8 +12,8 @@ namespace ScrewPuzzle.Tests
         [UnityTest]
         public IEnumerator Plane_ResumesSameRandomLayout_DuringAnimation_AndFinishes()
         {
-            EditorSceneManager.OpenScene(ThreeDBoardNavigation.ToyPlane);
-            yield return new EnterPlayMode(); yield return null;
+            WorkshopRunSave.Write("toy-shop-005","legacy-rebuild",new int[0],1144,"legacy");EditorSceneManager.OpenScene(ThreeDBoardNavigation.ToyPlane);
+            yield return new EnterPlayMode(); yield return null;Time.timeScale=12;
             var bootstrap = Object.FindFirstObjectByType<ToyPlane3DPrototypeBootstrap>();
             int seed = bootstrap.Layout.Seed;
             var layout = bootstrap.Layout;
@@ -24,10 +24,11 @@ namespace ScrewPuzzle.Tests
             var puzzle = input.GetComponent<Radio3DPuzzle>();
             for (int i = 0; i < 20; i++)
             {
-                Assert.That(puzzle.TryAdd(screws[layout.Solution[i]]), Is.True);
+                var screw = GameObject.Find(ToyPlane3DPrototypeBootstrap.Solution[i]).GetComponent<Radio3DScrew>();
+                Assert.That(puzzle.TryAdd(screw), Is.True, screw.name + ": " + screw.LockReason);
                 yield return ToyPlane3DTests.Wait(puzzle);
             }
-            Assert.That(puzzle.TryAdd(screws[layout.Solution[20]]), Is.True);
+            Assert.That(puzzle.TryAdd(GameObject.Find(ToyPlane3DPrototypeBootstrap.Solution[20]).GetComponent<Radio3DScrew>()), Is.True);
             ThreeDBoardNavigation.OpenToyPlane(); yield return null; yield return null;
             bootstrap = Object.FindFirstObjectByType<ToyPlane3DPrototypeBootstrap>();
             puzzle = Object.FindFirstObjectByType<Radio3DPuzzle>();
@@ -35,9 +36,9 @@ namespace ScrewPuzzle.Tests
             CollectionAssert.AreEqual(layout.Colors, bootstrap.Layout.Colors);
             CollectionAssert.AreEqual(layout.Sockets, bootstrap.Layout.Sockets);
             Assert.That(puzzle.RemovedCount, Is.EqualTo(21));
-            for (int i = 21; i < 27; i++)
+            for (int i = 21; i < ToyPlane3DPrototypeBootstrap.Solution.Length; i++)
             {
-                int index = layout.Solution[i];
+                int index = System.Array.IndexOf(names,ToyPlane3DPrototypeBootstrap.Solution[i]);
                 var screw = GameObject.Find(names[index]).GetComponent<Radio3DScrew>();
                 Assert.That(screw.transform.localPosition, Is.EqualTo(positions[index]));
                 Assert.That(puzzle.TryAdd(screw), Is.True);
@@ -48,6 +49,6 @@ namespace ScrewPuzzle.Tests
             ThreeDBoardNavigation.OpenToyPlane(); yield return null; yield return null;
             Assert.That(Object.FindFirstObjectByType<Radio3DPuzzle>().RemovedCount, Is.Zero);
         }
-        [UnityTearDown] public IEnumerator LeavePlayMode() { if (Application.isPlaying) yield return new ExitPlayMode(); }
+        [UnityTearDown] public IEnumerator LeavePlayMode() { Time.timeScale=1;if (Application.isPlaying) yield return new ExitPlayMode(); }
     }
 }

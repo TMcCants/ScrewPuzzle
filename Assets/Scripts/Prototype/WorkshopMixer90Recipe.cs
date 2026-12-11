@@ -1,0 +1,10 @@
+namespace ScrewPuzzle
+{
+ internal sealed class WorkshopMixer90Recipe
+ {
+  // Authored against the physical dependency graph; campaign starts green/purple.
+  internal readonly int[][] Colors=new[]{new[]{4,3,3,1,0,1,0,4,3,1,1,3,0,4,2,1,1,2},new[]{3,4,4,2,3,2,1,0,3},new[]{2,2,2,1,3,0,1,0,2,2,0,4,4,2,2,0,3,0},new[]{0,4,2,0,4,2,1,4,4},new[]{4,3,1,3,3,4,4,0,3},new[]{2,0,1,1,0,3},new[]{4,1,3,3,2,2},new[]{1,1,2,0,4,2},new[]{0,4,1,0,3,3,0,4,1}};
+  internal readonly int[] Orders={3,4,3,4,3,4,0,3,1,2,1,1,2,2,2,0,3,0,0,0,2,4,0,1,2,4,3,4,1,1};
+  internal readonly string[] Solution={"Cup Cradle 0","Cup Cradle 1","Cup Cradle 2","Cup Cradle 4","Cup Cradle 8","Service Base 1","Service Base 4","Service Base 5","Service Base 7","Mixing Cup 7","Speed Switch 5","Front Motor Shell 4","Front Motor Shell 11","Front Motor Shell 12","Front Motor Shell 16","Rear Motor Cover 4","Cup Cradle 3","Cup Cradle 5","Cup Cradle 6","Cup Cradle 7","Mixing Cup 0","Service Base 0","Service Base 3","Mixing Cup 2","Service Base 2","Service Base 8","Mixing Cup 8","Mixing Cup 11","Mixing Cup 14","Mixing Cup 3","Mixing Cup 5","Mixing Cup 9","Mixing Cup 10","Mixing Cup 15","Mixing Cup 16","Mixing Cup 17","Speed Switch 0","Front Motor Shell 0","Front Motor Shell 1","Front Motor Shell 2","Front Motor Shell 8","Front Motor Shell 9","Front Motor Shell 13","Front Motor Shell 14","Service Base 6","Mixing Cup 1","Mixing Cup 4","Mixing Cup 6","Mixing Cup 12","Speed Switch 1","Speed Switch 4","Front Motor Shell 5","Front Motor Shell 7","Front Motor Shell 10","Front Motor Shell 15","Front Motor Shell 17","Rear Motor Cover 0","Rear Motor Cover 2","Rear Motor Cover 5","Drip Tray 2","Mixing Cup 13","Rear Motor Cover 1","Drip Tray 4","Rear Motor Cover 3","Drip Tray 3","Speed Switch 2","Speed Switch 3","Front Motor Shell 3","Front Motor Shell 6","Motor Rotor 1","Motor Rotor 3","Motor Rotor 4","Motor Rotor 7","Rear Motor Cover 7","Rear Motor Cover 8","Motor Rotor 0","Motor Rotor 8","Drive Shaft 2","Drive Shaft 3","Motor Rotor 5","Motor Rotor 6","Drive Shaft 0","Rear Motor Cover 6","Motor Rotor 2","Drive Shaft 1","Drive Shaft 4","Drive Shaft 5","Drip Tray 0","Drip Tray 1","Drip Tray 5"};
+ }
+}

@@ -1,0 +1,55 @@
+{
+  "project_info": {
+    "project_number": "306546894382",
+    "project_id": "unscrew-wonders",
+    "storage_bucket": "unscrew-wonders.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:306546894382:android:fcd62bde077a3a4d0821bf",
+        "android_client_info": {
+          "package_name": "com.lunyxinteractivestudios.screwpuzzle"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "306546894382-1qq2j2n0k428l1monrbts11ljkg23j9b.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.lunyxinteractivestudios.screwpuzzle",
+            "certificate_hash": "1eab2ed4aec2bdb3e3d7b3de4faba065a0a708f1"
+          }
+        },
+        {
+          "client_id": "306546894382-kmbpldgo0bjh77eadrt1frai734fnbcr.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.lunyxinteractivestudios.screwpuzzle",
+            "certificate_hash": "abacd889207d889d1e6197503b58c2b69c28bd88"
+          }
+        },
+        {
+          "client_id": "306546894382-708v86qg035v8kf9sa60bodm9o5p8n1q.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD21Z4NpLS9sRNf0TXuqyWwrtAJ-ghxwis"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "306546894382-708v86qg035v8kf9sa60bodm9o5p8n1q.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

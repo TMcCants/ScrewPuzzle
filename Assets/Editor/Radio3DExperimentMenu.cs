@@ -1,4 +1,5 @@
 using UnityEditor;
+using UnityEditor.Build;
 using UnityEditor.Build.Reporting;
 using UnityEditor.SceneManagement;
 using UnityEngine;
@@ -66,15 +67,15 @@ namespace ScrewPuzzle.Editor
             string path = EditorUtility.SaveFilePanel("Save " + title + " APK", "", suffix, "apk");
             if (string.IsNullOrEmpty(path)) return;
 
-            string originalId = PlayerSettings.GetApplicationIdentifier(BuildTargetGroup.Android);
+            string originalId = PlayerSettings.GetApplicationIdentifier(NamedBuildTarget.Android);
             string originalName = PlayerSettings.productName;
             bool originalBundle = EditorUserBuildSettings.buildAppBundle;
             bool originalScriptsOnly = EditorUserBuildSettings.buildScriptsOnly;
             try
             {
                 // Separate app and PlayerPrefs, preserving the installed game's progress.
-                PlayerSettings.SetApplicationIdentifier(BuildTargetGroup.Android, originalId + "." + suffix);
-                PlayerSettings.productName = "ScrewPuzzle " + title;
+                PlayerSettings.SetApplicationIdentifier(NamedBuildTarget.Android, originalId + "." + suffix);
+                PlayerSettings.productName = "Unscrew Wonders";
                 EditorUserBuildSettings.buildAppBundle = false;
                 // A scripts-only build can retain the original game's scene data.
                 EditorUserBuildSettings.buildScriptsOnly = false;
@@ -88,13 +89,13 @@ namespace ScrewPuzzle.Editor
                 EditorUtility.DisplayDialog(title,
                     report.summary.result == BuildResult.Succeeded
                         ? (runOnPhone
-                            ? "3D Workshop built. Check the connected phone for ScrewPuzzle 3D Workshop. The updated Radio has 18 screws and 6 plates."
-                            : "Test APK built successfully. Install this APK and open ScrewPuzzle " + title + ".\n\n" + path)
+                            ? "Build complete. Open Unscrew Wonders on the connected phone."
+                            : "Test APK built successfully. Install this APK and open Unscrew Wonders.\n\n" + path)
                         : "Build did not succeed. See the Unity Console for details.", "OK");
             }
             finally
             {
-                PlayerSettings.SetApplicationIdentifier(BuildTargetGroup.Android, originalId);
+                PlayerSettings.SetApplicationIdentifier(NamedBuildTarget.Android, originalId);
                 PlayerSettings.productName = originalName;
                 EditorUserBuildSettings.buildAppBundle = originalBundle;
                 EditorUserBuildSettings.buildScriptsOnly = originalScriptsOnly;

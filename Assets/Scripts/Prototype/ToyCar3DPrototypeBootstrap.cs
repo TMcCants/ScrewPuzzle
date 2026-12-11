@@ -7,10 +7,13 @@ namespace ScrewPuzzle
     public sealed class ToyCar3DPrototypeBootstrap : Radio3DPrototypeBootstrap
     {
         protected override string BoardTitle => "THE RACE CAR WORKSHOP";
-        protected override ScrewColorId[] TraySequence => new[] { ScrewColorId.Red, ScrewColorId.Blue, ScrewColorId.Red, ScrewColorId.Blue, ScrewColorId.Yellow };
+        protected override ScrewColorId[] TraySequence => new[] { ScrewColorId.Red, ScrewColorId.Blue, ScrewColorId.Yellow, ScrewColorId.Red, ScrewColorId.Blue };
+        public static readonly string[] Solution = { "Near 2", "Near 4", "Near 5", "Near 7", "Near 8", "Underbody 1", "Far 1", "Far 2", "Far 4", "Underbody 2", "Underbody 4", "Far 0", "Far 5", "Far 6", "Rear 0", "Rear 4", "Rear 5", "Nose 0", "Nose 4", "Nose 5", "Hood Service 0", "Underbody 8", "Underbody 9", "Underbody 10", "Near 6", "Far 3", "Far 7", "Far 8", "Rear 3", "Underbody 5", "Roof 3", "Hood Service 4", "Rear Deck 1", "Hood Service 5", "Rear Deck 2", "Roof 0", "Roof 2", "Near Rear Wheel 2", "Rear Deck 4", "Rear Deck 5", "Near 0", "Near 1", "Near 3", "Inner 0", "Inner 3", "Inner 5", "Inner 6", "Underbody 6", "Underbody 7", "Inner 1", "Roof 5", "Underbody 0", "Underbody 3", "Inner 9", "Inner 7", "Nose 3", "Underbody 11", "Near Rear Wheel 0", "Inner 10", "Roof 1", "Near Front Wheel 0", "Near Front Wheel 1", "Near Front Wheel 2", "Far Rear Wheel 0", "Hood Service 3", "Near Rear Wheel 1", "Rear Deck 0", "Far Front Wheel 1", "Far Front Wheel 2", "Inner 11", "Roof 4", "Far Rear Wheel 1", "Rear Deck 3", "Rear 1", "Rear 2", "Far Rear Wheel 2", "Far Front Wheel 0", "Hood Service 1", "Inner 2", "Inner 4", "Inner 8", "Hood Service 2", "Nose 1", "Nose 2" };
         protected override string BoardId => ThreeDBoardProgress.ToyCar;
-        protected override float ModelVerticalOffset => 210f;
+        protected override float ModelVerticalOffset => -180f;
+        protected override float MinimumViewHalfWidth => 2.85f;
         protected override string WinTitle => "RACE CAR CLEARED!";
+        protected override int[] ChallengeHintOrder => new[]{0,1,2,3,4,5,6,7,8,9,10,11,12,13,14};
 
         protected override void BuildModel(out Transform radio, out List<Radio3DScrew> screws, out Radio3DPlate[] plates)
         {
@@ -157,7 +160,7 @@ namespace ScrewPuzzle
             Material[] colors = { Material(new Color(0.9f, 0.12f, 0.08f)), Material(new Color(0.05f, 0.4f, 0.95f)), Material(new Color(1f, 0.7f, 0.04f)) };
             Vector3[] normals = { Vector3.back, Vector3.forward, Vector3.left, Vector3.right, Vector3.back };
             string[] prefixes = { "Near", "Far", "Rear", "Nose", "Inner" };
-            int[,] pattern = { { 0, 1, 1 }, { 1, 2, 0 }, { 2, 0, 1 }, { 0, 0, 1 }, { 0, 1, 2 } };
+            int[,] pattern = { { 0, 2, 2 }, { 0, 0, 1 }, { 1, 1, 2 }, { 0, 0, 1 }, { 0, 1, 1 } };
             screws = new List<Radio3DScrew>();
             for (int face = 0; face < 5; face++)
             {
@@ -185,6 +188,7 @@ namespace ScrewPuzzle
                 }
                 plates[face].Configure(fasteners, normals[face]);
             }
+            for(int i=0;i<plates.Length;i++) plates[i].Configure(screws.GetRange(i*3,3).ToArray(),normals[i]);
             radio.localRotation = Quaternion.Euler(0, 20, 0);
         }
 

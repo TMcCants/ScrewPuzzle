@@ -1,0 +1,6980 @@
+{
+  "mounts": [
+    {
+      "level": "music-room-001",
+      "screw": "Control Fascia 1",
+      "owner": "Control Fascia Assembly",
+      "total": 120,
+      "from": {
+        "x": -0.04,
+        "y": 0.1,
+        "z": -2.370061
+      },
+      "to": {
+        "x": -0.04,
+        "y": 0.1,
+        "z": -2.410061
+      }
+    },
+    {
+      "level": "music-room-001",
+      "screw": "Speed Deck 3",
+      "owner": "Speed Deck Assembly",
+      "total": 120,
+      "from": {
+        "x": 1.17,
+        "y": 0.25,
+        "z": -0.3
+      },
+      "to": {
+        "x": 1.149295,
+        "y": 0.25,
+        "z": -0.222726
+      }
+    },
+    {
+      "level": "music-room-001",
+      "screw": "Tonearm Mount 0",
+      "owner": "Tonearm Mount Assembly",
+      "total": 120,
+      "from": {
+        "x": 2.051293,
+        "y": 0.994185,
+        "z": 1.355348
+      },
+      "to": {
+        "x": 2.051293,
+        "y": 1.014186,
+        "z": 1.355348
+      }
+    },
+    {
+      "level": "music-room-001",
+      "screw": "Tonearm Mount 3",
+      "owner": "Tonearm Mount Assembly",
+      "total": 120,
+      "from": {
+        "x": 1.828708,
+        "y": 0.44,
+        "z": 0.524652
+      },
+      "to": {
+        "x": 1.868708,
+        "y": 0.44,
+        "z": 0.524652
+      }
+    },
+    {
+      "level": "music-room-002",
+      "screw": "Chrome Bridge 3",
+      "owner": "Chrome Bridge Assembly",
+      "total": 126,
+      "from": {
+        "x": 0.29,
+        "y": -2.78,
+        "z": -0.615
+      },
+      "to": {
+        "x": 0.29,
+        "y": -2.779999,
+        "z": -0.655
+      }
+    },
+    {
+      "level": "music-room-002",
+      "screw": "Control Circuit 1",
+      "owner": "Control Circuit Assembly",
+      "total": 126,
+      "from": {
+        "x": 0.69,
+        "y": -1.3,
+        "z": 0.3825
+      },
+      "to": {
+        "x": 0.73,
+        "y": -1.3,
+        "z": 0.3825
+      }
+    },
+    {
+      "level": "music-room-002",
+      "screw": "Pickup Wiring 2",
+      "owner": "Pickup Wiring Assembly",
+      "total": 126,
+      "from": {
+        "x": -0.46,
+        "y": -1.379,
+        "z": -0.4375
+      },
+      "to": {
+        "x": -0.46,
+        "y": -1.379,
+        "z": -0.4575
+      }
+    },
+    {
+      "level": "music-room-002",
+      "screw": "Pickup Wiring 4",
+      "owner": "Pickup Wiring Assembly",
+      "total": 126,
+      "from": {
+        "x": -0.46,
+        "y": -1.646,
+        "z": -0.4375
+      },
+      "to": {
+        "x": -0.42,
+        "y": -1.646,
+        "z": -0.4575
+      }
+    },
+    {
+      "level": "music-room-002",
+      "screw": "Pickup Wiring 5",
+      "owner": "Pickup Wiring Assembly",
+      "total": 126,
+      "from": {
+        "x": 0.34,
+        "y": -1.682,
+        "z": -0.4375
+      },
+      "to": {
+        "x": 0.34,
+        "y": -1.681999,
+        "z": -0.4575
+      }
+    },
+    {
+      "level": "music-room-002",
+      "screw": "Pickup Wiring 9",
+      "owner": "Pickup Wiring Assembly",
+      "total": 126,
+      "from": {
+        "x": 0.34,
+        "y": -2.216,
+        "z": -0.4375
+      },
+      "to": {
+        "x": 0.34,
+        "y": -2.215999,
+        "z": -0.4575
+      }
+    },
+    {
+      "level": "music-room-002",
+      "screw": "Sunburst Body 11",
+      "owner": "Sunburst Body Assembly",
+      "total": 126,
+      "from": {
+        "x": -0.855,
+        "y": -3.725,
+        "z": 0.305
+      },
+      "to": {
+        "x": -0.798431,
+        "y": -3.781567,
+        "z": 0.305
+      }
+    },
+    {
+      "level": "music-room-002",
+      "screw": "Sunburst Body 12",
+      "owner": "Sunburst Body Assembly",
+      "total": 126,
+      "from": {
+        "x": 0.255,
+        "y": -3.864999,
+        "z": 0.305
+      },
+      "to": {
+        "x": 0.283284,
+        "y": -3.893283,
+        "z": 0.305
+      }
+    },
+    {
+      "level": "music-room-002",
+      "screw": "Sunburst Body 15",
+      "owner": "Sunburst Body Assembly",
+      "total": 126,
+      "from": {
+        "x": 1.305,
+        "y": -2.175,
+        "z": 0.305
+      },
+      "to": {
+        "x": 1.345001,
+        "y": -2.175001,
+        "z": 0.305
+      }
+    },
+    {
+      "level": "music-room-002",
+      "screw": "Sunburst Body 16",
+      "owner": "Sunburst Body Assembly",
+      "total": 126,
+      "from": {
+        "x": -1.162152,
+        "y": -1.2,
+        "z": -0.04
+      },
+      "to": {
+        "x": -1.182152,
+        "y": -1.2,
+        "z": -0.04
+      }
+    },
+    {
+      "level": "music-room-002",
+      "screw": "Sunburst Body 17",
+      "owner": "Sunburst Body Assembly",
+      "total": 126,
+      "from": {
+        "x": -1.586694,
+        "y": -2.3,
+        "z": 0.06
+      },
+      "to": {
+        "x": -1.606694,
+        "y": -2.3,
+        "z": 0.06
+      }
+    },
+    {
+      "level": "music-room-002",
+      "screw": "Sunburst Body 19",
+      "owner": "Sunburst Body Assembly",
+      "total": 126,
+      "from": {
+        "x": -1.437952,
+        "y": -3.55,
+        "z": 0.06
+      },
+      "to": {
+        "x": -1.477952,
+        "y": -3.55,
+        "z": 0.06
+      }
+    },
+    {
+      "level": "music-room-002",
+      "screw": "Sunburst Body 23",
+      "owner": "Sunburst Body Assembly",
+      "total": 126,
+      "from": {
+        "x": 1.499053,
+        "y": -3.55,
+        "z": 0.06
+      },
+      "to": {
+        "x": 1.539053,
+        "y": -3.549999,
+        "z": 0.06
+      }
+    },
+    {
+      "level": "music-room-003",
+      "screw": "Bass Rear Head 11",
+      "owner": "Bass Rear Head Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.439573,
+        "y": 0.185568,
+        "z": 0.6955
+      },
+      "to": {
+        "x": -0.359573,
+        "y": 0.185568,
+        "z": 0.7355
+      }
+    },
+    {
+      "level": "music-room-003",
+      "screw": "Kick Pedal 7",
+      "owner": "Kick Pedal Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.365,
+        "y": -1.68,
+        "z": 1.01
+      },
+      "to": {
+        "x": -0.365,
+        "y": -1.749282,
+        "z": 1.05
+      }
+    },
+    {
+      "level": "music-room-003",
+      "screw": "Pedal Spring 2",
+      "owner": "Pedal Spring Assembly",
+      "total": 135,
+      "from": {
+        "x": 0,
+        "y": -2.085,
+        "z": 2.12
+      },
+      "to": {
+        "x": 0.034641,
+        "y": -2.085,
+        "z": 2.14
+      }
+    },
+    {
+      "level": "music-room-003",
+      "screw": "Snare Head 1",
+      "owner": "Snare Head Assembly",
+      "total": 135,
+      "from": {
+        "x": -1.247828,
+        "y": 0.1655,
+        "z": -0.285091
+      },
+      "to": {
+        "x": -1.282469,
+        "y": 0.1655,
+        "z": -0.265091
+      }
+    },
+    {
+      "level": "music-room-004",
+      "screw": "Air Valve 1",
+      "owner": "Air Valve Assembly",
+      "total": 132,
+      "from": {
+        "x": -0.08,
+        "y": -0.915,
+        "z": 0.345
+      },
+      "to": {
+        "x": -0.08,
+        "y": -0.915,
+        "z": 0.365
+      }
+    },
+    {
+      "level": "music-room-004",
+      "screw": "Air Valve 2",
+      "owner": "Air Valve Assembly",
+      "total": 132,
+      "from": {
+        "x": 0.78,
+        "y": -0.89,
+        "z": 0.345
+      },
+      "to": {
+        "x": 0.78,
+        "y": -0.89,
+        "z": 0.365
+      }
+    },
+    {
+      "level": "music-room-004",
+      "screw": "Bass Grille 4",
+      "owner": "Bass Grille Assembly",
+      "total": 132,
+      "from": {
+        "x": 2.25,
+        "y": -0.425,
+        "z": 1
+      },
+      "to": {
+        "x": 2.25,
+        "y": -0.425,
+        "z": 1.04
+      }
+    },
+    {
+      "level": "music-room-004",
+      "screw": "Bass Grille 6",
+      "owner": "Bass Grille Assembly",
+      "total": 132,
+      "from": {
+        "x": 1.7,
+        "y": 0.415,
+        "z": 1
+      },
+      "to": {
+        "x": 1.7,
+        "y": 0.415,
+        "z": 1.04
+      }
+    },
+    {
+      "level": "music-room-004",
+      "screw": "Bass Grille 8",
+      "owner": "Bass Grille Assembly",
+      "total": 132,
+      "from": {
+        "x": 2.8,
+        "y": 0.415,
+        "z": 1
+      },
+      "to": {
+        "x": 2.8,
+        "y": 0.415,
+        "z": 1.04
+      }
+    },
+    {
+      "level": "music-room-004",
+      "screw": "Bass Reeds 0",
+      "owner": "Bass Reeds Assembly",
+      "total": 132,
+      "from": {
+        "x": 1.75,
+        "y": -1.05,
+        "z": 0.53
+      },
+      "to": {
+        "x": 1.75,
+        "y": -1.05,
+        "z": 0.55
+      }
+    },
+    {
+      "level": "music-room-004",
+      "screw": "Bass Reeds 2",
+      "owner": "Bass Reeds Assembly",
+      "total": 132,
+      "from": {
+        "x": 2.75,
+        "y": -1.05,
+        "z": 0.53
+      },
+      "to": {
+        "x": 2.75,
+        "y": -1.05,
+        "z": 0.55
+      }
+    },
+    {
+      "level": "music-room-004",
+      "screw": "Bass Reeds 4",
+      "owner": "Bass Reeds Assembly",
+      "total": 132,
+      "from": {
+        "x": 2.25,
+        "y": 0.055,
+        "z": 0.53
+      },
+      "to": {
+        "x": 2.25,
+        "y": 0.055,
+        "z": 0.55
+      }
+    },
+    {
+      "level": "music-room-004",
+      "screw": "Bass Reeds 7",
+      "owner": "Bass Reeds Assembly",
+      "total": 132,
+      "from": {
+        "x": 2.25,
+        "y": 1.105,
+        "z": 0.53
+      },
+      "to": {
+        "x": 2.25,
+        "y": 1.105,
+        "z": 0.55
+      }
+    },
+    {
+      "level": "music-room-004",
+      "screw": "Bass Valves 0",
+      "owner": "Bass Valves Assembly",
+      "total": 132,
+      "from": {
+        "x": 1.94,
+        "y": -1.07,
+        "z": 0.175
+      },
+      "to": {
+        "x": 1.94,
+        "y": -1.07,
+        "z": 0.195
+      }
+    },
+    {
+      "level": "music-room-004",
+      "screw": "Bass Valves 1",
+      "owner": "Bass Valves Assembly",
+      "total": 132,
+      "from": {
+        "x": 2.56,
+        "y": -1.03,
+        "z": 0.175
+      },
+      "to": {
+        "x": 2.56,
+        "y": -1.03,
+        "z": 0.195
+      }
+    },
+    {
+      "level": "music-room-004",
+      "screw": "Bass Valves 3",
+      "owner": "Bass Valves Assembly",
+      "total": 132,
+      "from": {
+        "x": 2.56,
+        "y": 0.04,
+        "z": 0.175
+      },
+      "to": {
+        "x": 2.56,
+        "y": 0.04,
+        "z": 0.195
+      }
+    },
+    {
+      "level": "music-room-004",
+      "screw": "Piano Keyboard 7",
+      "owner": "Piano Keyboard Assembly",
+      "total": 132,
+      "from": {
+        "x": -2.63,
+        "y": 0.262,
+        "z": -1.145
+      },
+      "to": {
+        "x": -2.63,
+        "y": 0.262,
+        "z": -1.185
+      }
+    },
+    {
+      "level": "music-room-004",
+      "screw": "Treble Reeds 4",
+      "owner": "Treble Reeds Assembly",
+      "total": 132,
+      "from": {
+        "x": -1.95,
+        "y": 0.055,
+        "z": -0.53
+      },
+      "to": {
+        "x": -1.95,
+        "y": 0.055,
+        "z": -0.55
+      }
+    },
+    {
+      "level": "music-room-004",
+      "screw": "Treble Reeds 7",
+      "owner": "Treble Reeds Assembly",
+      "total": 132,
+      "from": {
+        "x": -1.95,
+        "y": 1.105,
+        "z": -0.53
+      },
+      "to": {
+        "x": -1.95,
+        "y": 1.105,
+        "z": -0.55
+      }
+    },
+    {
+      "level": "music-room-005",
+      "screw": "Bell 0",
+      "owner": "Bell Assembly",
+      "total": 126,
+      "from": {
+        "x": 1.056,
+        "y": -1.666,
+        "z": -0.435923
+      },
+      "to": {
+        "x": 1.056,
+        "y": -1.666,
+        "z": -0.455923
+      }
+    },
+    {
+      "level": "music-room-005",
+      "screw": "Bell 1",
+      "owner": "Bell Assembly",
+      "total": 126,
+      "from": {
+        "x": 1.596,
+        "y": -1.626,
+        "z": -0.436385
+      },
+      "to": {
+        "x": 1.596,
+        "y": -1.626,
+        "z": -0.456386
+      }
+    },
+    {
+      "level": "music-room-005",
+      "screw": "Bell 2",
+      "owner": "Bell Assembly",
+      "total": 126,
+      "from": {
+        "x": 1.056,
+        "y": -1.666,
+        "z": 0.398719
+      },
+      "to": {
+        "x": 1.056,
+        "y": -1.666,
+        "z": 0.418719
+      }
+    },
+    {
+      "level": "music-room-005",
+      "screw": "Bell 3",
+      "owner": "Bell Assembly",
+      "total": 126,
+      "from": {
+        "x": 1.596,
+        "y": -1.626,
+        "z": 0.397156
+      },
+      "to": {
+        "x": 1.596,
+        "y": -1.626,
+        "z": 0.417156
+      }
+    },
+    {
+      "level": "music-room-005",
+      "screw": "Bell 4",
+      "owner": "Bell Assembly",
+      "total": 126,
+      "from": {
+        "x": 1.0224,
+        "y": -1.0164,
+        "z": -0.621944
+      },
+      "to": {
+        "x": 1.0224,
+        "y": -1.0164,
+        "z": -0.641945
+      }
+    },
+    {
+      "level": "music-room-005",
+      "screw": "Bell 5",
+      "owner": "Bell Assembly",
+      "total": 126,
+      "from": {
+        "x": 1.5624,
+        "y": -0.9764,
+        "z": -0.625972
+      },
+      "to": {
+        "x": 1.5624,
+        "y": -0.9764,
+        "z": -0.645972
+      }
+    },
+    {
+      "level": "music-room-005",
+      "screw": "Bell 6",
+      "owner": "Bell Assembly",
+      "total": 126,
+      "from": {
+        "x": 1.0224,
+        "y": -1.0164,
+        "z": 0.399022
+      },
+      "to": {
+        "x": 1.0224,
+        "y": -1.016401,
+        "z": 0.419022
+      }
+    },
+    {
+      "level": "music-room-005",
+      "screw": "Bell 7",
+      "owner": "Bell Assembly",
+      "total": 126,
+      "from": {
+        "x": 1.5624,
+        "y": -0.9764,
+        "z": 0.397922
+      },
+      "to": {
+        "x": 1.5624,
+        "y": -0.9764,
+        "z": 0.417922
+      }
+    },
+    {
+      "level": "music-room-005",
+      "screw": "Bell 8",
+      "owner": "Bell Assembly",
+      "total": 126,
+      "from": {
+        "x": 0.9864,
+        "y": -0.3204,
+        "z": -1.081541
+      },
+      "to": {
+        "x": 0.9864,
+        "y": -0.3204,
+        "z": -1.121541
+      }
+    },
+    {
+      "level": "music-room-005",
+      "screw": "Bell 9",
+      "owner": "Bell Assembly",
+      "total": 126,
+      "from": {
+        "x": 1.5264,
+        "y": -0.2804,
+        "z": -1.092027
+      },
+      "to": {
+        "x": 1.5264,
+        "y": -0.2804,
+        "z": -1.132028
+      }
+    },
+    {
+      "level": "music-room-005",
+      "screw": "Lower Linkage 7",
+      "owner": "Lower Linkage Assembly",
+      "total": 126,
+      "from": {
+        "x": -0.438349,
+        "y": -2.171927,
+        "z": -0.2625
+      },
+      "to": {
+        "x": -0.448702,
+        "y": -2.210565,
+        "z": -0.2625
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Bridge 1",
+      "owner": "Bridge Assembly",
+      "total": 108,
+      "from": {
+        "x": 0,
+        "y": -0.9,
+        "z": -0.938659
+      },
+      "to": {
+        "x": 0.04,
+        "y": -0.9,
+        "z": -0.938659
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Bridge 4",
+      "owner": "Bridge Assembly",
+      "total": 108,
+      "from": {
+        "x": 0,
+        "y": -0.62,
+        "z": -0.94
+      },
+      "to": {
+        "x": 0.04,
+        "y": -0.62,
+        "z": -0.94
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Bridge 7",
+      "owner": "Bridge Assembly",
+      "total": 108,
+      "from": {
+        "x": 0,
+        "y": -0.34,
+        "z": -0.938659
+      },
+      "to": {
+        "x": 0.04,
+        "y": -0.34,
+        "z": -0.938659
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Fingerboard 1",
+      "owner": "Fingerboard Assembly",
+      "total": 108,
+      "from": {
+        "x": 0,
+        "y": 0.7,
+        "z": -0.96
+      },
+      "to": {
+        "x": 0.04,
+        "y": 0.7,
+        "z": -0.96
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Fingerboard 2",
+      "owner": "Fingerboard Assembly",
+      "total": 108,
+      "from": {
+        "x": 0.28,
+        "y": 0.7,
+        "z": -0.95684
+      },
+      "to": {
+        "x": 0.259294,
+        "y": 0.777274,
+        "z": -0.958476
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Fingerboard 4",
+      "owner": "Fingerboard Assembly",
+      "total": 108,
+      "from": {
+        "x": 0,
+        "y": 1.9,
+        "z": -0.96
+      },
+      "to": {
+        "x": 0.04,
+        "y": 1.9,
+        "z": -0.96
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Fingerboard 5",
+      "owner": "Fingerboard Assembly",
+      "total": 108,
+      "from": {
+        "x": 0.28,
+        "y": 1.9,
+        "z": -0.95684
+      },
+      "to": {
+        "x": 0.259294,
+        "y": 1.977274,
+        "z": -0.958476
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Fingerboard 7",
+      "owner": "Fingerboard Assembly",
+      "total": 108,
+      "from": {
+        "x": 0,
+        "y": 3.1,
+        "z": -0.96
+      },
+      "to": {
+        "x": 0.039999,
+        "y": 3.1,
+        "z": -0.96
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Fingerboard 8",
+      "owner": "Fingerboard Assembly",
+      "total": 108,
+      "from": {
+        "x": 0.28,
+        "y": 3.1,
+        "z": -0.95684
+      },
+      "to": {
+        "x": 0.259294,
+        "y": 3.177274,
+        "z": -0.958476
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Pegbox Scroll 0",
+      "owner": "Pegbox Scroll Assembly",
+      "total": 108,
+      "from": {
+        "x": -0.28,
+        "y": 3.6,
+        "z": -0.541681
+      },
+      "to": {
+        "x": -0.241363,
+        "y": 3.610352,
+        "z": -0.550609
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Pegbox Scroll 1",
+      "owner": "Pegbox Scroll Assembly",
+      "total": 108,
+      "from": {
+        "x": 0,
+        "y": 3.6,
+        "z": -0.552626
+      },
+      "to": {
+        "x": 0.038637,
+        "y": 3.610352,
+        "z": -0.553019
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Pegbox Scroll 2",
+      "owner": "Pegbox Scroll Assembly",
+      "total": 108,
+      "from": {
+        "x": 0.28,
+        "y": 3.6,
+        "z": -0.541481
+      },
+      "to": {
+        "x": 0.32,
+        "y": 3.599999,
+        "z": -0.53067
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Rib Garland 0",
+      "owner": "Rib Garland Assembly",
+      "total": 108,
+      "from": {
+        "x": -1.348333,
+        "y": -2.35,
+        "z": -0.1
+      },
+      "to": {
+        "x": -1.641667,
+        "y": -2.150001,
+        "z": -0.1
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Rib Garland 2",
+      "owner": "Rib Garland Assembly",
+      "total": 108,
+      "from": {
+        "x": -1.668,
+        "y": -1.55,
+        "z": -0.1
+      },
+      "to": {
+        "x": -1.688,
+        "y": -1.550001,
+        "z": -0.1
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Rib Garland 3",
+      "owner": "Rib Garland Assembly",
+      "total": 108,
+      "from": {
+        "x": 1.292,
+        "y": -1.15,
+        "z": -0.1
+      },
+      "to": {
+        "x": 1.332,
+        "y": -1.15,
+        "z": -0.1
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Rib Garland 4",
+      "owner": "Rib Garland Assembly",
+      "total": 108,
+      "from": {
+        "x": -0.980556,
+        "y": -0.75,
+        "z": -0.1
+      },
+      "to": {
+        "x": -1.000556,
+        "y": -0.75,
+        "z": -0.1
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Rib Garland 6",
+      "owner": "Rib Garland Assembly",
+      "total": 108,
+      "from": {
+        "x": -1.22,
+        "y": 0.05,
+        "z": -0.1
+      },
+      "to": {
+        "x": -1.260001,
+        "y": 0.05,
+        "z": -0.1
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Rib Garland 8",
+      "owner": "Rib Garland Assembly",
+      "total": 108,
+      "from": {
+        "x": -1.18,
+        "y": 0.85,
+        "z": -0.1
+      },
+      "to": {
+        "x": -1.302024,
+        "y": 0.793432,
+        "z": -0.043431
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Spruce Belly 3",
+      "owner": "Spruce Belly Assembly",
+      "total": 108,
+      "from": {
+        "x": -1,
+        "y": -1.55,
+        "z": -0.605
+      },
+      "to": {
+        "x": -0.961363,
+        "y": -1.539648,
+        "z": -0.605
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Tailpiece 1",
+      "owner": "Tailpiece Assembly",
+      "total": 108,
+      "from": {
+        "x": 0,
+        "y": -2.38,
+        "z": -0.985
+      },
+      "to": {
+        "x": 0.04,
+        "y": -2.379999,
+        "z": -0.985
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Tailpiece 2",
+      "owner": "Tailpiece Assembly",
+      "total": 108,
+      "from": {
+        "x": 0.28,
+        "y": -2.38,
+        "z": -0.954643
+      },
+      "to": {
+        "x": 0.269647,
+        "y": -2.341362,
+        "z": -0.959757
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Tailpiece 4",
+      "owner": "Tailpiece Assembly",
+      "total": 108,
+      "from": {
+        "x": 0,
+        "y": -2.04,
+        "z": -0.985
+      },
+      "to": {
+        "x": 0.04,
+        "y": -2.04,
+        "z": -0.985
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Tailpiece 5",
+      "owner": "Tailpiece Assembly",
+      "total": 108,
+      "from": {
+        "x": 0.28,
+        "y": -2.04,
+        "z": -0.954643
+      },
+      "to": {
+        "x": 0.259295,
+        "y": -1.962725,
+        "z": -0.96482
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Tailpiece 7",
+      "owner": "Tailpiece Assembly",
+      "total": 108,
+      "from": {
+        "x": 0,
+        "y": -1.7,
+        "z": -0.985
+      },
+      "to": {
+        "x": 0.04,
+        "y": -1.7,
+        "z": -0.985
+      }
+    },
+    {
+      "level": "music-room-007",
+      "screw": "Tailpiece 8",
+      "owner": "Tailpiece Assembly",
+      "total": 108,
+      "from": {
+        "x": 0.28,
+        "y": -1.7,
+        "z": -0.954643
+      },
+      "to": {
+        "x": 0.259295,
+        "y": -1.622725,
+        "z": -0.960187
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Bell Return Bow 8",
+      "owner": "Bell Return Bow Assembly",
+      "total": 126,
+      "from": {
+        "x": -1.6,
+        "y": -1.2,
+        "z": 0.055
+      },
+      "to": {
+        "x": -1.638638,
+        "y": -1.189648,
+        "z": 0.015452
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Flared Bell 0",
+      "owner": "Flared Bell Assembly",
+      "total": 126,
+      "from": {
+        "x": 1.59,
+        "y": 0.757498,
+        "z": 0.054199
+      },
+      "to": {
+        "x": 1.630001,
+        "y": 0.757875,
+        "z": 0.052258
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Flared Bell 10",
+      "owner": "Flared Bell Assembly",
+      "total": 126,
+      "from": {
+        "x": 3.436,
+        "y": 0.878396,
+        "z": -0.567768
+      },
+      "to": {
+        "x": 3.436001,
+        "y": 0.886028,
+        "z": -0.607033
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Flared Bell 11",
+      "owner": "Flared Bell Assembly",
+      "total": 126,
+      "from": {
+        "x": 3.436,
+        "y": 1.629391,
+        "z": 0.235885
+      },
+      "to": {
+        "x": 3.436001,
+        "y": 1.669092,
+        "z": 0.23101
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Flared Bell 12",
+      "owner": "Flared Bell Assembly",
+      "total": 126,
+      "from": {
+        "x": 3.436,
+        "y": 1.095211,
+        "z": 1.197532
+      },
+      "to": {
+        "x": 3.436001,
+        "y": 1.112116,
+        "z": 1.233784
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Flared Bell 13",
+      "owner": "Flared Bell Assembly",
+      "total": 126,
+      "from": {
+        "x": 3.436,
+        "y": 0.015927,
+        "z": 0.987908
+      },
+      "to": {
+        "x": 3.436001,
+        "y": -0.013328,
+        "z": 1.015188
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Flared Bell 14",
+      "owner": "Flared Bell Assembly",
+      "total": 126,
+      "from": {
+        "x": 3.436,
+        "y": -0.118612,
+        "z": -0.103764
+      },
+      "to": {
+        "x": 3.436001,
+        "y": -0.153596,
+        "z": -0.123156
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Flared Bell 4",
+      "owner": "Flared Bell Assembly",
+      "total": 126,
+      "from": {
+        "x": 1.59,
+        "y": 0.436188,
+        "z": 0.203767
+      },
+      "to": {
+        "x": 1.63,
+        "y": 0.434456,
+        "z": 0.202807
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Leadpipe 0",
+      "owner": "Leadpipe Assembly",
+      "total": 126,
+      "from": {
+        "x": -3.1,
+        "y": -0.15,
+        "z": -1.035
+      },
+      "to": {
+        "x": -3.1,
+        "y": -0.15,
+        "z": -1.055
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Valve Slides 0",
+      "owner": "Valve Slides Assembly",
+      "total": 126,
+      "from": {
+        "x": -1.6,
+        "y": -0.65,
+        "z": 0.095
+      },
+      "to": {
+        "x": -1.628284,
+        "y": -0.621716,
+        "z": 0.095
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Valve Slides 1",
+      "owner": "Valve Slides Assembly",
+      "total": 126,
+      "from": {
+        "x": -1.6,
+        "y": -1.1,
+        "z": 0.095
+      },
+      "to": {
+        "x": -1.628284,
+        "y": -1.071716,
+        "z": 0.075
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Valve Slides 10",
+      "owner": "Valve Slides Assembly",
+      "total": 126,
+      "from": {
+        "x": 0.8,
+        "y": -0.65,
+        "z": 0.095
+      },
+      "to": {
+        "x": 0.78,
+        "y": -0.615359,
+        "z": 0.095
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Valve Slides 12",
+      "owner": "Valve Slides Assembly",
+      "total": 126,
+      "from": {
+        "x": 1.6,
+        "y": -0.65,
+        "z": 0.095
+      },
+      "to": {
+        "x": 1.64,
+        "y": -0.65,
+        "z": 0.095
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Valve Slides 2",
+      "owner": "Valve Slides Assembly",
+      "total": 126,
+      "from": {
+        "x": -0.8,
+        "y": -0.65,
+        "z": 0.095
+      },
+      "to": {
+        "x": -0.76,
+        "y": -0.65,
+        "z": 0.095
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Valve Slides 3",
+      "owner": "Valve Slides Assembly",
+      "total": 126,
+      "from": {
+        "x": -0.8,
+        "y": -1.1,
+        "z": 0.095
+      },
+      "to": {
+        "x": -0.76,
+        "y": -1.100001,
+        "z": 0.095
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Valve Slides 5",
+      "owner": "Valve Slides Assembly",
+      "total": 126,
+      "from": {
+        "x": -0.4,
+        "y": -0.65,
+        "z": 0.095
+      },
+      "to": {
+        "x": -0.42,
+        "y": -0.615359,
+        "z": 0.095
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Valve Slides 6",
+      "owner": "Valve Slides Assembly",
+      "total": 126,
+      "from": {
+        "x": -0.4,
+        "y": -1.1,
+        "z": 0.095
+      },
+      "to": {
+        "x": -0.42,
+        "y": -1.065359,
+        "z": 0.095
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Valve Slides 7",
+      "owner": "Valve Slides Assembly",
+      "total": 126,
+      "from": {
+        "x": 0.4,
+        "y": -0.65,
+        "z": 0.095
+      },
+      "to": {
+        "x": 0.44,
+        "y": -0.65,
+        "z": 0.095
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Valve Slides 8",
+      "owner": "Valve Slides Assembly",
+      "total": 126,
+      "from": {
+        "x": 0.4,
+        "y": -1.1,
+        "z": 0.095
+      },
+      "to": {
+        "x": 0.44,
+        "y": -1.1,
+        "z": 0.095
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Water Key 1",
+      "owner": "Water Key Assembly",
+      "total": 126,
+      "from": {
+        "x": 1.1,
+        "y": -1.37,
+        "z": -0.535
+      },
+      "to": {
+        "x": 1.065359,
+        "y": -1.39,
+        "z": -0.575
+      }
+    },
+    {
+      "level": "music-room-008",
+      "screw": "Water Key 2",
+      "owner": "Water Key Assembly",
+      "total": 126,
+      "from": {
+        "x": 1.48,
+        "y": -1.37,
+        "z": -0.535
+      },
+      "to": {
+        "x": 1.445359,
+        "y": -1.39,
+        "z": -0.575
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Bass String Bank 0",
+      "owner": "Bass String Bank Assembly",
+      "total": 135,
+      "from": {
+        "x": -2.15,
+        "y": 2.932487,
+        "z": -0.93
+      },
+      "to": {
+        "x": -2.15,
+        "y": 2.932488,
+        "z": -0.97
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Bass String Bank 1",
+      "owner": "Bass String Bank Assembly",
+      "total": 135,
+      "from": {
+        "x": -1.8,
+        "y": 2.87395,
+        "z": -0.93
+      },
+      "to": {
+        "x": -1.8,
+        "y": 2.87395,
+        "z": -0.97
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Bass String Bank 10",
+      "owner": "Bass String Bank Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.75,
+        "y": -1.515,
+        "z": -0.93
+      },
+      "to": {
+        "x": -0.75,
+        "y": -1.515,
+        "z": -0.97
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Bass String Bank 11",
+      "owner": "Bass String Bank Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.4,
+        "y": -1.2,
+        "z": -0.93
+      },
+      "to": {
+        "x": -0.4,
+        "y": -1.2,
+        "z": -0.97
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Bass String Bank 2",
+      "owner": "Bass String Bank Assembly",
+      "total": 135,
+      "from": {
+        "x": -1.45,
+        "y": 2.804388,
+        "z": -0.93
+      },
+      "to": {
+        "x": -1.45,
+        "y": 2.804388,
+        "z": -0.97
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Bass String Bank 3",
+      "owner": "Bass String Bank Assembly",
+      "total": 135,
+      "from": {
+        "x": -1.1,
+        "y": 2.7238,
+        "z": -0.93
+      },
+      "to": {
+        "x": -1.1,
+        "y": 2.7238,
+        "z": -0.97
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Bass String Bank 4",
+      "owner": "Bass String Bank Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.75,
+        "y": 2.632188,
+        "z": -0.93
+      },
+      "to": {
+        "x": -0.75,
+        "y": 2.632188,
+        "z": -0.97
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Bass String Bank 5",
+      "owner": "Bass String Bank Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.4,
+        "y": 2.52955,
+        "z": -0.93
+      },
+      "to": {
+        "x": -0.4,
+        "y": 2.52955,
+        "z": -0.97
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Bass String Bank 6",
+      "owner": "Bass String Bank Assembly",
+      "total": 135,
+      "from": {
+        "x": -2.15,
+        "y": -2.775,
+        "z": -0.93
+      },
+      "to": {
+        "x": -2.15,
+        "y": -2.775001,
+        "z": -0.97
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Bass String Bank 7",
+      "owner": "Bass String Bank Assembly",
+      "total": 135,
+      "from": {
+        "x": -1.8,
+        "y": -2.46,
+        "z": -0.93
+      },
+      "to": {
+        "x": -1.8,
+        "y": -2.46,
+        "z": -0.97
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Bass String Bank 8",
+      "owner": "Bass String Bank Assembly",
+      "total": 135,
+      "from": {
+        "x": -1.45,
+        "y": -2.145,
+        "z": -0.93
+      },
+      "to": {
+        "x": -1.45,
+        "y": -2.145,
+        "z": -0.97
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Bass String Bank 9",
+      "owner": "Bass String Bank Assembly",
+      "total": 135,
+      "from": {
+        "x": -1.1,
+        "y": -1.83,
+        "z": -0.93
+      },
+      "to": {
+        "x": -1.1,
+        "y": -1.83,
+        "z": -0.97
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Soundboard 3",
+      "owner": "Soundboard Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.954545,
+        "y": -1.69909,
+        "z": -0.595
+      },
+      "to": {
+        "x": -0.914545,
+        "y": -1.699091,
+        "z": -0.595
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Soundboard 5",
+      "owner": "Soundboard Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.190909,
+        "y": -1.011818,
+        "z": -0.595
+      },
+      "to": {
+        "x": -0.229546,
+        "y": -1.022171,
+        "z": -0.595
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Soundbox Shell 0",
+      "owner": "Soundbox Shell Assembly",
+      "total": 135,
+      "from": {
+        "x": -2.1,
+        "y": -2.73,
+        "z": 0.635
+      },
+      "to": {
+        "x": -2.06,
+        "y": -2.73,
+        "z": 0.635
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Treble String Bank 0",
+      "owner": "Treble String Bank Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.05,
+        "y": 2.415888,
+        "z": -0.93
+      },
+      "to": {
+        "x": -0.05,
+        "y": 2.415888,
+        "z": -0.97
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Treble String Bank 1",
+      "owner": "Treble String Bank Assembly",
+      "total": 135,
+      "from": {
+        "x": 0.35,
+        "y": 2.272488,
+        "z": -0.93
+      },
+      "to": {
+        "x": 0.35,
+        "y": 2.272488,
+        "z": -0.97
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Treble String Bank 10",
+      "owner": "Treble String Bank Assembly",
+      "total": 135,
+      "from": {
+        "x": 1.55,
+        "y": 0.555,
+        "z": -0.93
+      },
+      "to": {
+        "x": 1.55,
+        "y": 0.555,
+        "z": -0.97
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Treble String Bank 11",
+      "owner": "Treble String Bank Assembly",
+      "total": 135,
+      "from": {
+        "x": 1.95,
+        "y": 0.915,
+        "z": -0.93
+      },
+      "to": {
+        "x": 1.95,
+        "y": 0.915,
+        "z": -0.97
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Treble String Bank 2",
+      "owner": "Treble String Bank Assembly",
+      "total": 135,
+      "from": {
+        "x": 0.75,
+        "y": 2.114687,
+        "z": -0.93
+      },
+      "to": {
+        "x": 0.75,
+        "y": 2.114688,
+        "z": -0.97
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Treble String Bank 3",
+      "owner": "Treble String Bank Assembly",
+      "total": 135,
+      "from": {
+        "x": 1.15,
+        "y": 1.942487,
+        "z": -0.93
+      },
+      "to": {
+        "x": 1.15,
+        "y": 1.942488,
+        "z": -0.97
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Treble String Bank 4",
+      "owner": "Treble String Bank Assembly",
+      "total": 135,
+      "from": {
+        "x": 1.55,
+        "y": 1.755888,
+        "z": -0.93
+      },
+      "to": {
+        "x": 1.55,
+        "y": 1.755888,
+        "z": -0.97
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Treble String Bank 5",
+      "owner": "Treble String Bank Assembly",
+      "total": 135,
+      "from": {
+        "x": 1.95,
+        "y": 1.554887,
+        "z": -0.93
+      },
+      "to": {
+        "x": 1.950001,
+        "y": 1.554887,
+        "z": -0.97
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Treble String Bank 6",
+      "owner": "Treble String Bank Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.05,
+        "y": -0.885,
+        "z": -0.93
+      },
+      "to": {
+        "x": -0.05,
+        "y": -0.885,
+        "z": -0.97
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Treble String Bank 7",
+      "owner": "Treble String Bank Assembly",
+      "total": 135,
+      "from": {
+        "x": 0.35,
+        "y": -0.525,
+        "z": -0.93
+      },
+      "to": {
+        "x": 0.35,
+        "y": -0.525,
+        "z": -0.97
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Treble String Bank 8",
+      "owner": "Treble String Bank Assembly",
+      "total": 135,
+      "from": {
+        "x": 0.75,
+        "y": -0.165,
+        "z": -0.93
+      },
+      "to": {
+        "x": 0.75,
+        "y": -0.165,
+        "z": -0.97
+      }
+    },
+    {
+      "level": "music-room-009",
+      "screw": "Treble String Bank 9",
+      "owner": "Treble String Bank Assembly",
+      "total": 135,
+      "from": {
+        "x": 1.15,
+        "y": 0.195,
+        "z": -0.93
+      },
+      "to": {
+        "x": 1.15,
+        "y": 0.195,
+        "z": -0.97
+      }
+    },
+    {
+      "level": "music-room-010",
+      "screw": "Ebony Bore 0",
+      "owner": "Ebony Bore Assembly",
+      "total": 153,
+      "from": {
+        "x": -0.28,
+        "y": -1.95,
+        "z": 0.409963
+      },
+      "to": {
+        "x": -0.28,
+        "y": -1.95,
+        "z": 0.429963
+      }
+    },
+    {
+      "level": "music-room-010",
+      "screw": "Ebony Bore 2",
+      "owner": "Ebony Bore Assembly",
+      "total": 153,
+      "from": {
+        "x": 0.28,
+        "y": -1.95,
+        "z": 0.409963
+      },
+      "to": {
+        "x": 0.28,
+        "y": -1.95,
+        "z": 0.429963
+      }
+    },
+    {
+      "level": "music-room-010",
+      "screw": "Ebony Bore 3",
+      "owner": "Ebony Bore Assembly",
+      "total": 153,
+      "from": {
+        "x": -0.28,
+        "y": 0.05,
+        "z": 0.409963
+      },
+      "to": {
+        "x": -0.28,
+        "y": 0.05,
+        "z": 0.429963
+      }
+    },
+    {
+      "level": "music-room-010",
+      "screw": "Ebony Bore 5",
+      "owner": "Ebony Bore Assembly",
+      "total": 153,
+      "from": {
+        "x": 0.28,
+        "y": 0.05,
+        "z": 0.409963
+      },
+      "to": {
+        "x": 0.28,
+        "y": 0.05,
+        "z": 0.429963
+      }
+    },
+    {
+      "level": "music-room-010",
+      "screw": "Ebony Bore 6",
+      "owner": "Ebony Bore Assembly",
+      "total": 153,
+      "from": {
+        "x": -0.28,
+        "y": 2.05,
+        "z": 0.409963
+      },
+      "to": {
+        "x": -0.28,
+        "y": 2.05,
+        "z": 0.429963
+      }
+    },
+    {
+      "level": "music-room-010",
+      "screw": "Ebony Bore 8",
+      "owner": "Ebony Bore Assembly",
+      "total": 153,
+      "from": {
+        "x": 0.28,
+        "y": 2.05,
+        "z": 0.409963
+      },
+      "to": {
+        "x": 0.28,
+        "y": 2.05,
+        "z": 0.429963
+      }
+    },
+    {
+      "level": "music-room-010",
+      "screw": "Flared Bell 6",
+      "owner": "Flared Bell Assembly",
+      "total": 153,
+      "from": {
+        "x": 0.191303,
+        "y": -3.576,
+        "z": -0.713955
+      },
+      "to": {
+        "x": 0.19648,
+        "y": -3.576,
+        "z": -0.733273
+      }
+    },
+    {
+      "level": "music-room-010",
+      "screw": "Flared Bell 8",
+      "owner": "Flared Bell Assembly",
+      "total": 153,
+      "from": {
+        "x": -0.713955,
+        "y": -3.576,
+        "z": 0.191304
+      },
+      "to": {
+        "x": -0.733273,
+        "y": -3.576001,
+        "z": 0.19648
+      }
+    },
+    {
+      "level": "music-room-010",
+      "screw": "Mouthpiece 3",
+      "owner": "Mouthpiece Assembly",
+      "total": 153,
+      "from": {
+        "x": 0.024019,
+        "y": 3.14,
+        "z": -0.298081
+      },
+      "to": {
+        "x": 0.029195,
+        "y": 3.14,
+        "z": -0.317399
+      }
+    },
+    {
+      "level": "music-room-010",
+      "screw": "Mouthpiece 4",
+      "owner": "Mouthpiece Assembly",
+      "total": 153,
+      "from": {
+        "x": 0.163795,
+        "y": 3.14,
+        "z": 0.219647
+      },
+      "to": {
+        "x": 0.177937,
+        "y": 3.14,
+        "z": 0.233789
+      }
+    },
+    {
+      "level": "music-room-010",
+      "screw": "Mouthpiece 5",
+      "owner": "Mouthpiece Assembly",
+      "total": 153,
+      "from": {
+        "x": -0.351005,
+        "y": 3.14,
+        "z": 0.079086
+      },
+      "to": {
+        "x": -0.370323,
+        "y": 3.14,
+        "z": 0.084262
+      }
+    },
+    {
+      "level": "retro-diner-001",
+      "screw": "Front Heater 1",
+      "owner": "Front Heater Assembly",
+      "total": 96,
+      "from": {
+        "x": -0.3,
+        "y": -0.33,
+        "z": -0.38
+      },
+      "to": {
+        "x": -0.3,
+        "y": -0.33,
+        "z": -0.405
+      }
+    },
+    {
+      "level": "retro-diner-001",
+      "screw": "Front Heater 10",
+      "owner": "Front Heater Assembly",
+      "total": 96,
+      "from": {
+        "x": 0.31,
+        "y": 0.39,
+        "z": -0.38
+      },
+      "to": {
+        "x": 0.31,
+        "y": 0.39,
+        "z": -0.405
+      }
+    },
+    {
+      "level": "retro-diner-001",
+      "screw": "Front Heater 11",
+      "owner": "Front Heater Assembly",
+      "total": 96,
+      "from": {
+        "x": 0.9,
+        "y": 0.43,
+        "z": -0.38
+      },
+      "to": {
+        "x": 0.9,
+        "y": 0.43,
+        "z": -0.405
+      }
+    },
+    {
+      "level": "retro-diner-001",
+      "screw": "Front Heater 2",
+      "owner": "Front Heater Assembly",
+      "total": 96,
+      "from": {
+        "x": 0.32,
+        "y": -0.37,
+        "z": -0.38
+      },
+      "to": {
+        "x": 0.358975,
+        "y": -0.361002,
+        "z": -0.405
+      }
+    },
+    {
+      "level": "retro-diner-001",
+      "screw": "Front Heater 5",
+      "owner": "Front Heater Assembly",
+      "total": 96,
+      "from": {
+        "x": -0.26,
+        "y": 0.09,
+        "z": -0.38
+      },
+      "to": {
+        "x": -0.26,
+        "y": 0.09,
+        "z": -0.405
+      }
+    },
+    {
+      "level": "retro-diner-001",
+      "screw": "Front Heater 6",
+      "owner": "Front Heater Assembly",
+      "total": 96,
+      "from": {
+        "x": 0.35,
+        "y": 0.06,
+        "z": -0.38
+      },
+      "to": {
+        "x": 0.35,
+        "y": 0.06,
+        "z": -0.405
+      }
+    },
+    {
+      "level": "retro-diner-001",
+      "screw": "Front Heater 9",
+      "owner": "Front Heater Assembly",
+      "total": 96,
+      "from": {
+        "x": -0.29,
+        "y": 0.42,
+        "z": -0.38
+      },
+      "to": {
+        "x": -0.29,
+        "y": 0.42,
+        "z": -0.405
+      }
+    },
+    {
+      "level": "retro-diner-001",
+      "screw": "Front Shell 1",
+      "owner": "Front Shell Assembly",
+      "total": 96,
+      "from": {
+        "x": 1.02,
+        "y": 0.64,
+        "z": -0.795
+      },
+      "to": {
+        "x": 1.041196,
+        "y": 0.673922,
+        "z": -0.8
+      }
+    },
+    {
+      "level": "retro-diner-001",
+      "screw": "Rear Heater 1",
+      "owner": "Rear Heater Assembly",
+      "total": 96,
+      "from": {
+        "x": -0.3,
+        "y": -0.33,
+        "z": 0.38
+      },
+      "to": {
+        "x": -0.3,
+        "y": -0.33,
+        "z": 0.405
+      }
+    },
+    {
+      "level": "retro-diner-001",
+      "screw": "Rear Heater 10",
+      "owner": "Rear Heater Assembly",
+      "total": 96,
+      "from": {
+        "x": 0.31,
+        "y": 0.39,
+        "z": 0.38
+      },
+      "to": {
+        "x": 0.31,
+        "y": 0.39,
+        "z": 0.405
+      }
+    },
+    {
+      "level": "retro-diner-001",
+      "screw": "Rear Heater 11",
+      "owner": "Rear Heater Assembly",
+      "total": 96,
+      "from": {
+        "x": 0.9,
+        "y": 0.43,
+        "z": 0.38
+      },
+      "to": {
+        "x": 0.9,
+        "y": 0.43,
+        "z": 0.405
+      }
+    },
+    {
+      "level": "retro-diner-001",
+      "screw": "Rear Heater 2",
+      "owner": "Rear Heater Assembly",
+      "total": 96,
+      "from": {
+        "x": 0.32,
+        "y": -0.37,
+        "z": 0.38
+      },
+      "to": {
+        "x": 0.358252,
+        "y": -0.358305,
+        "z": 0.405
+      }
+    },
+    {
+      "level": "retro-diner-001",
+      "screw": "Rear Heater 5",
+      "owner": "Rear Heater Assembly",
+      "total": 96,
+      "from": {
+        "x": -0.26,
+        "y": 0.09,
+        "z": 0.38
+      },
+      "to": {
+        "x": -0.26,
+        "y": 0.09,
+        "z": 0.405
+      }
+    },
+    {
+      "level": "retro-diner-001",
+      "screw": "Rear Heater 6",
+      "owner": "Rear Heater Assembly",
+      "total": 96,
+      "from": {
+        "x": 0.35,
+        "y": 0.06,
+        "z": 0.38
+      },
+      "to": {
+        "x": 0.35,
+        "y": 0.06,
+        "z": 0.405
+      }
+    },
+    {
+      "level": "retro-diner-001",
+      "screw": "Rear Heater 9",
+      "owner": "Rear Heater Assembly",
+      "total": 96,
+      "from": {
+        "x": -0.29,
+        "y": 0.42,
+        "z": 0.38
+      },
+      "to": {
+        "x": -0.29,
+        "y": 0.42,
+        "z": 0.405
+      }
+    },
+    {
+      "level": "retro-diner-002",
+      "screw": "Front Motor Shell 1",
+      "owner": "Front Motor Shell Assembly",
+      "total": 90,
+      "from": {
+        "x": 0,
+        "y": 0.895776,
+        "z": -0.558139
+      },
+      "to": {
+        "x": 0.039392,
+        "y": 0.902155,
+        "z": -0.563844
+      }
+    },
+    {
+      "level": "retro-diner-002",
+      "screw": "Front Motor Shell 14",
+      "owner": "Front Motor Shell Assembly",
+      "total": 90,
+      "from": {
+        "x": -0.687371,
+        "y": 1.56636,
+        "z": -0.16
+      },
+      "to": {
+        "x": -0.728435,
+        "y": 1.584765,
+        "z": -0.16
+      }
+    },
+    {
+      "level": "retro-diner-002",
+      "screw": "Front Motor Shell 17",
+      "owner": "Front Motor Shell Assembly",
+      "total": 90,
+      "from": {
+        "x": 0.687354,
+        "y": 1.566357,
+        "z": -0.099983
+      },
+      "to": {
+        "x": 0.72842,
+        "y": 1.584758,
+        "z": -0.099963
+      }
+    },
+    {
+      "level": "retro-diner-002",
+      "screw": "Front Motor Shell 5",
+      "owner": "Front Motor Shell Assembly",
+      "total": 90,
+      "from": {
+        "x": 0.43,
+        "y": 1.444224,
+        "z": -0.564511
+      },
+      "to": {
+        "x": 0.508785,
+        "y": 1.45723,
+        "z": -0.55543
+      }
+    },
+    {
+      "level": "retro-diner-002",
+      "screw": "Motor Rotor 6",
+      "owner": "Motor Rotor Assembly",
+      "total": 90,
+      "from": {
+        "x": -0.37,
+        "y": 1.580544,
+        "z": -0.068224
+      },
+      "to": {
+        "x": -0.409393,
+        "y": 1.576087,
+        "z": -0.07553
+      }
+    },
+    {
+      "level": "retro-diner-002",
+      "screw": "Motor Rotor 8",
+      "owner": "Motor Rotor Assembly",
+      "total": 90,
+      "from": {
+        "x": 0.38,
+        "y": 1.575544,
+        "z": -0.070333
+      },
+      "to": {
+        "x": 0.455176,
+        "y": 1.55192,
+        "z": -0.08473
+      }
+    },
+    {
+      "level": "retro-diner-002",
+      "screw": "Rear Motor Cover 3",
+      "owner": "Rear Motor Cover Assembly",
+      "total": 90,
+      "from": {
+        "x": -0.345,
+        "y": 1.255,
+        "z": 0.59
+      },
+      "to": {
+        "x": -0.283717,
+        "y": 1.203577,
+        "z": 0.595
+      }
+    },
+    {
+      "level": "retro-diner-002",
+      "screw": "Rear Motor Cover 5",
+      "owner": "Rear Motor Cover Assembly",
+      "total": 90,
+      "from": {
+        "x": 0.405,
+        "y": 1.24,
+        "z": 0.59
+      },
+      "to": {
+        "x": 0.427943,
+        "y": 1.207234,
+        "z": 0.593892
+      }
+    },
+    {
+      "level": "retro-diner-003",
+      "screw": "Brew Housing 14",
+      "owner": "Brew Housing Assembly",
+      "total": 96,
+      "from": {
+        "x": -0.771925,
+        "y": 1.193588,
+        "z": -0.11
+      },
+      "to": {
+        "x": -0.814249,
+        "y": 1.208876,
+        "z": -0.11
+      }
+    },
+    {
+      "level": "retro-diner-003",
+      "screw": "Brew Housing 17",
+      "owner": "Brew Housing Assembly",
+      "total": 96,
+      "from": {
+        "x": 0.771925,
+        "y": 1.193588,
+        "z": -0.08
+      },
+      "to": {
+        "x": 0.814249,
+        "y": 1.208876,
+        "z": -0.08
+      }
+    },
+    {
+      "level": "retro-diner-003",
+      "screw": "Coffee Carafe 1",
+      "owner": "Coffee Carafe Assembly",
+      "total": 96,
+      "from": {
+        "x": -0.253937,
+        "y": 0.11,
+        "z": -0.422191
+      },
+      "to": {
+        "x": -0.215685,
+        "y": 0.115,
+        "z": -0.433886
+      }
+    },
+    {
+      "level": "retro-diner-003",
+      "screw": "Pump Cover 4",
+      "owner": "Pump Cover Assembly",
+      "total": 96,
+      "from": {
+        "x": 0.045,
+        "y": 0.635,
+        "z": 0.48
+      },
+      "to": {
+        "x": 0.103508,
+        "y": 0.58044,
+        "z": 0.485
+      }
+    },
+    {
+      "level": "retro-diner-003",
+      "screw": "Warming Plate 4",
+      "owner": "Warming Plate Assembly",
+      "total": 96,
+      "from": {
+        "x": 0,
+        "y": -1.030591,
+        "z": -1.114996
+      },
+      "to": {
+        "x": 0.038975,
+        "y": -1.023273,
+        "z": -1.228822
+      }
+    },
+    {
+      "level": "retro-diner-003",
+      "screw": "Water Pump 4",
+      "owner": "Water Pump Assembly",
+      "total": 96,
+      "from": {
+        "x": 0.02,
+        "y": 0.810655,
+        "z": 0.189831
+      },
+      "to": {
+        "x": -0.001197,
+        "y": 0.844654,
+        "z": 0.194275
+      }
+    },
+    {
+      "level": "retro-diner-003",
+      "screw": "Water Pump 5",
+      "owner": "Water Pump Assembly",
+      "total": 96,
+      "from": {
+        "x": 0.47,
+        "y": 0.810655,
+        "z": 0.189831
+      },
+      "to": {
+        "x": 0.584757,
+        "y": 0.845683,
+        "z": 0.186084
+      }
+    },
+    {
+      "level": "retro-diner-004",
+      "screw": "Coin Tray 6",
+      "owner": "Coin Tray Assembly",
+      "total": 102,
+      "from": {
+        "x": -0.951624,
+        "y": -0.780541,
+        "z": 0.28
+      },
+      "to": {
+        "x": -0.980498,
+        "y": -0.77671,
+        "z": 0.252132
+      }
+    },
+    {
+      "level": "retro-diner-004",
+      "screw": "Coin Tray 7",
+      "owner": "Coin Tray Assembly",
+      "total": 102,
+      "from": {
+        "x": 0.04,
+        "y": -0.78,
+        "z": 0.28
+      },
+      "to": {
+        "x": 0.078451,
+        "y": -0.775,
+        "z": 0.268975
+      }
+    },
+    {
+      "level": "retro-diner-004",
+      "screw": "Coin Tray 8",
+      "owner": "Coin Tray Assembly",
+      "total": 102,
+      "from": {
+        "x": 0.951624,
+        "y": -0.780541,
+        "z": 0.28
+      },
+      "to": {
+        "x": 0.961386,
+        "y": -0.775934,
+        "z": 0.241161
+      }
+    },
+    {
+      "level": "retro-diner-004",
+      "screw": "Key Panel 10",
+      "owner": "Key Panel Assembly",
+      "total": 102,
+      "from": {
+        "x": 1.29354,
+        "y": 0.335638,
+        "z": -0.322648
+      },
+      "to": {
+        "x": 1.260473,
+        "y": 0.353349,
+        "z": -0.307887
+      }
+    },
+    {
+      "level": "retro-diner-004",
+      "screw": "Key Panel 8",
+      "owner": "Key Panel Assembly",
+      "total": 102,
+      "from": {
+        "x": -1.29354,
+        "y": 0.335638,
+        "z": -0.322648
+      },
+      "to": {
+        "x": -1.255366,
+        "y": 0.337999,
+        "z": -0.335381
+      }
+    },
+    {
+      "level": "retro-diner-004",
+      "screw": "Receipt Hood 4",
+      "owner": "Receipt Hood Assembly",
+      "total": 102,
+      "from": {
+        "x": -1.265,
+        "y": 1.18,
+        "z": -0.19
+      },
+      "to": {
+        "x": -1.27,
+        "y": 1.259221,
+        "z": -0.201134
+      }
+    },
+    {
+      "level": "retro-diner-004",
+      "screw": "Receipt Hood 5",
+      "owner": "Receipt Hood Assembly",
+      "total": 102,
+      "from": {
+        "x": -1.261025,
+        "y": 1.18,
+        "z": 0.173076
+      },
+      "to": {
+        "x": -1.266402,
+        "y": 1.259837,
+        "z": 0.168376
+      }
+    },
+    {
+      "level": "retro-diner-004",
+      "screw": "Receipt Mechanism 0",
+      "owner": "Receipt Mechanism Assembly",
+      "total": 102,
+      "from": {
+        "x": -1,
+        "y": 1.28,
+        "z": -0.115
+      },
+      "to": {
+        "x": -1,
+        "y": 1.28,
+        "z": -0.12
+      }
+    },
+    {
+      "level": "retro-diner-004",
+      "screw": "Register Gears 3",
+      "owner": "Register Gears Assembly",
+      "total": 102,
+      "from": {
+        "x": -0.6,
+        "y": 0.575,
+        "z": 0.19
+      },
+      "to": {
+        "x": -0.6,
+        "y": 0.575,
+        "z": 0.235
+      }
+    },
+    {
+      "level": "retro-diner-005",
+      "screw": "Amplifier 5",
+      "owner": "Amplifier Assembly",
+      "total": 108,
+      "from": {
+        "x": 0.885,
+        "y": -0.55,
+        "z": -0.17
+      },
+      "to": {
+        "x": 0.857213,
+        "y": -0.521225,
+        "z": -0.296691
+      }
+    },
+    {
+      "level": "retro-diner-005",
+      "screw": "Record Window 1",
+      "owner": "Record Window Assembly",
+      "total": 108,
+      "from": {
+        "x": -0.32,
+        "y": 1.533653,
+        "z": -0.586883
+      },
+      "to": {
+        "x": -0.32,
+        "y": 1.535936,
+        "z": -0.611779
+      }
+    },
+    {
+      "level": "retro-diner-005",
+      "screw": "Record Window 2",
+      "owner": "Record Window Assembly",
+      "total": 108,
+      "from": {
+        "x": 0.33,
+        "y": 1.533653,
+        "z": -0.586884
+      },
+      "to": {
+        "x": 0.33,
+        "y": 1.535936,
+        "z": -0.611779
+      }
+    },
+    {
+      "level": "retro-diner-005",
+      "screw": "Record Window 3",
+      "owner": "Record Window Assembly",
+      "total": 108,
+      "from": {
+        "x": 0.970001,
+        "y": 1.533653,
+        "z": -0.586884
+      },
+      "to": {
+        "x": 0.970001,
+        "y": 1.53411,
+        "z": -0.591863
+      }
+    },
+    {
+      "level": "retro-diner-005",
+      "screw": "Speaker Grille 1",
+      "owner": "Speaker Grille Assembly",
+      "total": 108,
+      "from": {
+        "x": -0.31,
+        "y": -1.27,
+        "z": -0.78
+      },
+      "to": {
+        "x": -0.31,
+        "y": -1.27,
+        "z": -0.805
+      }
+    },
+    {
+      "level": "retro-diner-005",
+      "screw": "Speaker Grille 10",
+      "owner": "Speaker Grille Assembly",
+      "total": 108,
+      "from": {
+        "x": 0.33,
+        "y": -0.159999,
+        "z": -0.78
+      },
+      "to": {
+        "x": 0.33,
+        "y": -0.159999,
+        "z": -0.805
+      }
+    },
+    {
+      "level": "retro-diner-005",
+      "screw": "Speaker Grille 2",
+      "owner": "Speaker Grille Assembly",
+      "total": 108,
+      "from": {
+        "x": 0.33,
+        "y": -1.23,
+        "z": -0.78
+      },
+      "to": {
+        "x": 0.33,
+        "y": -1.229999,
+        "z": -0.805
+      }
+    },
+    {
+      "level": "retro-diner-005",
+      "screw": "Speaker Grille 4",
+      "owner": "Speaker Grille Assembly",
+      "total": 108,
+      "from": {
+        "x": -0.885,
+        "y": -0.705,
+        "z": -0.78
+      },
+      "to": {
+        "x": -0.885001,
+        "y": -0.704999,
+        "z": -0.805
+      }
+    },
+    {
+      "level": "retro-diner-005",
+      "screw": "Speaker Grille 6",
+      "owner": "Speaker Grille Assembly",
+      "total": 108,
+      "from": {
+        "x": 0.355,
+        "y": -0.7,
+        "z": -0.78
+      },
+      "to": {
+        "x": 0.355,
+        "y": -0.699999,
+        "z": -0.805
+      }
+    },
+    {
+      "level": "retro-diner-006",
+      "screw": "Cooling Coil 7",
+      "owner": "Cooling Coil Assembly",
+      "total": 114,
+      "from": {
+        "x": 0.01,
+        "y": 0.84,
+        "z": -0.01
+      },
+      "to": {
+        "x": 0.030601,
+        "y": 0.874287,
+        "z": -0.015
+      }
+    },
+    {
+      "level": "retro-diner-006",
+      "screw": "Drip Grate 0",
+      "owner": "Drip Grate Assembly",
+      "total": 114,
+      "from": {
+        "x": -1.084252,
+        "y": -0.874799,
+        "z": -0.961314
+      },
+      "to": {
+        "x": -1.072981,
+        "y": -0.843473,
+        "z": -1.008271
+      }
+    },
+    {
+      "level": "retro-diner-006",
+      "screw": "Drip Grate 1",
+      "owner": "Drip Grate Assembly",
+      "total": 114,
+      "from": {
+        "x": -0.54,
+        "y": -0.878515,
+        "z": -0.971131
+      },
+      "to": {
+        "x": -0.519399,
+        "y": -0.849813,
+        "z": -1.000457
+      }
+    },
+    {
+      "level": "retro-diner-006",
+      "screw": "Drip Grate 3",
+      "owner": "Drip Grate Assembly",
+      "total": 114,
+      "from": {
+        "x": 0.55,
+        "y": -0.878515,
+        "z": -0.971131
+      },
+      "to": {
+        "x": 0.570602,
+        "y": -0.844805,
+        "z": -0.977468
+      }
+    },
+    {
+      "level": "retro-diner-006",
+      "screw": "Drip Grate 4",
+      "owner": "Drip Grate Assembly",
+      "total": 114,
+      "from": {
+        "x": 1.084186,
+        "y": -0.878469,
+        "z": -0.960058
+      },
+      "to": {
+        "x": 1.109432,
+        "y": -0.847655,
+        "z": -0.963707
+      }
+    },
+    {
+      "level": "retro-diner-006",
+      "screw": "Ivory Fascia 1",
+      "owner": "Ivory Fascia Assembly",
+      "total": 114,
+      "from": {
+        "x": -0.54,
+        "y": 0.088393,
+        "z": -0.688761
+      },
+      "to": {
+        "x": -0.54,
+        "y": 0.087388,
+        "z": -0.713741
+      }
+    },
+    {
+      "level": "retro-diner-006",
+      "screw": "Ivory Fascia 2",
+      "owner": "Ivory Fascia Assembly",
+      "total": 114,
+      "from": {
+        "x": 0.02,
+        "y": 0.103393,
+        "z": -0.689365
+      },
+      "to": {
+        "x": -0.008774,
+        "y": 0.074624,
+        "z": -0.713228
+      }
+    },
+    {
+      "level": "retro-diner-006",
+      "screw": "Ivory Fascia 3",
+      "owner": "Ivory Fascia Assembly",
+      "total": 114,
+      "from": {
+        "x": 0.56,
+        "y": 0.083393,
+        "z": -0.68856
+      },
+      "to": {
+        "x": 0.56,
+        "y": 0.082388,
+        "z": -0.71354
+      }
+    },
+    {
+      "level": "retro-diner-006",
+      "screw": "Rear Service Cover 10",
+      "owner": "Rear Service Cover Assembly",
+      "total": 114,
+      "from": {
+        "x": 0.36,
+        "y": 0.955052,
+        "z": 0.559901
+      },
+      "to": {
+        "x": 0.371026,
+        "y": 0.916661,
+        "z": 0.604952
+      }
+    },
+    {
+      "level": "retro-diner-006",
+      "screw": "Rear Service Cover 11",
+      "owner": "Rear Service Cover Assembly",
+      "total": 114,
+      "from": {
+        "x": 1.05,
+        "y": 0.940052,
+        "z": 0.559921
+      },
+      "to": {
+        "x": 1.078774,
+        "y": 0.912299,
+        "z": 0.584958
+      }
+    },
+    {
+      "level": "retro-diner-006",
+      "screw": "Rear Service Cover 8",
+      "owner": "Rear Service Cover Assembly",
+      "total": 114,
+      "from": {
+        "x": -1.05,
+        "y": 0.950053,
+        "z": 0.559908
+      },
+      "to": {
+        "x": -1.029399,
+        "y": 0.915799,
+        "z": 0.584953
+      }
+    },
+    {
+      "level": "retro-diner-006",
+      "screw": "Rear Service Cover 9",
+      "owner": "Rear Service Cover Assembly",
+      "total": 114,
+      "from": {
+        "x": -0.35,
+        "y": 0.935053,
+        "z": 0.559928
+      },
+      "to": {
+        "x": -0.315015,
+        "y": 0.915693,
+        "z": 0.584953
+      }
+    },
+    {
+      "level": "retro-diner-007",
+      "screw": "Control Panel 1",
+      "owner": "Control Panel Assembly",
+      "total": 90,
+      "from": {
+        "x": 0,
+        "y": -1.7,
+        "z": -1.619767
+      },
+      "to": {
+        "x": -0.02,
+        "y": -1.665359,
+        "z": -1.815
+      }
+    },
+    {
+      "level": "retro-diner-007",
+      "screw": "Control Panel 7",
+      "owner": "Control Panel Assembly",
+      "total": 90,
+      "from": {
+        "x": -0.045,
+        "y": -1.2,
+        "z": -1.615581
+      },
+      "to": {
+        "x": -0.045,
+        "y": -1.16,
+        "z": -1.601232
+      }
+    },
+    {
+      "level": "retro-diner-007",
+      "screw": "Lower Waffle Plate 0",
+      "owner": "Lower Waffle Plate Assembly",
+      "total": 90,
+      "from": {
+        "x": -1.2,
+        "y": -1.03,
+        "z": -0.85
+      },
+      "to": {
+        "x": -1.2,
+        "y": -0.99,
+        "z": -0.85
+      }
+    },
+    {
+      "level": "retro-diner-007",
+      "screw": "Lower Waffle Plate 2",
+      "owner": "Lower Waffle Plate Assembly",
+      "total": 90,
+      "from": {
+        "x": 1.2,
+        "y": -1.03,
+        "z": -0.85
+      },
+      "to": {
+        "x": 1.2,
+        "y": -0.99,
+        "z": -0.85
+      }
+    },
+    {
+      "level": "retro-diner-007",
+      "screw": "Lower Waffle Plate 6",
+      "owner": "Lower Waffle Plate Assembly",
+      "total": 90,
+      "from": {
+        "x": -1.2,
+        "y": -1.03,
+        "z": 0.85
+      },
+      "to": {
+        "x": -1.2,
+        "y": -0.99,
+        "z": 0.85
+      }
+    },
+    {
+      "level": "retro-diner-007",
+      "screw": "Lower Waffle Plate 8",
+      "owner": "Lower Waffle Plate Assembly",
+      "total": 90,
+      "from": {
+        "x": 1.2,
+        "y": -1.03,
+        "z": 0.85
+      },
+      "to": {
+        "x": 1.2,
+        "y": -0.99,
+        "z": 0.85
+      }
+    },
+    {
+      "level": "retro-diner-007",
+      "screw": "Upper Shell 4",
+      "owner": "Upper Shell Assembly",
+      "total": 90,
+      "from": {
+        "x": -1.19,
+        "y": 0.723446,
+        "z": 1.354798
+      },
+      "to": {
+        "x": -1.19,
+        "y": 0.728623,
+        "z": 1.374117
+      }
+    },
+    {
+      "level": "retro-diner-007",
+      "screw": "Upper Shell 7",
+      "owner": "Upper Shell Assembly",
+      "total": 90,
+      "from": {
+        "x": 1.3,
+        "y": 0.723446,
+        "z": 1.354799
+      },
+      "to": {
+        "x": 1.3,
+        "y": 0.728623,
+        "z": 1.374117
+      }
+    },
+    {
+      "level": "retro-diner-007",
+      "screw": "Upper Waffle Plate 0",
+      "owner": "Upper Waffle Plate Assembly",
+      "total": 90,
+      "from": {
+        "x": -1.25,
+        "y": 1.322685,
+        "z": 0.422952
+      },
+      "to": {
+        "x": -1.25,
+        "y": 1.312333,
+        "z": 0.384315
+      }
+    },
+    {
+      "level": "retro-diner-007",
+      "screw": "Upper Waffle Plate 10",
+      "owner": "Upper Waffle Plate Assembly",
+      "total": 90,
+      "from": {
+        "x": 0.41,
+        "y": -0.261433,
+        "z": 0.847415
+      },
+      "to": {
+        "x": 0.41,
+        "y": -0.271786,
+        "z": 0.808778
+      }
+    },
+    {
+      "level": "retro-diner-007",
+      "screw": "Upper Waffle Plate 2",
+      "owner": "Upper Waffle Plate Assembly",
+      "total": 90,
+      "from": {
+        "x": 0.41,
+        "y": 1.322685,
+        "z": 0.422952
+      },
+      "to": {
+        "x": 0.41,
+        "y": 1.312333,
+        "z": 0.384315
+      }
+    },
+    {
+      "level": "retro-diner-007",
+      "screw": "Upper Waffle Plate 3",
+      "owner": "Upper Waffle Plate Assembly",
+      "total": 90,
+      "from": {
+        "x": 1.24,
+        "y": 1.322685,
+        "z": 0.422952
+      },
+      "to": {
+        "x": 1.24,
+        "y": 1.312333,
+        "z": 0.384315
+      }
+    },
+    {
+      "level": "retro-diner-008",
+      "screw": "Front Enamel Shell 1",
+      "owner": "Front Enamel Shell Assembly",
+      "total": 105,
+      "from": {
+        "x": -1.065,
+        "y": -0.09,
+        "z": -0.85
+      },
+      "to": {
+        "x": -1.065001,
+        "y": -0.09,
+        "z": -0.89
+      }
+    },
+    {
+      "level": "retro-diner-008",
+      "screw": "Front Enamel Shell 4",
+      "owner": "Front Enamel Shell Assembly",
+      "total": 105,
+      "from": {
+        "x": 1.065,
+        "y": -0.09,
+        "z": -0.85
+      },
+      "to": {
+        "x": 1.065,
+        "y": -0.09,
+        "z": -0.89
+      }
+    },
+    {
+      "level": "retro-diner-008",
+      "screw": "Front Enamel Shell 7",
+      "owner": "Front Enamel Shell Assembly",
+      "total": 105,
+      "from": {
+        "x": 0,
+        "y": -1.25,
+        "z": -0.895
+      },
+      "to": {
+        "x": -0.038637,
+        "y": -1.260352,
+        "z": -0.895
+      }
+    },
+    {
+      "level": "retro-diner-008",
+      "screw": "Weigh Platform 1",
+      "owner": "Weigh Platform Assembly",
+      "total": 105,
+      "from": {
+        "x": 0,
+        "y": 1.014822,
+        "z": -0.5
+      },
+      "to": {
+        "x": 0.038637,
+        "y": 1.01485,
+        "z": -0.489647
+      }
+    },
+    {
+      "level": "retro-diner-009",
+      "screw": "Motor Housing 0",
+      "owner": "Motor Housing Assembly",
+      "total": 120,
+      "from": {
+        "x": 0.227443,
+        "y": 1.274896,
+        "z": 0.2
+      },
+      "to": {
+        "x": 0.075439,
+        "y": 1.309136,
+        "z": 0.24141
+      }
+    },
+    {
+      "level": "retro-diner-009",
+      "screw": "Motor Housing 1",
+      "owner": "Motor Housing Assembly",
+      "total": 120,
+      "from": {
+        "x": 0.427454,
+        "y": 0.140581,
+        "z": 0.2
+      },
+      "to": {
+        "x": 0.191483,
+        "y": 0.017313,
+        "z": 0.650333
+      }
+    },
+    {
+      "level": "retro-diner-009",
+      "screw": "Motor Housing 2",
+      "owner": "Motor Housing Assembly",
+      "total": 120,
+      "from": {
+        "x": -0.654897,
+        "y": 0.534524,
+        "z": 0.2
+      },
+      "to": {
+        "x": -0.559549,
+        "y": 0.267017,
+        "z": 0.684974
+      }
+    },
+    {
+      "level": "retro-diner-009",
+      "screw": "Motor Housing 8",
+      "owner": "Motor Housing Assembly",
+      "total": 120,
+      "from": {
+        "x": -0.654897,
+        "y": 0.534524,
+        "z": 0.66
+      },
+      "to": {
+        "x": -0.65751,
+        "y": 0.554372,
+        "z": 0.694641
+      }
+    },
+    {
+      "level": "retro-diner-009",
+      "screw": "Rear Guard 6",
+      "owner": "Rear Guard Assembly",
+      "total": 120,
+      "from": {
+        "x": -0.312927,
+        "y": -0.959868,
+        "z": 0.215
+      },
+      "to": {
+        "x": -0.351564,
+        "y": -0.970221,
+        "z": 0.215
+      }
+    },
+    {
+      "level": "retro-diner-009",
+      "screw": "Stand Column 1",
+      "owner": "Stand Column Assembly",
+      "total": 120,
+      "from": {
+        "x": 0.07,
+        "y": -1.15,
+        "z": 0.145
+      },
+      "to": {
+        "x": 0.059647,
+        "y": -1.188637,
+        "z": 0.145
+      }
+    },
+    {
+      "level": "retro-diner-009",
+      "screw": "Tilt Bracket 8",
+      "owner": "Tilt Bracket Assembly",
+      "total": 120,
+      "from": {
+        "x": 0.65,
+        "y": -0.65,
+        "z": 0.28
+      },
+      "to": {
+        "x": 0.823205,
+        "y": -0.55,
+        "z": 0.255
+      }
+    },
+    {
+      "level": "retro-diner-010",
+      "screw": "Case Base 1",
+      "owner": "Case Base Assembly",
+      "total": 120,
+      "from": {
+        "x": 0,
+        "y": -1.69,
+        "z": -0.93
+      },
+      "to": {
+        "x": 0.056569,
+        "y": -1.69,
+        "z": -0.986569
+      }
+    },
+    {
+      "level": "retro-diner-010",
+      "screw": "Case Base 7",
+      "owner": "Case Base Assembly",
+      "total": 120,
+      "from": {
+        "x": 0,
+        "y": -1.69,
+        "z": 0.93
+      },
+      "to": {
+        "x": -0.056568,
+        "y": -1.69,
+        "z": 0.986568
+      }
+    },
+    {
+      "level": "retro-diner-011",
+      "screw": "Left Wheel 0",
+      "owner": "Left Wheel Assembly",
+      "total": 120,
+      "from": {
+        "x": -2.755,
+        "y": -1.036629,
+        "z": 0.666124
+      },
+      "to": {
+        "x": -2.775,
+        "y": -1.036629,
+        "z": 0.666124
+      }
+    },
+    {
+      "level": "retro-diner-011",
+      "screw": "Left Wheel 3",
+      "owner": "Left Wheel Assembly",
+      "total": 120,
+      "from": {
+        "x": -2.755,
+        "y": -0.663892,
+        "z": -0.133212
+      },
+      "to": {
+        "x": -2.775,
+        "y": -0.663892,
+        "z": -0.133212
+      }
+    },
+    {
+      "level": "retro-diner-011",
+      "screw": "Left Wheel 6",
+      "owner": "Left Wheel Assembly",
+      "total": 120,
+      "from": {
+        "x": -2.755,
+        "y": -1.578663,
+        "z": -0.05318
+      },
+      "to": {
+        "x": -2.775,
+        "y": -1.578664,
+        "z": -0.05318
+      }
+    },
+    {
+      "level": "retro-diner-011",
+      "screw": "Push Handle 2",
+      "owner": "Push Handle Assembly",
+      "total": 120,
+      "from": {
+        "x": -2.601132,
+        "y": 0.62,
+        "z": -0.72
+      },
+      "to": {
+        "x": -2.482077,
+        "y": 0.588942,
+        "z": -0.604089
+      }
+    },
+    {
+      "level": "retro-diner-011",
+      "screw": "Push Handle 5",
+      "owner": "Push Handle Assembly",
+      "total": 120,
+      "from": {
+        "x": -2.601132,
+        "y": 0.62,
+        "z": 0.72
+      },
+      "to": {
+        "x": -2.482077,
+        "y": 0.588942,
+        "z": 0.835911
+      }
+    },
+    {
+      "level": "retro-diner-011",
+      "screw": "Right Wheel 0",
+      "owner": "Right Wheel Assembly",
+      "total": 120,
+      "from": {
+        "x": 2.755,
+        "y": -1.036627,
+        "z": 0.666124
+      },
+      "to": {
+        "x": 2.775,
+        "y": -1.036627,
+        "z": 0.666124
+      }
+    },
+    {
+      "level": "retro-diner-011",
+      "screw": "Right Wheel 3",
+      "owner": "Right Wheel Assembly",
+      "total": 120,
+      "from": {
+        "x": 2.755,
+        "y": -0.663891,
+        "z": -0.133212
+      },
+      "to": {
+        "x": 2.775,
+        "y": -0.66389,
+        "z": -0.133213
+      }
+    },
+    {
+      "level": "retro-diner-011",
+      "screw": "Right Wheel 6",
+      "owner": "Right Wheel Assembly",
+      "total": 120,
+      "from": {
+        "x": 2.755,
+        "y": -1.578662,
+        "z": -0.05318
+      },
+      "to": {
+        "x": 2.775,
+        "y": -1.578661,
+        "z": -0.053181
+      }
+    },
+    {
+      "level": "seaside-workshop-001",
+      "screw": "Cabin Roof 4",
+      "owner": "Cabin Roof Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.6,
+        "y": 0.98,
+        "z": 0.65
+      },
+      "to": {
+        "x": -0.565359,
+        "y": 0.98,
+        "z": 0.67
+      }
+    },
+    {
+      "level": "seaside-workshop-001",
+      "screw": "Cabin Roof 7",
+      "owner": "Cabin Roof Assembly",
+      "total": 135,
+      "from": {
+        "x": 0.6,
+        "y": 0.98,
+        "z": 0.65
+      },
+      "to": {
+        "x": 0.6,
+        "y": 0.98,
+        "z": 0.69
+      }
+    },
+    {
+      "level": "seaside-workshop-001",
+      "screw": "Hull 0",
+      "owner": "Hull Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.863314,
+        "y": 0.02,
+        "z": -1.9
+      },
+      "to": {
+        "x": -0.883315,
+        "y": 0.02,
+        "z": -1.9
+      }
+    },
+    {
+      "level": "seaside-workshop-001",
+      "screw": "Hull 1",
+      "owner": "Hull Assembly",
+      "total": 135,
+      "from": {
+        "x": -1.166225,
+        "y": 0.02,
+        "z": -0.45
+      },
+      "to": {
+        "x": -1.186226,
+        "y": 0.02,
+        "z": -0.45
+      }
+    },
+    {
+      "level": "seaside-workshop-001",
+      "screw": "Hull 2",
+      "owner": "Hull Assembly",
+      "total": 135,
+      "from": {
+        "x": -1.085457,
+        "y": 0.02,
+        "z": 1.2
+      },
+      "to": {
+        "x": -1.105457,
+        "y": 0.02,
+        "z": 1.2
+      }
+    },
+    {
+      "level": "seaside-workshop-001",
+      "screw": "Hull 3",
+      "owner": "Hull Assembly",
+      "total": 135,
+      "from": {
+        "x": 0.862741,
+        "y": 0.02,
+        "z": -1.9
+      },
+      "to": {
+        "x": 0.882742,
+        "y": 0.02,
+        "z": -1.900001
+      }
+    },
+    {
+      "level": "seaside-workshop-001",
+      "screw": "Hull 4",
+      "owner": "Hull Assembly",
+      "total": 135,
+      "from": {
+        "x": 1.16621,
+        "y": 0.02,
+        "z": -0.45
+      },
+      "to": {
+        "x": 1.18621,
+        "y": 0.02,
+        "z": -0.45
+      }
+    },
+    {
+      "level": "seaside-workshop-001",
+      "screw": "Hull 5",
+      "owner": "Hull Assembly",
+      "total": 135,
+      "from": {
+        "x": 1.08524,
+        "y": 0.02,
+        "z": 1.2
+      },
+      "to": {
+        "x": 1.10524,
+        "y": 0.02,
+        "z": 1.2
+      }
+    },
+    {
+      "level": "seaside-workshop-001",
+      "screw": "Keel 2",
+      "owner": "Keel Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.133628,
+        "y": -1.48,
+        "z": 0.4
+      },
+      "to": {
+        "x": -0.173629,
+        "y": -1.48,
+        "z": 0.4
+      }
+    },
+    {
+      "level": "seaside-workshop-001",
+      "screw": "Keel 5",
+      "owner": "Keel Assembly",
+      "total": 135,
+      "from": {
+        "x": 0.133628,
+        "y": -1.48,
+        "z": 0.4
+      },
+      "to": {
+        "x": 0.173628,
+        "y": -1.48,
+        "z": 0.400001
+      }
+    },
+    {
+      "level": "seaside-workshop-001",
+      "screw": "Main Sail 0",
+      "owner": "Main Sail Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.051048,
+        "y": 3.1032,
+        "z": 0.0728
+      },
+      "to": {
+        "x": -0.069931,
+        "y": 3.131485,
+        "z": 0.101084
+      }
+    },
+    {
+      "level": "seaside-workshop-002",
+      "screw": "Balcony 0",
+      "owner": "Balcony Assembly",
+      "total": 135,
+      "from": {
+        "x": 0.980765,
+        "y": 1.225,
+        "z": 1.153514
+      },
+      "to": {
+        "x": 1.020765,
+        "y": 1.225,
+        "z": 1.153514
+      }
+    },
+    {
+      "level": "seaside-workshop-002",
+      "screw": "Balcony 2",
+      "owner": "Balcony Assembly",
+      "total": 135,
+      "from": {
+        "x": 1.843426,
+        "y": 1.225,
+        "z": -0.125434
+      },
+      "to": {
+        "x": 1.883426,
+        "y": 1.225,
+        "z": -0.125434
+      }
+    },
+    {
+      "level": "seaside-workshop-002",
+      "screw": "Balcony 4",
+      "owner": "Balcony Assembly",
+      "total": 135,
+      "from": {
+        "x": 0.733708,
+        "y": 1.225,
+        "z": -1.197077
+      },
+      "to": {
+        "x": 0.74406,
+        "y": 1.225,
+        "z": -1.235714
+      }
+    },
+    {
+      "level": "seaside-workshop-002",
+      "screw": "Balcony 6",
+      "owner": "Balcony Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.514355,
+        "y": 1.225,
+        "z": -0.290306
+      },
+      "to": {
+        "x": -0.534355,
+        "y": 1.225,
+        "z": -0.255665
+      }
+    },
+    {
+      "level": "seaside-workshop-002",
+      "screw": "Balcony 7",
+      "owner": "Balcony Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.428553,
+        "y": 1.225,
+        "z": 0.526045
+      },
+      "to": {
+        "x": -0.4182,
+        "y": 1.225,
+        "z": 0.564682
+      }
+    },
+    {
+      "level": "seaside-workshop-002",
+      "screw": "Balcony 8",
+      "owner": "Balcony Assembly",
+      "total": 135,
+      "from": {
+        "x": 0.161916,
+        "y": 1.225,
+        "z": 1.096255
+      },
+      "to": {
+        "x": 0.196557,
+        "y": 1.225,
+        "z": 1.116255
+      }
+    },
+    {
+      "level": "seaside-workshop-002",
+      "screw": "Fog Horn 3",
+      "owner": "Fog Horn Assembly",
+      "total": 135,
+      "from": {
+        "x": 1.24,
+        "y": -1.785,
+        "z": -1.35
+      },
+      "to": {
+        "x": 1.2,
+        "y": -1.787821,
+        "z": -1.419282
+      }
+    },
+    {
+      "level": "seaside-workshop-002",
+      "screw": "Upper Tower 2",
+      "owner": "Upper Tower Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.358765,
+        "y": -0.164207,
+        "z": -0.052867
+      },
+      "to": {
+        "x": -0.353869,
+        "y": -0.124551,
+        "z": -0.054707
+      }
+    },
+    {
+      "level": "seaside-workshop-003",
+      "screw": "Bow Hull 3",
+      "owner": "Bow Hull Assembly",
+      "total": 135,
+      "from": {
+        "x": 1.044422,
+        "y": -0.01823,
+        "z": -1.94
+      },
+      "to": {
+        "x": 1.064427,
+        "y": 0.016067,
+        "z": -1.96
+      }
+    },
+    {
+      "level": "seaside-workshop-003",
+      "screw": "Conning Tower 6",
+      "owner": "Conning Tower Assembly",
+      "total": 135,
+      "from": {
+        "x": 0,
+        "y": 1.04,
+        "z": -0.373847
+      },
+      "to": {
+        "x": 0.034641,
+        "y": 1.06,
+        "z": -0.375
+      }
+    },
+    {
+      "level": "seaside-workshop-003",
+      "screw": "Engine Hatch 0",
+      "owner": "Engine Hatch Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.45,
+        "y": 1.133896,
+        "z": 0.88
+      },
+      "to": {
+        "x": -0.45,
+        "y": 1.153896,
+        "z": 0.88
+      }
+    },
+    {
+      "level": "seaside-workshop-003",
+      "screw": "Engine Hatch 11",
+      "owner": "Engine Hatch Assembly",
+      "total": 135,
+      "from": {
+        "x": 0.45,
+        "y": 1.133896,
+        "z": 1.72
+      },
+      "to": {
+        "x": 0.45,
+        "y": 1.153896,
+        "z": 1.72
+      }
+    },
+    {
+      "level": "seaside-workshop-003",
+      "screw": "Engine Hatch 3",
+      "owner": "Engine Hatch Assembly",
+      "total": 135,
+      "from": {
+        "x": 0.45,
+        "y": 1.133896,
+        "z": 0.88
+      },
+      "to": {
+        "x": 0.45,
+        "y": 1.153896,
+        "z": 0.88
+      }
+    },
+    {
+      "level": "seaside-workshop-003",
+      "screw": "Engine Hatch 4",
+      "owner": "Engine Hatch Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.45,
+        "y": 1.133896,
+        "z": 1.3
+      },
+      "to": {
+        "x": -0.45,
+        "y": 1.153895,
+        "z": 1.3
+      }
+    },
+    {
+      "level": "seaside-workshop-003",
+      "screw": "Engine Hatch 7",
+      "owner": "Engine Hatch Assembly",
+      "total": 135,
+      "from": {
+        "x": 0.45,
+        "y": 1.133896,
+        "z": 1.3
+      },
+      "to": {
+        "x": 0.45,
+        "y": 1.153896,
+        "z": 1.3
+      }
+    },
+    {
+      "level": "seaside-workshop-003",
+      "screw": "Engine Hatch 8",
+      "owner": "Engine Hatch Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.45,
+        "y": 1.133896,
+        "z": 1.72
+      },
+      "to": {
+        "x": -0.45,
+        "y": 1.153896,
+        "z": 1.72
+      }
+    },
+    {
+      "level": "seaside-workshop-003",
+      "screw": "Forward Hatch 0",
+      "owner": "Forward Hatch Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.45,
+        "y": 1.133896,
+        "z": -1.72
+      },
+      "to": {
+        "x": -0.45,
+        "y": 1.153896,
+        "z": -1.72
+      }
+    },
+    {
+      "level": "seaside-workshop-003",
+      "screw": "Forward Hatch 11",
+      "owner": "Forward Hatch Assembly",
+      "total": 135,
+      "from": {
+        "x": 0.45,
+        "y": 1.133896,
+        "z": -0.88
+      },
+      "to": {
+        "x": 0.45,
+        "y": 1.153896,
+        "z": -0.88
+      }
+    },
+    {
+      "level": "seaside-workshop-003",
+      "screw": "Forward Hatch 3",
+      "owner": "Forward Hatch Assembly",
+      "total": 135,
+      "from": {
+        "x": 0.45,
+        "y": 1.133896,
+        "z": -1.72
+      },
+      "to": {
+        "x": 0.45,
+        "y": 1.153896,
+        "z": -1.72
+      }
+    },
+    {
+      "level": "seaside-workshop-003",
+      "screw": "Forward Hatch 4",
+      "owner": "Forward Hatch Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.45,
+        "y": 1.133896,
+        "z": -1.3
+      },
+      "to": {
+        "x": -0.45,
+        "y": 1.153896,
+        "z": -1.3
+      }
+    },
+    {
+      "level": "seaside-workshop-003",
+      "screw": "Forward Hatch 7",
+      "owner": "Forward Hatch Assembly",
+      "total": 135,
+      "from": {
+        "x": 0.45,
+        "y": 1.133896,
+        "z": -1.3
+      },
+      "to": {
+        "x": 0.45,
+        "y": 1.153896,
+        "z": -1.3
+      }
+    },
+    {
+      "level": "seaside-workshop-003",
+      "screw": "Forward Hatch 8",
+      "owner": "Forward Hatch Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.45,
+        "y": 1.133896,
+        "z": -0.88
+      },
+      "to": {
+        "x": -0.45,
+        "y": 1.153896,
+        "z": -0.88
+      }
+    },
+    {
+      "level": "seaside-workshop-003",
+      "screw": "Stern Hull 3",
+      "owner": "Stern Hull Assembly",
+      "total": 135,
+      "from": {
+        "x": 1.044422,
+        "y": -0.01823,
+        "z": 1.94
+      },
+      "to": {
+        "x": 1.043497,
+        "y": -0.046503,
+        "z": 1.968284
+      }
+    },
+    {
+      "level": "seaside-workshop-003",
+      "screw": "Tail Fins 0",
+      "owner": "Tail Fins Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.115,
+        "y": -0.8,
+        "z": 2.78
+      },
+      "to": {
+        "x": -0.115,
+        "y": -0.810353,
+        "z": 2.818637
+      }
+    },
+    {
+      "level": "seaside-workshop-003",
+      "screw": "Tail Fins 3",
+      "owner": "Tail Fins Assembly",
+      "total": 135,
+      "from": {
+        "x": 0.115,
+        "y": -0.8,
+        "z": 2.78
+      },
+      "to": {
+        "x": 0.115,
+        "y": -0.84,
+        "z": 2.78
+      }
+    },
+    {
+      "level": "seaside-workshop-004",
+      "screw": "Left Window 8",
+      "owner": "Left Window Assembly",
+      "total": 135,
+      "from": {
+        "x": -1.315,
+        "y": 0.265,
+        "z": 0.493635
+      },
+      "to": {
+        "x": -1.315,
+        "y": 0.304999,
+        "z": 0.493635
+      }
+    },
+    {
+      "level": "seaside-workshop-004",
+      "screw": "Neck Collar 2",
+      "owner": "Neck Collar Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.03141,
+        "y": -0.395,
+        "z": 0.899452
+      },
+      "to": {
+        "x": -0.087978,
+        "y": -0.395,
+        "z": 0.95602
+      }
+    },
+    {
+      "level": "seaside-workshop-004",
+      "screw": "Neck Collar 3",
+      "owner": "Neck Collar Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.602217,
+        "y": -0.395,
+        "z": 0.66883
+      },
+      "to": {
+        "x": -0.563581,
+        "y": -0.395,
+        "z": 0.679183
+      }
+    },
+    {
+      "level": "seaside-workshop-004",
+      "screw": "Shoulder Plate 6",
+      "owner": "Shoulder Plate Assembly",
+      "total": 135,
+      "from": {
+        "x": -1.5,
+        "y": -0.835409,
+        "z": 0
+      },
+      "to": {
+        "x": -1.510352,
+        "y": -0.835424,
+        "z": 0.038637
+      }
+    },
+    {
+      "level": "seaside-workshop-004",
+      "screw": "Shoulder Plate 7",
+      "owner": "Shoulder Plate Assembly",
+      "total": 135,
+      "from": {
+        "x": 1.5,
+        "y": -0.835409,
+        "z": 0
+      },
+      "to": {
+        "x": 1.54,
+        "y": -0.845827,
+        "z": 0
+      }
+    },
+    {
+      "level": "seaside-workshop-004",
+      "screw": "Side Couplings 1",
+      "owner": "Side Couplings Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.88,
+        "y": -0.44,
+        "z": -1.005
+      },
+      "to": {
+        "x": -0.84,
+        "y": -0.44,
+        "z": -1.195
+      }
+    },
+    {
+      "level": "seaside-workshop-004",
+      "screw": "Side Couplings 4",
+      "owner": "Side Couplings Assembly",
+      "total": 135,
+      "from": {
+        "x": 0.88,
+        "y": -0.44,
+        "z": -1.005
+      },
+      "to": {
+        "x": 0.92,
+        "y": -0.44,
+        "z": -1.195
+      }
+    },
+    {
+      "level": "seaside-workshop-005",
+      "screw": "Engine Hatch 0",
+      "owner": "Engine Hatch Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.45,
+        "y": 0.44,
+        "z": 0.83
+      },
+      "to": {
+        "x": -0.45,
+        "y": 0.46,
+        "z": 0.83
+      }
+    },
+    {
+      "level": "seaside-workshop-005",
+      "screw": "Engine Hatch 11",
+      "owner": "Engine Hatch Assembly",
+      "total": 135,
+      "from": {
+        "x": 0.45,
+        "y": 0.44,
+        "z": 1.67
+      },
+      "to": {
+        "x": 0.45,
+        "y": 0.46,
+        "z": 1.67
+      }
+    },
+    {
+      "level": "seaside-workshop-005",
+      "screw": "Engine Hatch 3",
+      "owner": "Engine Hatch Assembly",
+      "total": 135,
+      "from": {
+        "x": 0.45,
+        "y": 0.44,
+        "z": 0.83
+      },
+      "to": {
+        "x": 0.45,
+        "y": 0.46,
+        "z": 0.83
+      }
+    },
+    {
+      "level": "seaside-workshop-005",
+      "screw": "Engine Hatch 4",
+      "owner": "Engine Hatch Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.45,
+        "y": 0.44,
+        "z": 1.25
+      },
+      "to": {
+        "x": -0.45,
+        "y": 0.46,
+        "z": 1.25
+      }
+    },
+    {
+      "level": "seaside-workshop-005",
+      "screw": "Engine Hatch 7",
+      "owner": "Engine Hatch Assembly",
+      "total": 135,
+      "from": {
+        "x": 0.45,
+        "y": 0.44,
+        "z": 1.25
+      },
+      "to": {
+        "x": 0.45,
+        "y": 0.46,
+        "z": 1.25
+      }
+    },
+    {
+      "level": "seaside-workshop-005",
+      "screw": "Engine Hatch 8",
+      "owner": "Engine Hatch Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.45,
+        "y": 0.44,
+        "z": 1.67
+      },
+      "to": {
+        "x": -0.45,
+        "y": 0.46,
+        "z": 1.67
+      }
+    },
+    {
+      "level": "seaside-workshop-005",
+      "screw": "Hull 2",
+      "owner": "Hull Assembly",
+      "total": 135,
+      "from": {
+        "x": -1.140992,
+        "y": -0.4,
+        "z": 1.65
+      },
+      "to": {
+        "x": -1.160992,
+        "y": -0.4,
+        "z": 1.65
+      }
+    },
+    {
+      "level": "seaside-workshop-005",
+      "screw": "Hull 5",
+      "owner": "Hull Assembly",
+      "total": 135,
+      "from": {
+        "x": 1.140972,
+        "y": -0.4,
+        "z": 1.65
+      },
+      "to": {
+        "x": 1.160972,
+        "y": -0.4,
+        "z": 1.65
+      }
+    },
+    {
+      "level": "seaside-workshop-005",
+      "screw": "Rudder 7",
+      "owner": "Rudder Assembly",
+      "total": 135,
+      "from": {
+        "x": 0,
+        "y": 0.545,
+        "z": 2.42
+      },
+      "to": {
+        "x": 0.04,
+        "y": 0.544314,
+        "z": 2.42
+      }
+    },
+    {
+      "level": "seaside-workshop-005",
+      "screw": "Tow Winch 0",
+      "owner": "Tow Winch Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.4,
+        "y": 0.545,
+        "z": -2.58
+      },
+      "to": {
+        "x": -0.428284,
+        "y": 0.545,
+        "z": -2.551715
+      }
+    },
+    {
+      "level": "seaside-workshop-005",
+      "screw": "Tow Winch 2",
+      "owner": "Tow Winch Assembly",
+      "total": 135,
+      "from": {
+        "x": 0.4,
+        "y": 0.545,
+        "z": -2.58
+      },
+      "to": {
+        "x": 0.44,
+        "y": 0.545,
+        "z": -2.58
+      }
+    },
+    {
+      "level": "seaside-workshop-005",
+      "screw": "Tow Winch 6",
+      "owner": "Tow Winch Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.4,
+        "y": 0.545,
+        "z": -1.98
+      },
+      "to": {
+        "x": -0.438637,
+        "y": 0.545,
+        "z": -1.990352
+      }
+    },
+    {
+      "level": "seaside-workshop-005",
+      "screw": "Tow Winch 7",
+      "owner": "Tow Winch Assembly",
+      "total": 135,
+      "from": {
+        "x": 0,
+        "y": 0.545,
+        "z": -1.98
+      },
+      "to": {
+        "x": -0.038637,
+        "y": 0.545,
+        "z": -1.990352
+      }
+    },
+    {
+      "level": "seaside-workshop-005",
+      "screw": "Tow Winch 8",
+      "owner": "Tow Winch Assembly",
+      "total": 135,
+      "from": {
+        "x": 0.4,
+        "y": 0.545,
+        "z": -1.98
+      },
+      "to": {
+        "x": 0.428284,
+        "y": 0.545,
+        "z": -2.008284
+      }
+    },
+    {
+      "level": "seaside-workshop-006",
+      "screw": "Base 0",
+      "owner": "Base Assembly",
+      "total": 135,
+      "from": {
+        "x": -1.35,
+        "y": -0.8025,
+        "z": -0.75
+      },
+      "to": {
+        "x": -1.384641,
+        "y": -0.8025,
+        "z": -0.73
+      }
+    },
+    {
+      "level": "seaside-workshop-006",
+      "screw": "Base 2",
+      "owner": "Base Assembly",
+      "total": 135,
+      "from": {
+        "x": 1.35,
+        "y": -0.8025,
+        "z": -0.75
+      },
+      "to": {
+        "x": 1.321716,
+        "y": -0.8025,
+        "z": -0.721716
+      }
+    },
+    {
+      "level": "seaside-workshop-006",
+      "screw": "Hidden Compartment 1",
+      "owner": "Hidden Compartment Assembly",
+      "total": 135,
+      "from": {
+        "x": 0,
+        "y": 0.435,
+        "z": -0.45
+      },
+      "to": {
+        "x": -0.038637,
+        "y": 0.435,
+        "z": -0.460353
+      }
+    },
+    {
+      "level": "seaside-workshop-006",
+      "screw": "Left Panel 7",
+      "owner": "Left Panel Assembly",
+      "total": 135,
+      "from": {
+        "x": -1.83,
+        "y": 0.74,
+        "z": 0
+      },
+      "to": {
+        "x": -1.83,
+        "y": 0.78,
+        "z": 0
+      }
+    },
+    {
+      "level": "seaside-workshop-006",
+      "screw": "Lock Chamber 5",
+      "owner": "Lock Chamber Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.15,
+        "y": 0.15,
+        "z": -0.845
+      },
+      "to": {
+        "x": -0.160353,
+        "y": 0.188637,
+        "z": -0.845
+      }
+    },
+    {
+      "level": "seaside-workshop-006",
+      "screw": "Lock Chamber 6",
+      "owner": "Lock Chamber Assembly",
+      "total": 135,
+      "from": {
+        "x": 0.15,
+        "y": 0.15,
+        "z": -0.845
+      },
+      "to": {
+        "x": 0.19,
+        "y": 0.15,
+        "z": -0.845
+      }
+    },
+    {
+      "level": "seaside-workshop-006",
+      "screw": "Lock Mechanism 3",
+      "owner": "Lock Mechanism Assembly",
+      "total": 135,
+      "from": {
+        "x": -0.34,
+        "y": 0.4,
+        "z": -0.445
+      },
+      "to": {
+        "x": -0.283432,
+        "y": 0.456569,
+        "z": -0.445
+      }
+    },
+    {
+      "level": "seaside-workshop-006",
+      "screw": "Lock Mechanism 5",
+      "owner": "Lock Mechanism Assembly",
+      "total": 135,
+      "from": {
+        "x": 0.34,
+        "y": 0.4,
+        "z": -0.445
+      },
+      "to": {
+        "x": 0.396568,
+        "y": 0.456569,
+        "z": -0.445
+      }
+    },
+    {
+      "level": "seaside-workshop-006",
+      "screw": "Right Panel 7",
+      "owner": "Right Panel Assembly",
+      "total": 135,
+      "from": {
+        "x": 1.83,
+        "y": 0.74,
+        "z": 0
+      },
+      "to": {
+        "x": 1.83,
+        "y": 0.774641,
+        "z": 0.02
+      }
+    },
+    {
+      "level": "toy-shop-002",
+      "screw": "Far 8",
+      "owner": "Far Side Assembly",
+      "total": 72,
+      "from": {
+        "x": 0.85,
+        "y": -0.238,
+        "z": 0.965
+      },
+      "to": {
+        "x": 0.85,
+        "y": -0.238,
+        "z": 0.985
+      }
+    },
+    {
+      "level": "toy-shop-002",
+      "screw": "Far Front Wheel 1",
+      "owner": "Far Front Wheel Assembly",
+      "total": 72,
+      "from": {
+        "x": 1.098852,
+        "y": -0.795,
+        "z": 1.145
+      },
+      "to": {
+        "x": 1.098851,
+        "y": -0.795,
+        "z": 1.185
+      }
+    },
+    {
+      "level": "toy-shop-002",
+      "screw": "Far Rear Wheel 1",
+      "owner": "Far Rear Wheel Assembly",
+      "total": 72,
+      "from": {
+        "x": -1.601148,
+        "y": -0.795,
+        "z": 1.145
+      },
+      "to": {
+        "x": -1.601148,
+        "y": -0.794999,
+        "z": 1.185
+      }
+    },
+    {
+      "level": "toy-shop-002",
+      "screw": "Inner 7",
+      "owner": "Inner Side Assembly",
+      "total": 72,
+      "from": {
+        "x": 0,
+        "y": -0.272,
+        "z": -0.8225
+      },
+      "to": {
+        "x": 0.04,
+        "y": -0.272,
+        "z": -0.819942
+      }
+    },
+    {
+      "level": "toy-shop-002",
+      "screw": "Near 8",
+      "owner": "Near Side Assembly",
+      "total": 72,
+      "from": {
+        "x": 0.85,
+        "y": -0.238,
+        "z": -0.965
+      },
+      "to": {
+        "x": 0.85,
+        "y": -0.238,
+        "z": -0.985
+      }
+    },
+    {
+      "level": "toy-shop-002",
+      "screw": "Near Front Wheel 1",
+      "owner": "Near Front Wheel Assembly",
+      "total": 72,
+      "from": {
+        "x": 1.098853,
+        "y": -0.795,
+        "z": -1.145
+      },
+      "to": {
+        "x": 1.098852,
+        "y": -0.795001,
+        "z": -1.185
+      }
+    },
+    {
+      "level": "toy-shop-002",
+      "screw": "Near Rear Wheel 1",
+      "owner": "Near Rear Wheel Assembly",
+      "total": 72,
+      "from": {
+        "x": -1.601147,
+        "y": -0.795,
+        "z": -1.145
+      },
+      "to": {
+        "x": -1.601147,
+        "y": -0.795,
+        "z": -1.185
+      }
+    },
+    {
+      "level": "toy-shop-002",
+      "screw": "Rear Deck 3",
+      "owner": "Rear Deck Assembly",
+      "total": 72,
+      "from": {
+        "x": -1.82,
+        "y": 0.55,
+        "z": -0.895
+      },
+      "to": {
+        "x": -1.819999,
+        "y": 0.55,
+        "z": -0.915
+      }
+    },
+    {
+      "level": "toy-shop-002",
+      "screw": "Rear Deck 4",
+      "owner": "Rear Deck Assembly",
+      "total": 72,
+      "from": {
+        "x": -1.54,
+        "y": 0.55,
+        "z": -0.895
+      },
+      "to": {
+        "x": -1.539999,
+        "y": 0.55,
+        "z": -0.915
+      }
+    },
+    {
+      "level": "toy-shop-002",
+      "screw": "Rear Deck 5",
+      "owner": "Rear Deck Assembly",
+      "total": 72,
+      "from": {
+        "x": -1.259999,
+        "y": 0.55,
+        "z": -0.895
+      },
+      "to": {
+        "x": -1.259999,
+        "y": 0.55,
+        "z": -0.932233
+      }
+    },
+    {
+      "level": "toy-shop-003",
+      "screw": "Inner 11",
+      "owner": "Inner Assembly",
+      "total": 84,
+      "from": {
+        "x": 0.05,
+        "y": -0.692769,
+        "z": -0.726074
+      },
+      "to": {
+        "x": 0.088042,
+        "y": -0.705446,
+        "z": -0.730206
+      }
+    },
+    {
+      "level": "toy-shop-003",
+      "screw": "Inner 7",
+      "owner": "Inner Assembly",
+      "total": 84,
+      "from": {
+        "x": -0.29,
+        "y": -0.75,
+        "z": -0.7
+      },
+      "to": {
+        "x": -0.251958,
+        "y": -0.762361,
+        "z": -0.705
+      }
+    },
+    {
+      "level": "toy-shop-003",
+      "screw": "Left 1",
+      "owner": "Left Assembly",
+      "total": 84,
+      "from": {
+        "x": -1.38,
+        "y": 0.2,
+        "z": 0.44
+      },
+      "to": {
+        "x": -1.385,
+        "y": 0.23564,
+        "z": 0.45816
+      }
+    },
+    {
+      "level": "toy-shop-003",
+      "screw": "Right 0",
+      "owner": "Right Assembly",
+      "total": 84,
+      "from": {
+        "x": 1.38,
+        "y": 0.53,
+        "z": 0.41
+      },
+      "to": {
+        "x": 1.660283,
+        "y": 0.491958,
+        "z": 0.39764
+      }
+    },
+    {
+      "level": "toy-shop-004",
+      "screw": "Boiler 6",
+      "owner": "Boiler Assembly",
+      "total": 96,
+      "from": {
+        "x": 0.82,
+        "y": 0.03,
+        "z": -0.6
+      },
+      "to": {
+        "x": 0.857588,
+        "y": 0.043681,
+        "z": -0.605
+      }
+    },
+    {
+      "level": "toy-shop-004",
+      "screw": "Cab 6",
+      "owner": "Cab Assembly",
+      "total": 96,
+      "from": {
+        "x": -0.6,
+        "y": 0.670393,
+        "z": 0.70071
+      },
+      "to": {
+        "x": -0.6,
+        "y": 0.666692,
+        "z": 0.704072
+      }
+    },
+    {
+      "level": "toy-shop-004",
+      "screw": "Drive 8",
+      "owner": "Drive Assembly",
+      "total": 96,
+      "from": {
+        "x": -0.37,
+        "y": -0.31,
+        "z": -0.38
+      },
+      "to": {
+        "x": -0.406253,
+        "y": -0.293095,
+        "z": -0.385
+      }
+    },
+    {
+      "level": "toy-shop-004",
+      "screw": "Drive 9",
+      "owner": "Drive Assembly",
+      "total": 96,
+      "from": {
+        "x": 0.39,
+        "y": -0.24,
+        "z": -0.38
+      },
+      "to": {
+        "x": 0.39,
+        "y": -0.24,
+        "z": -0.425
+      }
+    },
+    {
+      "level": "toy-shop-004",
+      "screw": "Wheels 6",
+      "owner": "Wheels Assembly",
+      "total": 96,
+      "from": {
+        "x": -1.55,
+        "y": -0.685,
+        "z": 0
+      },
+      "to": {
+        "x": -1.512412,
+        "y": -0.69,
+        "z": 0.013681
+      }
+    },
+    {
+      "level": "toy-shop-005",
+      "screw": "Chassis 6",
+      "owner": "Chassis Assembly",
+      "total": 96,
+      "from": {
+        "x": -0.65,
+        "y": -0.54,
+        "z": -0.25
+      },
+      "to": {
+        "x": -0.624288,
+        "y": -0.544389,
+        "z": -0.280642
+      }
+    },
+    {
+      "level": "toy-shop-005",
+      "screw": "Chassis 7",
+      "owner": "Chassis Assembly",
+      "total": 96,
+      "from": {
+        "x": 0.35,
+        "y": -0.54,
+        "z": 0.25
+      },
+      "to": {
+        "x": 0.324289,
+        "y": -0.544389,
+        "z": 0.280642
+      }
+    },
+    {
+      "level": "toy-shop-005",
+      "screw": "Far Wing 1",
+      "owner": "Far Wing Assembly",
+      "total": 96,
+      "from": {
+        "x": 0.13,
+        "y": 0.2,
+        "z": 0.7
+      },
+      "to": {
+        "x": 0.133486,
+        "y": 0.245,
+        "z": 0.739848
+      }
+    },
+    {
+      "level": "toy-shop-005",
+      "screw": "Far Wing 4",
+      "owner": "Far Wing Assembly",
+      "total": 96,
+      "from": {
+        "x": 0.48,
+        "y": 0.2,
+        "z": 1.49
+      },
+      "to": {
+        "x": 0.48,
+        "y": 0.205,
+        "z": 1.49
+      }
+    },
+    {
+      "level": "toy-shop-005",
+      "screw": "Gearbox 11",
+      "owner": "Gearbox Assembly",
+      "total": 96,
+      "from": {
+        "x": 1.13,
+        "y": -0.25,
+        "z": -0.305
+      },
+      "to": {
+        "x": 1.166252,
+        "y": -0.233095,
+        "z": -0.31
+      }
+    },
+    {
+      "level": "toy-shop-005",
+      "screw": "Gearbox 7",
+      "owner": "Gearbox Assembly",
+      "total": 96,
+      "from": {
+        "x": -0.76,
+        "y": -0.25,
+        "z": -0.305
+      },
+      "to": {
+        "x": -0.746319,
+        "y": -0.212412,
+        "z": -0.35
+      }
+    },
+    {
+      "level": "toy-shop-005",
+      "screw": "Gearbox 8",
+      "owner": "Gearbox Assembly",
+      "total": 96,
+      "from": {
+        "x": -0.37,
+        "y": -0.29,
+        "z": -0.305
+      },
+      "to": {
+        "x": -0.407588,
+        "y": -0.276319,
+        "z": -0.401617
+      }
+    },
+    {
+      "level": "toy-shop-005",
+      "screw": "Gearbox 9",
+      "owner": "Gearbox Assembly",
+      "total": 96,
+      "from": {
+        "x": 0.18,
+        "y": -0.27,
+        "z": -0.305
+      },
+      "to": {
+        "x": 0.252505,
+        "y": -0.23619,
+        "z": -0.31
+      }
+    },
+    {
+      "level": "toy-shop-005",
+      "screw": "Near Wing 1",
+      "owner": "Near Wing Assembly",
+      "total": 96,
+      "from": {
+        "x": 0.13,
+        "y": 0.2,
+        "z": -0.7
+      },
+      "to": {
+        "x": 0.157362,
+        "y": 0.516902,
+        "z": -0.624825
+      }
+    },
+    {
+      "level": "toy-shop-005",
+      "screw": "Near Wing 16",
+      "owner": "Near Wing Assembly",
+      "total": 96,
+      "from": {
+        "x": -1.103016,
+        "y": 0.164666,
+        "z": -0.694261
+      },
+      "to": {
+        "x": -1.068456,
+        "y": 0.184724,
+        "z": -0.699579
+      }
+    },
+    {
+      "level": "toy-shop-005",
+      "screw": "Near Wing 4",
+      "owner": "Near Wing Assembly",
+      "total": 96,
+      "from": {
+        "x": 0.48,
+        "y": 0.2,
+        "z": -1.49
+      },
+      "to": {
+        "x": 0.48,
+        "y": 0.205,
+        "z": -1.49
+      }
+    },
+    {
+      "level": "toy-shop-005",
+      "screw": "Nose 0",
+      "owner": "Nose Assembly",
+      "total": 96,
+      "from": {
+        "x": 1.92,
+        "y": 0.18,
+        "z": -0.29
+      },
+      "to": {
+        "x": 2.04243,
+        "y": 0.143747,
+        "z": -0.273095
+      }
+    },
+    {
+      "level": "toy-shop-005",
+      "screw": "Spring 10",
+      "owner": "Spring Assembly",
+      "total": 96,
+      "from": {
+        "x": 0.66,
+        "y": -0.18,
+        "z": -0.525
+      },
+      "to": {
+        "x": 0.696252,
+        "y": -0.163095,
+        "z": -0.608249
+      }
+    },
+    {
+      "level": "toy-shop-005",
+      "screw": "Spring 7",
+      "owner": "Spring Assembly",
+      "total": 96,
+      "from": {
+        "x": -0.76,
+        "y": -0.25,
+        "z": -0.525
+      },
+      "to": {
+        "x": -0.723747,
+        "y": -0.233095,
+        "z": -0.61019
+      }
+    },
+    {
+      "level": "toy-shop-005",
+      "screw": "Spring 8",
+      "owner": "Spring Assembly",
+      "total": 96,
+      "from": {
+        "x": -0.3,
+        "y": -0.16,
+        "z": -0.525
+      },
+      "to": {
+        "x": -0.286319,
+        "y": -0.122412,
+        "z": -0.57
+      }
+    },
+    {
+      "level": "toy-shop-013",
+      "screw": "Front Brace 0",
+      "owner": "Front Brace Assembly",
+      "total": 108,
+      "from": {
+        "x": -0.86,
+        "y": 1.512125,
+        "z": 0.878491
+      },
+      "to": {
+        "x": -0.800549,
+        "y": 1.560717,
+        "z": 0.855484
+      }
+    },
+    {
+      "level": "toy-shop-013",
+      "screw": "Gearbox 11",
+      "owner": "Gearbox Assembly",
+      "total": 108,
+      "from": {
+        "x": 0.32,
+        "y": -0.68,
+        "z": 0.65
+      },
+      "to": {
+        "x": 0.358042,
+        "y": -0.667639,
+        "z": 0.74
+      }
+    },
+    {
+      "level": "toy-shop-013",
+      "screw": "Gearbox 3",
+      "owner": "Gearbox Assembly",
+      "total": 108,
+      "from": {
+        "x": -0.785104,
+        "y": -0.34,
+        "z": 0.648494
+      },
+      "to": {
+        "x": -0.759922,
+        "y": -0.322886,
+        "z": 0.736087
+      }
+    },
+    {
+      "level": "toy-shop-013",
+      "screw": "Gearbox 5",
+      "owner": "Gearbox Assembly",
+      "total": 108,
+      "from": {
+        "x": 0.76,
+        "y": -0.42,
+        "z": 0.65
+      },
+      "to": {
+        "x": 0.798042,
+        "y": -0.407639,
+        "z": 0.651499
+      }
+    },
+    {
+      "level": "toy-shop-013",
+      "screw": "Side Panel 4",
+      "owner": "Side Panel Assembly",
+      "total": 108,
+      "from": {
+        "x": 1.205,
+        "y": 0.18,
+        "z": 0.55
+      },
+      "to": {
+        "x": 1.21,
+        "y": 0.19816,
+        "z": 0.58564
+      }
+    },
+    {
+      "level": "toy-shop-014",
+      "screw": "Bell Cover 20",
+      "owner": "Bell Cover Assembly",
+      "total": 114,
+      "from": {
+        "x": 0.48,
+        "y": -0.041,
+        "z": -0.522
+      },
+      "to": {
+        "x": 0.468974,
+        "y": -0.06876,
+        "z": -0.54907
+      }
+    },
+    {
+      "level": "toy-shop-014",
+      "screw": "Handset Strap 10",
+      "owner": "Handset Strap Assembly",
+      "total": 114,
+      "from": {
+        "x": -0.12,
+        "y": 1.333794,
+        "z": 0.495604
+      },
+      "to": {
+        "x": -0.12,
+        "y": 1.342415,
+        "z": 0.51907
+      }
+    },
+    {
+      "level": "toy-shop-014",
+      "screw": "Handset Strap 7",
+      "owner": "Handset Strap Assembly",
+      "total": 114,
+      "from": {
+        "x": -0.39,
+        "y": 1.333794,
+        "z": 0.495604
+      },
+      "to": {
+        "x": -0.39,
+        "y": 1.342415,
+        "z": 0.51907
+      }
+    },
+    {
+      "level": "toy-shop-014",
+      "screw": "Handset Strap 8",
+      "owner": "Handset Strap Assembly",
+      "total": 114,
+      "from": {
+        "x": 0.54,
+        "y": 1.333794,
+        "z": 0.495604
+      },
+      "to": {
+        "x": 0.54,
+        "y": 1.342415,
+        "z": 0.51907
+      }
+    },
+    {
+      "level": "toy-shop-015",
+      "screw": "Duck Body 21",
+      "owner": "Duck Body Assembly",
+      "total": 114,
+      "from": {
+        "x": -0.958413,
+        "y": -0.523837,
+        "z": 0.30281
+      },
+      "to": {
+        "x": -0.994411,
+        "y": -0.550654,
+        "z": 0.30597
+      }
+    },
+    {
+      "level": "toy-shop-015",
+      "screw": "Duck Body 24",
+      "owner": "Duck Body Assembly",
+      "total": 114,
+      "from": {
+        "x": 0.958468,
+        "y": -0.523672,
+        "z": 0.302812
+      },
+      "to": {
+        "x": 0.994604,
+        "y": -0.550303,
+        "z": 0.305976
+      }
+    },
+    {
+      "level": "toy-shop-015",
+      "screw": "Duck Body 27",
+      "owner": "Duck Body Assembly",
+      "total": 114,
+      "from": {
+        "x": -0.28,
+        "y": -0.544249,
+        "z": 1.212657
+      },
+      "to": {
+        "x": -0.253235,
+        "y": -0.567197,
+        "z": 1.261463
+      }
+    },
+    {
+      "level": "toy-shop-015",
+      "screw": "Duck Body 5",
+      "owner": "Duck Body Assembly",
+      "total": 114,
+      "from": {
+        "x": -0.984376,
+        "y": 0.235044,
+        "z": 0.73565
+      },
+      "to": {
+        "x": -0.967582,
+        "y": 0.264264,
+        "z": 0.757909
+      }
+    },
+    {
+      "level": "toy-shop-015",
+      "screw": "Duck Feet 15",
+      "owner": "Duck Feet Assembly",
+      "total": 114,
+      "from": {
+        "x": 0.835536,
+        "y": -1.248778,
+        "z": 0.08
+      },
+      "to": {
+        "x": 0.823779,
+        "y": -1.295858,
+        "z": 0.11564
+      }
+    },
+    {
+      "level": "toy-shop-015",
+      "screw": "Left Wing 7",
+      "owner": "Left Wing Assembly",
+      "total": 114,
+      "from": {
+        "x": -1.348557,
+        "y": 0.101155,
+        "z": 0.626302
+      },
+      "to": {
+        "x": -1.422377,
+        "y": 0.139032,
+        "z": 0.656516
+      }
+    },
+    {
+      "level": "toy-shop-015",
+      "screw": "Tail 5",
+      "owner": "Tail Assembly",
+      "total": 114,
+      "from": {
+        "x": 0.243578,
+        "y": 0.724392,
+        "z": 1.51646
+      },
+      "to": {
+        "x": 0.258315,
+        "y": 0.727137,
+        "z": 1.536467
+      }
+    },
+    {
+      "level": "toy-shop-016",
+      "screw": "Front Wheel 23",
+      "owner": "Front Wheel Assembly",
+      "total": 120,
+      "from": {
+        "x": 0.014654,
+        "y": 0.170384,
+        "z": -0.295
+      },
+      "to": {
+        "x": 0.006338,
+        "y": 0.131258,
+        "z": -0.3
+      }
+    },
+    {
+      "level": "toy-shop-016",
+      "screw": "Front Wheel 5",
+      "owner": "Front Wheel Assembly",
+      "total": 120,
+      "from": {
+        "x": -0.685,
+        "y": -0.736455,
+        "z": -0.21
+      },
+      "to": {
+        "x": -0.709721,
+        "y": -0.660371,
+        "z": -0.215
+      }
+    },
+    {
+      "level": "toy-shop-016",
+      "screw": "Front Wheel 7",
+      "owner": "Front Wheel Assembly",
+      "total": 120,
+      "from": {
+        "x": 0.685,
+        "y": -0.736455,
+        "z": -0.21
+      },
+      "to": {
+        "x": 0.723042,
+        "y": -0.724094,
+        "z": -0.215
+      }
+    },
+    {
+      "level": "toy-shop-016",
+      "screw": "Mint Car 3",
+      "owner": "Mint Car Assembly",
+      "total": 120,
+      "from": {
+        "x": -0.989134,
+        "y": 0.7,
+        "z": -0.23
+      },
+      "to": {
+        "x": -1.02908,
+        "y": 0.705,
+        "z": -0.232093
+      }
+    },
+    {
+      "level": "toy-shop-016",
+      "screw": "Rose Car 11",
+      "owner": "Rose Car Assembly",
+      "total": 120,
+      "from": {
+        "x": -1.349134,
+        "y": -0.119188,
+        "z": 0.075073
+      },
+      "to": {
+        "x": -1.276496,
+        "y": -0.285418,
+        "z": 0.151596
+      }
+    },
+    {
+      "level": "toy-shop-016",
+      "screw": "Rose Car 3",
+      "owner": "Rose Car Assembly",
+      "total": 120,
+      "from": {
+        "x": -0.949134,
+        "y": -0.403,
+        "z": 0.205
+      },
+      "to": {
+        "x": -0.919408,
+        "y": -0.376235,
+        "z": 0.209917
+      }
+    },
+    {
+      "level": "toy-shop-016",
+      "screw": "Violet Car 2",
+      "owner": "Violet Car Assembly",
+      "total": 120,
+      "from": {
+        "x": 0.949134,
+        "y": -0.411,
+        "z": 0.205
+      },
+      "to": {
+        "x": 0.870882,
+        "y": -0.427633,
+        "z": 0.208345
+      }
+    },
+    {
+      "level": "toy-shop-016",
+      "screw": "Violet Car 5",
+      "owner": "Violet Car Assembly",
+      "total": 120,
+      "from": {
+        "x": 1.359134,
+        "y": -0.119188,
+        "z": 0.075073
+      },
+      "to": {
+        "x": 1.271992,
+        "y": -0.284738,
+        "z": 0.142581
+      }
+    },
+    {
+      "level": "toy-shop-016",
+      "screw": "Wheel Motor 1",
+      "owner": "Wheel Motor Assembly",
+      "total": 120,
+      "from": {
+        "x": 0.01,
+        "y": 0.39,
+        "z": 0.1
+      },
+      "to": {
+        "x": 0.01,
+        "y": 0.39,
+        "z": 0.145
+      }
+    },
+    {
+      "level": "toy-shop-016",
+      "screw": "Wheel Motor 7",
+      "owner": "Wheel Motor Assembly",
+      "total": 120,
+      "from": {
+        "x": 0.01,
+        "y": 1.01,
+        "z": 0.1
+      },
+      "to": {
+        "x": 0.01,
+        "y": 1.01,
+        "z": 0.145
+      }
+    },
+    {
+      "level": "toy-shop-017",
+      "screw": "Front Shell 2",
+      "owner": "Front Shell Assembly",
+      "total": 90,
+      "from": {
+        "x": -0.570655,
+        "y": -0.9,
+        "z": -0.578303
+      },
+      "to": {
+        "x": -0.569384,
+        "y": -0.939977,
+        "z": -0.583324
+      }
+    },
+    {
+      "level": "toy-shop-017",
+      "screw": "Left Fin 1",
+      "owner": "Left Fin Assembly",
+      "total": 90,
+      "from": {
+        "x": -0.815256,
+        "y": -0.78,
+        "z": -0.776241
+      },
+      "to": {
+        "x": -0.802012,
+        "y": -0.750362,
+        "z": -0.79962
+      }
+    },
+    {
+      "level": "toy-shop-017",
+      "screw": "Left Fuel Cell 2",
+      "owner": "Left Fuel Cell Assembly",
+      "total": 90,
+      "from": {
+        "x": -0.445,
+        "y": -0.06652,
+        "z": -0.238393
+      },
+      "to": {
+        "x": -0.445,
+        "y": -0.066085,
+        "z": -0.243374
+      }
+    },
+    {
+      "level": "toy-shop-017",
+      "screw": "Right Fin 1",
+      "owner": "Right Fin Assembly",
+      "total": 90,
+      "from": {
+        "x": 0.815256,
+        "y": -0.78,
+        "z": -0.776242
+      },
+      "to": {
+        "x": 0.844021,
+        "y": -0.745079,
+        "z": -0.81379
+      }
+    },
+    {
+      "level": "toy-shop-017",
+      "screw": "Right Fuel Cell 2",
+      "owner": "Right Fuel Cell Assembly",
+      "total": 90,
+      "from": {
+        "x": 0.395,
+        "y": -0.06652,
+        "z": -0.238393
+      },
+      "to": {
+        "x": 0.395,
+        "y": -0.066085,
+        "z": -0.243374
+      }
+    },
+    {
+      "level": "toy-shop-018",
+      "screw": "Canopy Roof 13",
+      "owner": "Canopy Roof Assembly",
+      "total": 90,
+      "from": {
+        "x": 0.193441,
+        "y": 1.010519,
+        "z": 1.779359
+      },
+      "to": {
+        "x": 0.190719,
+        "y": 1.013084,
+        "z": 1.782677
+      }
+    },
+    {
+      "level": "toy-shop-018",
+      "screw": "Coral Horse 2",
+      "owner": "Coral Horse Assembly",
+      "total": 90,
+      "from": {
+        "x": 0.169403,
+        "y": 0.015947,
+        "z": -0.881324
+      },
+      "to": {
+        "x": 0.189337,
+        "y": -0.022899,
+        "z": -0.866548
+      }
+    },
+    {
+      "level": "toy-shop-018",
+      "screw": "Coral Horse 5",
+      "owner": "Coral Horse Assembly",
+      "total": 90,
+      "from": {
+        "x": -0.169378,
+        "y": -0.003862,
+        "z": -1.216573
+      },
+      "to": {
+        "x": -0.17524,
+        "y": -0.006275,
+        "z": -1.240755
+      }
+    },
+    {
+      "level": "toy-shop-018",
+      "screw": "Golden Horse 2",
+      "owner": "Golden Horse Assembly",
+      "total": 90,
+      "from": {
+        "x": -0.847951,
+        "y": 0.015946,
+        "z": 0.293955
+      },
+      "to": {
+        "x": -0.830173,
+        "y": -0.025617,
+        "z": 0.28587
+      }
+    },
+    {
+      "level": "toy-shop-018",
+      "screw": "Golden Horse 3",
+      "owner": "Golden Horse Assembly",
+      "total": 90,
+      "from": {
+        "x": -0.679944,
+        "y": 0.063487,
+        "z": 0.588082
+      },
+      "to": {
+        "x": -0.676938,
+        "y": 0.025905,
+        "z": 0.574272
+      }
+    },
+    {
+      "level": "toy-shop-018",
+      "screw": "Golden Horse 5",
+      "owner": "Golden Horse Assembly",
+      "total": 90,
+      "from": {
+        "x": -0.968893,
+        "y": -0.003862,
+        "z": 0.754972
+      },
+      "to": {
+        "x": -0.986905,
+        "y": -0.006275,
+        "z": 0.77214
+      }
+    },
+    {
+      "level": "toy-shop-018",
+      "screw": "Mint Horse 2",
+      "owner": "Mint Horse Assembly",
+      "total": 90,
+      "from": {
+        "x": 0.678548,
+        "y": 0.015946,
+        "z": 0.58737
+      },
+      "to": {
+        "x": 0.654326,
+        "y": -0.021119,
+        "z": 0.600644
+      }
+    },
+    {
+      "level": "toy-shop-018",
+      "screw": "Mint Horse 5",
+      "owner": "Mint Horse Assembly",
+      "total": 90,
+      "from": {
+        "x": 1.138272,
+        "y": -0.003862,
+        "z": 0.4616
+      },
+      "to": {
+        "x": 1.162145,
+        "y": -0.006275,
+        "z": 0.468616
+      }
+    },
+    {
+      "level": "toy-shop-018",
+      "screw": "Turntable 10",
+      "owner": "Turntable Assembly",
+      "total": 90,
+      "from": {
+        "x": 0.559137,
+        "y": -0.72,
+        "z": 1.444932
+      },
+      "to": {
+        "x": 0.561407,
+        "y": -0.72,
+        "z": 1.449387
+      }
+    },
+    {
+      "level": "toy-shop-018",
+      "screw": "Turntable 11",
+      "owner": "Turntable Assembly",
+      "total": 90,
+      "from": {
+        "x": -0.94066,
+        "y": -0.72,
+        "z": 1.239048
+      },
+      "to": {
+        "x": -0.944195,
+        "y": -0.72,
+        "z": 1.242584
+      }
+    },
+    {
+      "level": "toy-shop-018",
+      "screw": "Turntable 12",
+      "owner": "Turntable Assembly",
+      "total": 90,
+      "from": {
+        "x": -1.51411,
+        "y": -0.72,
+        "z": -0.292891
+      },
+      "to": {
+        "x": -1.519048,
+        "y": -0.719999,
+        "z": -0.293673
+      }
+    },
+    {
+      "level": "toy-shop-018",
+      "screw": "Turntable 13",
+      "owner": "Turntable Assembly",
+      "total": 90,
+      "from": {
+        "x": -0.511734,
+        "y": -0.72,
+        "z": -1.469085
+      },
+      "to": {
+        "x": -0.514004,
+        "y": -0.719999,
+        "z": -1.47354
+      }
+    },
+    {
+      "level": "toy-shop-018",
+      "screw": "Turntable 14",
+      "owner": "Turntable Assembly",
+      "total": 90,
+      "from": {
+        "x": 0.940661,
+        "y": -0.72,
+        "z": -1.239048
+      },
+      "to": {
+        "x": 0.944196,
+        "y": -0.72,
+        "z": -1.242584
+      }
+    },
+    {
+      "level": "toy-shop-018",
+      "screw": "Turntable 9",
+      "owner": "Turntable Assembly",
+      "total": 90,
+      "from": {
+        "x": 1.505888,
+        "y": -0.72,
+        "z": 0.344798
+      },
+      "to": {
+        "x": 1.510827,
+        "y": -0.72,
+        "z": 0.34558
+      }
+    },
+    {
+      "level": "vintage-arcade-001",
+      "screw": "Ball Return 5",
+      "owner": "Ball Return Assembly",
+      "total": 120,
+      "from": {
+        "x": -0.295,
+        "y": -0.672918,
+        "z": -2.04965
+      },
+      "to": {
+        "x": -0.295,
+        "y": -0.676201,
+        "z": -2.09453
+      }
+    },
+    {
+      "level": "vintage-arcade-001",
+      "screw": "Ball Return 6",
+      "owner": "Ball Return Assembly",
+      "total": 120,
+      "from": {
+        "x": 0.365,
+        "y": -0.672918,
+        "z": -2.04965
+      },
+      "to": {
+        "x": 0.365,
+        "y": -0.676201,
+        "z": -2.09453
+      }
+    },
+    {
+      "level": "vintage-arcade-003",
+      "screw": "Score Hood 3",
+      "owner": "Score Hood Assembly",
+      "total": 132,
+      "from": {
+        "x": -1.355,
+        "y": 0.54,
+        "z": 3.03
+      },
+      "to": {
+        "x": -1.415172,
+        "y": 0.501362,
+        "z": 3.019647
+      }
+    },
+    {
+      "level": "vintage-arcade-003",
+      "screw": "Score Hood 4",
+      "owner": "Score Hood Assembly",
+      "total": 132,
+      "from": {
+        "x": -1.355,
+        "y": 1.64,
+        "z": 3.03
+      },
+      "to": {
+        "x": -1.415172,
+        "y": 1.601362,
+        "z": 3.019647
+      }
+    },
+    {
+      "level": "vintage-arcade-003",
+      "screw": "Score Hood 5",
+      "owner": "Score Hood Assembly",
+      "total": 132,
+      "from": {
+        "x": -1.355,
+        "y": 2.739999,
+        "z": 3.03
+      },
+      "to": {
+        "x": -1.415172,
+        "y": 2.701362,
+        "z": 3.019647
+      }
+    },
+    {
+      "level": "vintage-arcade-003",
+      "screw": "Score Hood 6",
+      "owner": "Score Hood Assembly",
+      "total": 132,
+      "from": {
+        "x": 1.355,
+        "y": 0.54,
+        "z": 3.03
+      },
+      "to": {
+        "x": 1.415172,
+        "y": 0.578636,
+        "z": 3.019646
+      }
+    },
+    {
+      "level": "vintage-arcade-003",
+      "screw": "Score Hood 7",
+      "owner": "Score Hood Assembly",
+      "total": 132,
+      "from": {
+        "x": 1.355,
+        "y": 1.64,
+        "z": 3.03
+      },
+      "to": {
+        "x": 1.415172,
+        "y": 1.678636,
+        "z": 3.019646
+      }
+    },
+    {
+      "level": "vintage-arcade-003",
+      "screw": "Score Hood 8",
+      "owner": "Score Hood Assembly",
+      "total": 132,
+      "from": {
+        "x": 1.355,
+        "y": 2.739999,
+        "z": 3.03
+      },
+      "to": {
+        "x": 1.415172,
+        "y": 2.778636,
+        "z": 3.019646
+      }
+    },
+    {
+      "level": "vintage-arcade-003",
+      "screw": "Scoring Sensors 4",
+      "owner": "Scoring Sensors Assembly",
+      "total": 132,
+      "from": {
+        "x": 0.03,
+        "y": 1.605,
+        "z": 3.085
+      },
+      "to": {
+        "x": 0.03,
+        "y": 1.604999,
+        "z": 3.065
+      }
+    },
+    {
+      "level": "vintage-arcade-007",
+      "screw": "Front Service Door 12",
+      "owner": "Front Service Door Assembly",
+      "total": 150,
+      "from": {
+        "x": -1.43,
+        "y": 0.398,
+        "z": -1.605
+      },
+      "to": {
+        "x": -1.43,
+        "y": 0.398,
+        "z": -1.645
+      }
+    },
+    {
+      "level": "vintage-arcade-007",
+      "screw": "Front Service Door 14",
+      "owner": "Front Service Door Assembly",
+      "total": 150,
+      "from": {
+        "x": -0.286,
+        "y": 0.398,
+        "z": -1.605
+      },
+      "to": {
+        "x": -0.285999,
+        "y": 0.397999,
+        "z": -1.645
+      }
+    },
+    {
+      "level": "vintage-arcade-007",
+      "screw": "Front Service Door 16",
+      "owner": "Front Service Door Assembly",
+      "total": 150,
+      "from": {
+        "x": 0.858,
+        "y": 0.398,
+        "z": -1.605
+      },
+      "to": {
+        "x": 0.858,
+        "y": 0.398,
+        "z": -1.645
+      }
+    },
+    {
+      "level": "vintage-arcade-007",
+      "screw": "Play Deck 0",
+      "owner": "Play Deck Assembly",
+      "total": 150,
+      "from": {
+        "x": -1.86,
+        "y": 0.665,
+        "z": -1.35
+      },
+      "to": {
+        "x": -1.849647,
+        "y": 0.705,
+        "z": -1.311363
+      }
+    },
+    {
+      "level": "vintage-arcade-007",
+      "screw": "Play Deck 13",
+      "owner": "Play Deck Assembly",
+      "total": 150,
+      "from": {
+        "x": 1.86,
+        "y": 0.665,
+        "z": 1.350001
+      },
+      "to": {
+        "x": 1.849647,
+        "y": 0.705,
+        "z": 1.311364
+      }
+    },
+    {
+      "level": "vintage-arcade-007",
+      "screw": "Play Deck 2",
+      "owner": "Play Deck Assembly",
+      "total": 150,
+      "from": {
+        "x": -0.62,
+        "y": 0.665,
+        "z": -1.35
+      },
+      "to": {
+        "x": -0.658637,
+        "y": 0.705,
+        "z": -1.360353
+      }
+    },
+    {
+      "level": "vintage-arcade-007",
+      "screw": "Play Deck 4",
+      "owner": "Play Deck Assembly",
+      "total": 150,
+      "from": {
+        "x": 0.62,
+        "y": 0.665,
+        "z": -1.35
+      },
+      "to": {
+        "x": 0.581363,
+        "y": 0.665,
+        "z": -1.360353
+      }
+    },
+    {
+      "level": "vintage-arcade-007",
+      "screw": "Play Deck 6",
+      "owner": "Play Deck Assembly",
+      "total": 150,
+      "from": {
+        "x": 1.86,
+        "y": 0.665,
+        "z": -1.35
+      },
+      "to": {
+        "x": 1.870353,
+        "y": 0.705,
+        "z": -1.311363
+      }
+    },
+    {
+      "level": "vintage-arcade-007",
+      "screw": "Play Deck 7",
+      "owner": "Play Deck Assembly",
+      "total": 150,
+      "from": {
+        "x": -1.86,
+        "y": 0.665,
+        "z": 1.35
+      },
+      "to": {
+        "x": -1.870353,
+        "y": 0.705,
+        "z": 1.311363
+      }
+    },
+    {
+      "level": "vintage-arcade-007",
+      "screw": "Pop Up Cams 3",
+      "owner": "Pop Up Cams Assembly",
+      "total": 150,
+      "from": {
+        "x": -1.52,
+        "y": -0.155,
+        "z": -0.035
+      },
+      "to": {
+        "x": -1.48,
+        "y": 0.035,
+        "z": -0.035
+      }
+    },
+    {
+      "level": "vintage-arcade-007",
+      "screw": "Pop Up Cams 5",
+      "owner": "Pop Up Cams Assembly",
+      "total": 150,
+      "from": {
+        "x": 1.52,
+        "y": -0.155,
+        "z": -0.035
+      },
+      "to": {
+        "x": 1.56,
+        "y": -0.155,
+        "z": -0.035
+      }
+    },
+    {
+      "level": "vintage-arcade-007",
+      "screw": "Rear Service Door 12",
+      "owner": "Rear Service Door Assembly",
+      "total": 150,
+      "from": {
+        "x": -1.43,
+        "y": 0.398,
+        "z": 1.605
+      },
+      "to": {
+        "x": -1.43,
+        "y": 0.398,
+        "z": 1.645
+      }
+    },
+    {
+      "level": "vintage-arcade-007",
+      "screw": "Rear Service Door 14",
+      "owner": "Rear Service Door Assembly",
+      "total": 150,
+      "from": {
+        "x": -0.286,
+        "y": 0.398,
+        "z": 1.605
+      },
+      "to": {
+        "x": -0.285999,
+        "y": 0.398,
+        "z": 1.645
+      }
+    },
+    {
+      "level": "vintage-arcade-007",
+      "screw": "Rear Service Door 16",
+      "owner": "Rear Service Door Assembly",
+      "total": 150,
+      "from": {
+        "x": 0.858,
+        "y": 0.398,
+        "z": 1.605
+      },
+      "to": {
+        "x": 0.858,
+        "y": 0.398,
+        "z": 1.645
+      }
+    },
+    {
+      "level": "vintage-arcade-008",
+      "screw": "Chassis Base 0",
+      "owner": "Chassis Base Assembly",
+      "total": 120,
+      "from": {
+        "x": -1.7,
+        "y": -1.515,
+        "z": -1.87
+      },
+      "to": {
+        "x": -1.68,
+        "y": -1.722517,
+        "z": -1.904641
+      }
+    },
+    {
+      "level": "vintage-arcade-008",
+      "screw": "Chassis Base 2",
+      "owner": "Chassis Base Assembly",
+      "total": 120,
+      "from": {
+        "x": 1.7,
+        "y": -1.515,
+        "z": -1.87
+      },
+      "to": {
+        "x": 1.734641,
+        "y": -1.735213,
+        "z": -1.89
+      }
+    },
+    {
+      "level": "vintage-arcade-008",
+      "screw": "Chassis Base 6",
+      "owner": "Chassis Base Assembly",
+      "total": 120,
+      "from": {
+        "x": -1.7,
+        "y": -1.515,
+        "z": 1.63
+      },
+      "to": {
+        "x": -1.661363,
+        "y": -1.515,
+        "z": 1.619647
+      }
+    },
+    {
+      "level": "vintage-arcade-008",
+      "screw": "Chassis Base 8",
+      "owner": "Chassis Base Assembly",
+      "total": 120,
+      "from": {
+        "x": 1.7,
+        "y": -1.515,
+        "z": 1.63
+      },
+      "to": {
+        "x": 1.72,
+        "y": -1.515,
+        "z": 1.595359
+      }
+    },
+    {
+      "level": "vintage-arcade-008",
+      "screw": "Left Speaker 8",
+      "owner": "Left Speaker Assembly",
+      "total": 120,
+      "from": {
+        "x": -1.97,
+        "y": 1.57,
+        "z": 1.225
+      },
+      "to": {
+        "x": -1.97,
+        "y": 1.57,
+        "z": 1.185
+      }
+    },
+    {
+      "level": "vintage-arcade-008",
+      "screw": "Platform Sensors 1",
+      "owner": "Platform Sensors Assembly",
+      "total": 120,
+      "from": {
+        "x": 0,
+        "y": -1.025,
+        "z": -1.81
+      },
+      "to": {
+        "x": 0,
+        "y": -1.033956,
+        "z": -2.09
+      }
+    },
+    {
+      "level": "vintage-arcade-008",
+      "screw": "Platform Sensors 7",
+      "owner": "Platform Sensors Assembly",
+      "total": 120,
+      "from": {
+        "x": 0,
+        "y": -1.025,
+        "z": 0.03
+      },
+      "to": {
+        "x": 0,
+        "y": -1.033956,
+        "z": 0.39
+      }
+    },
+    {
+      "level": "vintage-arcade-008",
+      "screw": "Right Speaker 4",
+      "owner": "Right Speaker Assembly",
+      "total": 120,
+      "from": {
+        "x": 1.73,
+        "y": 0.41,
+        "z": 1.145
+      },
+      "to": {
+        "x": 1.626076,
+        "y": 0.35,
+        "z": 1.225
+      }
+    },
+    {
+      "level": "vintage-arcade-008",
+      "screw": "Right Speaker 8",
+      "owner": "Right Speaker Assembly",
+      "total": 120,
+      "from": {
+        "x": 1.73,
+        "y": 1.57,
+        "z": 1.225
+      },
+      "to": {
+        "x": 1.73,
+        "y": 1.57,
+        "z": 1.185
+      }
+    },
+    {
+      "level": "vintage-arcade-009",
+      "screw": "Bike Chassis 4",
+      "owner": "Bike Chassis Assembly",
+      "total": 120,
+      "from": {
+        "x": -0.76,
+        "y": -0.11,
+        "z": -0.3
+      },
+      "to": {
+        "x": -0.788284,
+        "y": -0.112215,
+        "z": -0.271716
+      }
+    },
+    {
+      "level": "vintage-arcade-009",
+      "screw": "Bike Chassis 5",
+      "owner": "Bike Chassis Assembly",
+      "total": 120,
+      "from": {
+        "x": 0.76,
+        "y": -0.11,
+        "z": -0.3
+      },
+      "to": {
+        "x": 0.8,
+        "y": -0.116003,
+        "z": -0.3
+      }
+    },
+    {
+      "level": "vintage-arcade-009",
+      "screw": "Bike Chassis 6",
+      "owner": "Bike Chassis Assembly",
+      "total": 120,
+      "from": {
+        "x": -0.76,
+        "y": -0.11,
+        "z": 0.25
+      },
+      "to": {
+        "x": -0.749647,
+        "y": -0.110108,
+        "z": 0.288637
+      }
+    },
+    {
+      "level": "vintage-arcade-009",
+      "screw": "Bike Chassis 7",
+      "owner": "Bike Chassis Assembly",
+      "total": 120,
+      "from": {
+        "x": 0.76,
+        "y": -0.11,
+        "z": 0.25
+      },
+      "to": {
+        "x": 0.8,
+        "y": -0.116003,
+        "z": 0.25
+      }
+    },
+    {
+      "level": "vintage-arcade-009",
+      "screw": "Engine Core 1",
+      "owner": "Engine Core Assembly",
+      "total": 120,
+      "from": {
+        "x": -0.535,
+        "y": -0.51,
+        "z": 0.24
+      },
+      "to": {
+        "x": -0.535,
+        "y": -0.499647,
+        "z": 0.278637
+      }
+    },
+    {
+      "level": "vintage-arcade-009",
+      "screw": "Front Fairing 10",
+      "owner": "Front Fairing Assembly",
+      "total": 120,
+      "from": {
+        "x": 0.025,
+        "y": 0.59,
+        "z": -1.425715
+      },
+      "to": {
+        "x": 0.025,
+        "y": 0.59,
+        "z": -1.445715
+      }
+    },
+    {
+      "level": "vintage-arcade-009",
+      "screw": "Front Fairing 11",
+      "owner": "Front Fairing Assembly",
+      "total": 120,
+      "from": {
+        "x": 0.465,
+        "y": 0.59,
+        "z": -1.425715
+      },
+      "to": {
+        "x": 0.465,
+        "y": 0.59,
+        "z": -1.445715
+      }
+    },
+    {
+      "level": "vintage-arcade-009",
+      "screw": "Front Fairing 9",
+      "owner": "Front Fairing Assembly",
+      "total": 120,
+      "from": {
+        "x": -0.515,
+        "y": 0.59,
+        "z": -1.423255
+      },
+      "to": {
+        "x": -0.515,
+        "y": 0.59,
+        "z": -1.443255
+      }
+    },
+    {
+      "level": "vintage-arcade-009",
+      "screw": "Fuel Tank Cover 4",
+      "owner": "Fuel Tank Cover Assembly",
+      "total": 120,
+      "from": {
+        "x": 0.025,
+        "y": 0.666,
+        "z": -0.4
+      },
+      "to": {
+        "x": 0.025,
+        "y": 0.686,
+        "z": -0.4
+      }
+    },
+    {
+      "level": "vintage-arcade-009",
+      "screw": "Handlebar Assembly 2",
+      "owner": "Handlebar Assembly Assembly",
+      "total": 120,
+      "from": {
+        "x": -0.2,
+        "y": 1.03,
+        "z": -1.21
+      },
+      "to": {
+        "x": -0.189648,
+        "y": 1.068637,
+        "z": -1.2476
+      }
+    },
+    {
+      "level": "vintage-arcade-009",
+      "screw": "Handlebar Assembly 3",
+      "owner": "Handlebar Assembly Assembly",
+      "total": 120,
+      "from": {
+        "x": 0.19,
+        "y": 1.03,
+        "z": -1.21
+      },
+      "to": {
+        "x": 0.200352,
+        "y": 1.068637,
+        "z": -1.2476
+      }
+    },
+    {
+      "level": "vintage-arcade-009",
+      "screw": "Monitor Cabinet 6",
+      "owner": "Monitor Cabinet Assembly",
+      "total": 120,
+      "from": {
+        "x": -0.8,
+        "y": -1.37,
+        "z": 2.615
+      },
+      "to": {
+        "x": -0.856569,
+        "y": -1.313432,
+        "z": 2.631914
+      }
+    },
+    {
+      "level": "vintage-arcade-009",
+      "screw": "Monitor Cabinet 7",
+      "owner": "Monitor Cabinet Assembly",
+      "total": 120,
+      "from": {
+        "x": 0,
+        "y": -1.37,
+        "z": 2.615
+      },
+      "to": {
+        "x": -0.056569,
+        "y": -1.313432,
+        "z": 2.631914
+      }
+    },
+    {
+      "level": "vintage-arcade-009",
+      "screw": "Monitor Cabinet 8",
+      "owner": "Monitor Cabinet Assembly",
+      "total": 120,
+      "from": {
+        "x": 0.8,
+        "y": -1.37,
+        "z": 2.615
+      },
+      "to": {
+        "x": 0.743432,
+        "y": -1.313432,
+        "z": 2.631914
+      }
+    },
+    {
+      "level": "vintage-arcade-009",
+      "screw": "Saddle Seat 1",
+      "owner": "Saddle Seat Assembly",
+      "total": 120,
+      "from": {
+        "x": 0,
+        "y": 0.224995,
+        "z": 0.455
+      },
+      "to": {
+        "x": 0.02,
+        "y": 0.225,
+        "z": 0.489641
+      }
+    },
+    {
+      "level": "vintage-arcade-009",
+      "screw": "Saddle Seat 6",
+      "owner": "Saddle Seat Assembly",
+      "total": 120,
+      "from": {
+        "x": -0.42,
+        "y": 0.225,
+        "z": 1.625
+      },
+      "to": {
+        "x": -0.454641,
+        "y": 0.263908,
+        "z": 1.605
+      }
+    },
+    {
+      "level": "vintage-arcade-009",
+      "screw": "Saddle Seat 8",
+      "owner": "Saddle Seat Assembly",
+      "total": 120,
+      "from": {
+        "x": 0.42,
+        "y": 0.225,
+        "z": 1.625
+      },
+      "to": {
+        "x": 0.385359,
+        "y": 0.265,
+        "z": 1.605
+      }
+    },
+    {
+      "level": "vintage-arcade-009",
+      "screw": "Screen Bezel 2",
+      "owner": "Screen Bezel Assembly",
+      "total": 120,
+      "from": {
+        "x": -1.18,
+        "y": 1.64,
+        "z": 1.805
+      },
+      "to": {
+        "x": -1.169647,
+        "y": 1.678637,
+        "z": 1.805
+      }
+    },
+    {
+      "level": "vintage-arcade-009",
+      "screw": "Screen Bezel 5",
+      "owner": "Screen Bezel Assembly",
+      "total": 120,
+      "from": {
+        "x": 1.18,
+        "y": 1.64,
+        "z": 1.805
+      },
+      "to": {
+        "x": 1.190353,
+        "y": 1.678637,
+        "z": 1.805
+      }
+    },
+    {
+      "level": "vintage-arcade-010",
+      "screw": "Base Frame 0",
+      "owner": "Base Frame Assembly",
+      "total": 120,
+      "from": {
+        "x": -1.2,
+        "y": -0.585,
+        "z": -1.57
+      },
+      "to": {
+        "x": -1.238637,
+        "y": -0.585,
+        "z": -1.559647
+      }
+    },
+    {
+      "level": "vintage-arcade-010",
+      "screw": "Base Frame 2",
+      "owner": "Base Frame Assembly",
+      "total": 120,
+      "from": {
+        "x": 1.2,
+        "y": -0.585,
+        "z": -1.57
+      },
+      "to": {
+        "x": 1.161363,
+        "y": -0.585,
+        "z": -1.559648
+      }
+    },
+    {
+      "level": "vintage-arcade-010",
+      "screw": "Table Legs 0",
+      "owner": "Table Legs Assembly",
+      "total": 120,
+      "from": {
+        "x": -1.49,
+        "y": -0.56,
+        "z": -1.88
+      },
+      "to": {
+        "x": -1.49,
+        "y": -0.594641,
+        "z": -1.86
+      }
+    },
+    {
+      "level": "vintage-arcade-010",
+      "screw": "Table Legs 3",
+      "owner": "Table Legs Assembly",
+      "total": 120,
+      "from": {
+        "x": -1.49,
+        "y": -0.56,
+        "z": 1.88
+      },
+      "to": {
+        "x": -1.49,
+        "y": -0.594641,
+        "z": 1.9
+      }
+    },
+    {
+      "level": "vintage-arcade-010",
+      "screw": "Table Legs 5",
+      "owner": "Table Legs Assembly",
+      "total": 120,
+      "from": {
+        "x": 1.49,
+        "y": -0.56,
+        "z": -1.88
+      },
+      "to": {
+        "x": 1.49,
+        "y": -0.6,
+        "z": -1.88
+      }
+    },
+    {
+      "level": "vintage-arcade-010",
+      "screw": "Table Legs 8",
+      "owner": "Table Legs Assembly",
+      "total": 120,
+      "from": {
+        "x": 1.49,
+        "y": -0.56,
+        "z": 1.88
+      },
+      "to": {
+        "x": 1.49,
+        "y": -0.6,
+        "z": 1.88
+      }
+    },
+    {
+      "level": "vintage-arcade-012",
+      "screw": "Countertop 1",
+      "owner": "Countertop Assembly",
+      "total": 150,
+      "from": {
+        "x": 0,
+        "y": 0.025,
+        "z": -0.7
+      },
+      "to": {
+        "x": 0,
+        "y": -0.001858,
+        "z": -0.86
+      }
+    },
+    {
+      "level": "vintage-arcade-012",
+      "screw": "Countertop 10",
+      "owner": "Countertop Assembly",
+      "total": 150,
+      "from": {
+        "x": 0,
+        "y": 0.025,
+        "z": 0.71
+      },
+      "to": {
+        "x": 0.056569,
+        "y": 0.025,
+        "z": 0.766569
+      }
+    },
+    {
+      "level": "vintage-arcade-012",
+      "screw": "Countertop 11",
+      "owner": "Countertop Assembly",
+      "total": 150,
+      "from": {
+        "x": 1.55,
+        "y": 0.025,
+        "z": 0.71
+      },
+      "to": {
+        "x": 1.606569,
+        "y": 0.025,
+        "z": 0.766569
+      }
+    },
+    {
+      "level": "vintage-arcade-012",
+      "screw": "Countertop 9",
+      "owner": "Countertop Assembly",
+      "total": 150,
+      "from": {
+        "x": -1.55,
+        "y": 0.025,
+        "z": 0.71
+      },
+      "to": {
+        "x": -1.493432,
+        "y": 0.025,
+        "z": 0.766569
+      }
+    },
+    {
+      "level": "vintage-arcade-012",
+      "screw": "Front Counter Panel 0",
+      "owner": "Front Counter Panel Assembly",
+      "total": 150,
+      "from": {
+        "x": -1.48,
+        "y": -1.702,
+        "z": -0.905
+      },
+      "to": {
+        "x": -1.518637,
+        "y": -1.712352,
+        "z": -0.905
+      }
+    },
+    {
+      "level": "vintage-arcade-012",
+      "screw": "Prize Marquee 1",
+      "owner": "Prize Marquee Assembly",
+      "total": 150,
+      "from": {
+        "x": -0.93,
+        "y": 2.238,
+        "z": -0.185
+      },
+      "to": {
+        "x": -0.901716,
+        "y": 2.266284,
+        "z": -0.185
+      }
+    },
+    {
+      "level": "vintage-arcade-012",
+      "screw": "Prize Marquee 3",
+      "owner": "Prize Marquee Assembly",
+      "total": 150,
+      "from": {
+        "x": 0.31,
+        "y": 2.238,
+        "z": -0.185
+      },
+      "to": {
+        "x": 0.338284,
+        "y": 2.266284,
+        "z": -0.185
+      }
+    },
+    {
+      "level": "vintage-arcade-012",
+      "screw": "Prize Marquee 5",
+      "owner": "Prize Marquee Assembly",
+      "total": 150,
+      "from": {
+        "x": 1.55,
+        "y": 2.238,
+        "z": -0.185
+      },
+      "to": {
+        "x": 1.578285,
+        "y": 2.266284,
+        "z": -0.185
+      }
+    },
+    {
+      "level": "vintage-arcade-012",
+      "screw": "Ticket Mechanism 5",
+      "owner": "Ticket Mechanism Assembly",
+      "total": 150,
+      "from": {
+        "x": -0.39,
+        "y": -1.095,
+        "z": 0.585
+      },
+      "to": {
+        "x": -0.35,
+        "y": -1.095,
+        "z": 0.585
+      }
+    },
+    {
+      "level": "vintage-arcade-012",
+      "screw": "Ticket Mechanism 6",
+      "owner": "Ticket Mechanism Assembly",
+      "total": 150,
+      "from": {
+        "x": 0.38,
+        "y": -1.065,
+        "z": 0.585
+      },
+      "to": {
+        "x": 0.369647,
+        "y": -1.103637,
+        "z": 0.585
+      }
+    }
+  ]
+}

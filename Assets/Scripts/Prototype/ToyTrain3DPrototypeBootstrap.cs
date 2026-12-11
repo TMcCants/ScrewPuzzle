@@ -5,21 +5,24 @@ namespace ScrewPuzzle
 {
     public sealed class ToyTrain3DPrototypeBootstrap : Radio3DPrototypeBootstrap
     {
+        public static readonly string[] Solution = new WorkshopAdventureRecipe(true).Solution;
         public PlaneScrewLayout Layout { get; private set; }
         protected override bool AllowPitch => true;
         protected override bool StyledTrays => true;
-        protected override float ScrewVisualScale => .56f;
-        protected override int LayoutSeed => Layout.Seed;
+        protected override float ScrewVisualScale => .48f;
+        protected override int LayoutSeed => (WorkshopTrain66Layout.UsesLayout(base.LayoutSeed)||WorkshopTrain96Layout.UsesLayout(base.LayoutSeed))?base.LayoutSeed:Layout.Seed;
+        protected override int[] ChallengeHintOrder => Layout.Solution;
         protected override ScrewColorId[] TraySequence => Layout.Trays;
         protected override string BoardTitle => "THE TOY TRAIN WORKSHOP";
         protected override string BoardId => ThreeDBoardProgress.ToyTrain;
-        protected override float ModelVerticalOffset => 190f;
+        protected override float ModelVerticalOffset => -180f;
+        protected override float MinimumViewHalfWidth => 3.1f;
         protected override string WinTitle => "TOY TRAIN CLEARED!";
         protected override void BuildModel(out Transform radio, out List<Radio3DScrew> screws, out Radio3DPlate[] plates)
         {
             Camera.main.gameObject.AddComponent<WorkshopAirportBackdrop>().Configure("Art/Workshop/Station-Background", "Station Background");
             int savedSeed = WorkshopRunSave.Read(BoardId)?.layoutSeed ?? 0;
-            Layout = new PlaneScrewLayout(savedSeed > 0 ? savedSeed : Random.Range(1, int.MaxValue));
+            Layout = new PlaneScrewLayout(savedSeed > 0 ? savedSeed : Random.Range(1, int.MaxValue),3);
             radio = new GameObject("Rotating Toy Train").transform;
             var green = Finish(new Color(.12f,.38f,.23f),.12f,.42f);
             var cream = Finish(new Color(.96f,.88f,.69f),.08f,.36f);
@@ -106,12 +109,18 @@ namespace ScrewPuzzle
                         new Vector3(.6f+(socket-1)*.86f,.16f,f==0?-.83f:f==1?.83f:f==4?-.63f:f==5?-.41f:-.01f);
                     var color=Layout.Colors[index];
                     fasteners[i]=Screw(names[f]+" "+i,radio,pos,normals[f],colors[(int)color],dark);
-                    int cover=PlaneScrewLayout.Covers[f];
+                    int cover=Layout.PhysicalCovers[f];
                     fasteners[i].Initialize(color,cover<0?null:plates[cover]);
                     screws.Add(fasteners[i]);
                 }
                 plates[f].Configure(fasteners,normals[f]);
             }
+            RetainingGuard("Boiler Side Retaining Frame",plates[0],screws,0,1,brass);
+            RetainingGuard("Tender Safety Frame",plates[0],screws,0,2,brass);
+            RetainingGuard("Cab Roof Retaining Frame",plates[5],screws,5,6,cream);
+            RetainingGuard("Wheel Carrier Retaining Frame",plates[6],screws,6,7,brass);
+            RetainingGuard("Chassis Service Guard",plates[7],screws,7,8,cream);
+            for(int i=0;i<plates.Length;i++) plates[i].Configure(screws.GetRange(i*3,3).ToArray(),normals[i]);
             radio.localRotation=Quaternion.Euler(0,20,0);
         }
         protected override void DecorateBoardUi(RectTransform parent)
