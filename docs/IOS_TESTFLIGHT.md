@@ -64,3 +64,5 @@ Configure Apple distribution signing in the cloud provider's credential storage.
 - [Apple: upload builds](https://developer.apple.com/help/app-store-connect/manage-builds/upload-builds/)
 
 Apple API access is approved. Developer key 45C8G63R5U is stored outside the repository and authenticated successfully against the Unscrew Wonders app record. tools/ios/AppStoreConnect.ps1 supports local Windows authentication, build upload and status checks, so the API private key need not be shared with Unity. Cloud build 2 is pinned to 50cfe0d59d999011b06d6ff3c04e903ffaa89bdc with the custom Fastlane configuration saved.
+
+Cloud build 2 succeeded: Xcode archive and App Store IPA export completed with the Fastlane signing fix. Unity published the 162,336,677-byte IPA. Apple API authentication is verified. TestFlight review contact details are saved and Lunyx Internal group exists with automatic distribution off. Edge still requires the owner to finalize the IPA download; no build has been uploaded to Apple yet.
