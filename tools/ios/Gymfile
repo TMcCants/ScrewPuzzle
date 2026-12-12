@@ -1,0 +1,3 @@
+# UBA clears DEVELOPMENT_TEAM in the project before archiving. Swift package
+# resource bundles need the team at xcodebuild scope as well as the app target.
+xcargs("-UseModernBuildSystem=YES CODE_SIGN_STYLE=Manual DEVELOPMENT_TEAM=GUMSL3S2LP")

@@ -31,6 +31,8 @@ This beta saves progress on this device only. Sign-in, cloud transfers and purch
 
 ## Build route
 
+Cloud build 1 exported the Unity player successfully, then failed at Xcode archive because Firebase/GoogleUtilities/leveldb Swift package resource bundles had no development team. Unity Build Automation clears the project team during signing. Set the target's Custom Fastlane Configuration Path to `tools/ios/fastlane.json`; its Gymfile supplies the existing Apple team to xcodebuild, preserving manual distribution signing and the modern build system. This does not change Android settings or disable app signing. Native rebuild remains required to validate this fix.
+
 Use Unity Build Automation with a macOS builder. Unity 6000.3.23f1 is available and selected. The existing public GitHub repository is connected; the working Android project contains extensive modified and untracked game content, so a build from its old remote main branch cannot be assumed to match Android release 14. The iOS branch captures the current source for review and cloud builds.
 
 Configure Apple distribution signing in the cloud provider's credential storage. Register the bundle ID and create the matching App Store Connect app record before upload. Keep private signing material in credential storage rather than source control. Confirm provider pricing in the dashboard before enabling paid usage.
