@@ -28,7 +28,7 @@ namespace ScrewPuzzle
    instance.config=JsonUtility.FromJson<Config>(Resources.Load<TextAsset>("WorkshopBilling")?.text??"{}");instance.Connect();
   }
   private bool ValidKey=>!string.IsNullOrWhiteSpace(config?.googlePlayPublicKey);
-  public bool CanBuy(string id)=>!PurchaseInProgress && deliveryRetries.Count==0 && !connecting && !WorkshopAccountSession.HasDeletionLock && !WorkshopRestoreCommit.RecoveryBlocked && store?.GetProductById(id)?.availableToPurchase==true && ValidKey;
+  public bool CanBuy(string id)=>(id!=RemoveAdsId || !WorkshopAdSettings.Read().UsesLiveInventory || WorkshopAdPrivacy.AdultConfirmed) && !PurchaseInProgress && deliveryRetries.Count==0 && !connecting && !WorkshopAccountSession.HasDeletionLock && !WorkshopRestoreCommit.RecoveryBlocked && store?.GetProductById(id)?.availableToPurchase==true && ValidKey;
   public string Price(string id)=>store?.GetProductById(id)?.metadata?.localizedPriceString??"Price unavailable";
   private async void Connect()
   {

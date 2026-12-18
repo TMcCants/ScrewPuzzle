@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Request deletion of your Unscrew Wonders account and cloud saves from Lunyx Interactive Studios. You do not need to reinstall the game.">
+  <title>Delete your Unscrew Wonders account | Lunyx Interactive Studios</title>
+  <style>
+    :root{color-scheme:light;--ink:#253c3c;--teal:#215e57;--cream:#fbf5e6;--line:#dedaca;--red:#942f28}
+    *{box-sizing:border-box}body{margin:0;background:#eef3f3;color:var(--ink);font:17px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+    main{max-width:800px;margin:38px auto;padding:38px;background:var(--cream);border:1px solid var(--line);border-radius:20px}header{border-bottom:1px solid var(--line);padding-bottom:20px}.studio{font-size:.8rem;letter-spacing:.12em;font-weight:700;color:var(--teal)}h1{font-size:clamp(1.8rem,5vw,2.5rem);line-height:1.2;margin:12px 0}h2{font-size:1.3rem;margin:30px 0 10px}p{margin:12px 0}a{color:var(--teal);overflow-wrap:anywhere}ul{padding-left:24px}.notice{padding:16px 20px;border-left:4px solid var(--teal);background:#fff;margin:24px 0}.danger{border-color:var(--red)}label{display:block;font-weight:650;margin:18px 0 6px}input[type=email],textarea{width:100%;padding:12px;border:1px solid #898f87;border-radius:8px;font:inherit;background:#fff;color:var(--ink)}textarea{resize:vertical;min-height:100px}.check{display:flex;gap:10px;font-weight:400;align-items:flex-start}.check input{margin-top:6px;min-width:20px;min-height:20px}button{font:inherit;font-weight:650;color:#fff;background:var(--teal);border:0;border-radius:9px;padding:14px 20px;cursor:pointer;width:100%;margin-top:16px}button:hover{background:#17483f}button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #b47719;outline-offset:3px}.small{font-size:.9rem}footer{margin-top:30px;border-top:1px solid var(--line);padding-top:18px}.status{font-weight:650} @media(max-width:600px){main{margin:0;padding:24px 20px;border-radius:0;border:0}body{font-size:16px}}
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="studio">LUNYX INTERACTIVE STUDIOS</div>
+    <h1>Delete your Unscrew Wonders account</h1>
+    <p>You can request deletion here even if you have uninstalled the game.</p>
+  </header>
+  <div class="notice danger"><strong>This is permanent once processed.</strong> Your Unscrew Wonders account and cloud saves—including saved board progress, coins and tools—will be deleted. Your Google account is not deleted.</div>
+  <h2>Request deletion by email</h2>
+  <p>Email <a href="mailto:info@lunyxinteractivestudios.com?subject=Unscrew%20Wonders%20account%20deletion">info@lunyxinteractivestudios.com</a> with the subject <strong>Unscrew Wonders account deletion</strong>. Include the Google sign-in email associated with your game account.</p>
+  <p>We may ask you to confirm ownership using the email registered to that account before deleting it. <strong>Never send your password, Google verification codes, or payment details.</strong></p>
+  <form id="deletion-form">
+    <label for="account-email">Your game's Google sign-in email</label>
+    <input id="account-email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="email-help">
+    <p id="email-help" class="small">Used to identify your Unscrew Wonders account and verify that the request is yours.</p>
+    <label for="details">Anything else we should know? (optional)</label>
+    <textarea id="details" name="details" maxlength="1000"></textarea>
+    <label class="check"><input id="confirm" type="checkbox" required><span>I understand that my Unscrew Wonders account and cloud saves will be permanently deleted after verification. This does not delete my Google account.</span></label>
+    <button type="submit">Prepare deletion request email</button>
+    <p class="small">This opens your email app. <strong>You must press Send there to submit your request.</strong> This page does not automatically send an email or record a request.</p>
+    <p id="request-status" class="status" role="status" aria-live="polite"></p>
+  </form>
+  <noscript><p>JavaScript is disabled. You can still request deletion by emailing <a href="mailto:info@lunyxinteractivestudios.com">info@lunyxinteractivestudios.com</a> directly using the instructions above.</p></noscript>
+  <h2>If you still have the game</h2>
+  <p>Open <strong>Settings → Cloud Save → Request account deletion</strong>. Review the explanation, type <strong>DELETE</strong> and confirm your Google identity. Once the request is verified online, cloud saving stops, saved progress, settings and safety backups on that device are removed, and you are signed out.</p>
+  <h2>What happens next?</h2>
+  <ul>
+    <li>We process verified deletion requests within <strong>7 days</strong>. We will contact you if more information is needed to verify ownership.</li>
+    <li>We remove your game's Firebase sign-in record and its initial/latest cloud saves. This does not delete independent Google Play purchase records or request a refund. Permanent store purchases may be restored with the same Google Play account; consumed tools are not re-granted from purchase history.</li>
+    <li>A minimal request record (app account identifier, request time and completion status) is kept until 7 days after completion to prevent older devices from recreating deleted saves, then removed.</li>
+    <li>Deletion-related support emails are removed within 30 days after the request is completed. You can contact us about an outstanding request at the email above.</li>
+    <li>Copies on other devices or in device backups are not remotely erased by an email request. Remove the app's data on those devices if you also want those local copies removed.</li>
+  </ul>
+  <footer><a href="https://www.lunyxinteractivestudios.com/">Lunyx Interactive Studios</a><p class="small">Questions about Unscrew Wonders account deletion? <a href="mailto:info@lunyxinteractivestudios.com">Contact support</a>.</p></footer>
+</main>
+<script>
+  'use strict';
+  function buildDeletionEmail(email, details) {
+    const subject = 'Unscrew Wonders account deletion';
+    const body = 'Please delete my Unscrew Wonders account and associated cloud saves.\n\nGoogle sign-in email: ' + email.trim() + '\n\nI understand that my game progress, coins and tools in the cloud will be permanently deleted after verification. My Google account must not be deleted.\n\n' + details.trim();
+    return 'mailto:info@lunyxinteractivestudios.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  }
+  document.getElementById('deletion-form').addEventListener('submit', function(event) {
+    event.preventDefault();
+    if (!this.reportValidity()) return;
+    const email = document.getElementById('account-email').value;
+    const details = document.getElementById('details').value;
+    window.location.href = buildDeletionEmail(email, details);
+    document.getElementById('request-status').textContent = 'Email prepared—not yet submitted by this page. Press Send in your email app. If it did not open, email info@lunyxinteractivestudios.com directly.';
+  });
+</script>
+</body>
+</html>

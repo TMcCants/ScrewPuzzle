@@ -24,7 +24,8 @@ namespace ScrewPuzzle.Editor
             PlayerSettings.iOS.appleDeveloperTeamID = "GUMSL3S2LP";
             PlayerSettings.iOS.targetOSVersionString = "15.0";
             PlayerSettings.iOS.sdkVersion = iOSSdkVersion.DeviceSDK;
-            PlayerSettings.iOS.buildNumber = "1";
+            PlayerSettings.bundleVersion = "1.0";
+            PlayerSettings.iOS.buildNumber = "2";
             var icon = Resources.Load<Texture2D>("Art/Branding/UnscrewWonders_Legacy");
             if(icon == null) throw new BuildFailedException("The iOS app icon is missing.");
 #pragma warning disable 618

@@ -10,18 +10,21 @@ namespace ScrewPuzzle
   private readonly ConcurrentQueue<Action> events=new ConcurrentQueue<Action>();
   private InterstitialAd ready,showing;private bool loading,initialized,disposed;private int generation;
   private float retryAt,deadline,loadedAt,savedScale;private bool savedAudio;private Action continuation;
-  [Serializable] private class Config {public bool testAdsEnabled,liveAdsEnabled;}
+  private WorkshopAdSettings config;
+  private bool PrivacyAllowsAds=>config==null || !config.UsesLiveInventory || WorkshopAdPrivacy.CanRequestAds;
   public static void Prepare()
   {
    if(instance!=null || Application.isBatchMode)return;
-   var config=JsonUtility.FromJson<Config>(Resources.Load<TextAsset>("WorkshopAds")?.text??"{}");
-   if(!WorkshopGoogleRewardedAds.TestAdsAllowed(config.testAdsEnabled,config.liveAdsEnabled))return;
+   var config=WorkshopAdSettings.Read();
+   if(!config.Enabled)return;
    WorkshopGoogleRewardedAds.Prepare();
    instance=new GameObject("Automatic Ads").AddComponent<WorkshopAutomaticAds>();DontDestroyOnLoad(instance.gameObject);
+   instance.config=config;
   }
   private void Update()
   {
    while(events.TryDequeue(out var action))action();
+   if(!PrivacyAllowsAds){generation++;loading=false;ready?.Destroy();ready=null;return;}
    if(!initialized){initialized=WorkshopGoogleRewardedAds.Initialized;if(!initialized)return;}
    if(WorkshopMonetizationState.AutomaticAdsRemoved){ready?.Destroy();ready=null;return;}
    float now=Time.realtimeSinceStartup;
@@ -33,8 +36,9 @@ namespace ScrewPuzzle
   {
    loading=true;deadline=Time.realtimeSinceStartup+30;int request=++generation;
    string unit=Application.platform==RuntimePlatform.IPhonePlayer?"ca-app-pub-3940256099942544/4411468910":"ca-app-pub-3940256099942544/1033173712";
+   if(config!=null && config.UsesLiveInventory)unit=Application.platform==RuntimePlatform.IPhonePlayer?config.iosInterstitialUnit:config.androidInterstitialUnit;
    InterstitialAd.Load(unit,new AdRequest(),(ad,error)=>events.Enqueue(()=>{
-    if(disposed || generation!=request){ad?.Destroy();return;}loading=false;
+    if(disposed || generation!=request || !PrivacyAllowsAds){ad?.Destroy();return;}loading=false;
     if(error!=null || ad==null || WorkshopMonetizationState.AutomaticAdsRemoved){ad?.Destroy();retryAt=Time.realtimeSinceStartup+30;return;}
     ready=ad;loadedAt=Time.realtimeSinceStartup;
    }));
@@ -43,7 +47,7 @@ namespace ScrewPuzzle
   {
    Prepare();var ads=instance;
    if(ads!=null && ads.continuation!=null)return;
-   if(!due || WorkshopMonetizationState.AutomaticAdsRemoved || WorkshopBilling.PurchaseInProgress || WorkshopGoogleRewardedAds.IsShowing || ads==null || ads.ready==null || !ads.ready.CanShowAd()){next();return;}
+   if(!due || WorkshopMonetizationState.AutomaticAdsRemoved || WorkshopBilling.PurchaseInProgress || WorkshopGoogleRewardedAds.IsShowing || ads==null || !ads.PrivacyAllowsAds || ads.ready==null || !ads.ready.CanShowAd()){next();return;}
    ads.showing=ads.ready;ads.ready=null;ads.continuation=next;ads.savedScale=Time.timeScale;ads.savedAudio=AudioListener.pause;
    Time.timeScale=0;AudioListener.pause=true;
    ads.showing.OnAdFullScreenContentClosed+=()=>ads.events.Enqueue(ads.Finish);

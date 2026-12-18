@@ -4,6 +4,10 @@ Updated November 22, 2026. This is the current project roadmap; the older versio
 
 ## Current work
 
+### Highest-priority post-launch enhancement: ads for eligible teen players
+
+Owner prioritized this on December 17, 2026 to reduce the revenue impact of the first release's adult-only ad rule. Investigate age-appropriate, restricted ad serving for the 13–17 audience, applicable regional consent requirements, and AdMob's supported protections. Do not simply enable adult ads for unknown-age or younger players. Include privacy disclosures, consent and opt-out behavior, reward availability, and native device verification before shipping. First release remains: live ads only after a local 18-or-older confirmation and Google's privacy checks; under-18 and skipped answers receive no ads. Do not collect birthdays or send the local age choice in cloud saves.
+
 Collection target: twelve boards each across the five current collections (60 total). Toy Shop has twelve; Retro Diner has twelve approved boards and its polish passed user testing. Vintage Arcade now has twelve playable boards, with Ticket Redemption Counter passed user testing; the approved Car 72 / Whac-A-Mole 150 count pilots are implemented and verified; device pacing review is next. Prize Wheel, Foosball Table, Motorcycle Racing Cabinet and Dance Arcade Machine passed user testing. Whac-A-Mole passed user testing. Music Room and Seaside Workshop each have six. Preserve all approved boards and existing saves.
 
 | Item | Status | Next checkpoint |

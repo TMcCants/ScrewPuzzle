@@ -238,6 +238,11 @@ namespace ScrewPuzzle
             ButtonAt("Settings Home","BACK TO HOME",-490,ShowHome,new Color(.42f,.36f,.29f));
             var privacy=ButtonAt("Settings Privacy Policy","PRIVACY POLICY",-610,()=>Application.OpenURL("https://unscrew-wonders-deletion.web.app/privacy-policy/"),Teal);
             privacy.GetComponent<RectTransform>().sizeDelta=new Vector2(760,64);
+            if(WorkshopAdSettings.Read().liveAdsEnabled)
+            {
+                var choices=ButtonAt("Settings Ad Privacy","AD PRIVACY CHOICES",-700,WorkshopAdPrivacy.ShowChoices,Teal);
+                choices.GetComponent<RectTransform>().sizeDelta=new Vector2(760,64);
+            }
             RefreshAudio();
         }
         private void ShowGuide()

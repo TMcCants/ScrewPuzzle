@@ -56,7 +56,7 @@ namespace ScrewPuzzle
   {
    if(currentPage!="Store" || billingStatus==null)return;
    var store=WorkshopBilling.Instance;
-   foreach(var row in storeButtons){bool owned=row.Key==WorkshopBilling.RemoveAdsId && WorkshopMonetizationState.AutomaticAdsRemoved;row.Value.GetComponentInChildren<Text>().text=owned?"PURCHASED":store?.Price(row.Key)??"Unavailable";row.Value.interactable=!owned && store?.CanBuy(row.Key)==true;}
+   foreach(var row in storeButtons){bool owned=row.Key==WorkshopBilling.RemoveAdsId && WorkshopMonetizationState.AutomaticAdsRemoved;bool adsOff=row.Key==WorkshopBilling.RemoveAdsId && WorkshopAdSettings.Read().UsesLiveInventory && !WorkshopAdPrivacy.AdultConfirmed;row.Value.GetComponentInChildren<Text>().text=owned?"PURCHASED":adsOff?"ADS ARE OFF":store?.Price(row.Key)??"Unavailable";row.Value.interactable=!owned && !adsOff && store?.CanBuy(row.Key)==true;}
    billingStatus.text=store?.Status??"Purchases are available in the Google Play build.";
   }
  }
